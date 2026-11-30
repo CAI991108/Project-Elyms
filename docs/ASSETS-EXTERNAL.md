@@ -40,10 +40,14 @@ tar -xzf work-final-2026-11-30.tar.gz -C .
 恢复后 `assets/bundles/shot0-2026-11-13/` 就是引擎跨机输入；`work/` 的最终片路径
 与 [work/README](../work/README.md) 一致。
 
-## Release
+## Release（已上传）
 
-这些文件会在新仓 / 当前仓的 GitHub Release 上传（`assets-2026-11-30`）。
-上传前本地是唯一副本；上传后 Release URL 回填到本页。
+<https://github.com/CAI991108/Project-Elyms/releases/tag/clean-2026-11-30>
+
+- `shot0-bundle-2026-11-13.tar.gz`（21 MB）
+- `assets-full-2026-11-30.tar.gz`（79 MB）
+
+本地备份仍是主副本；Release 是分发副本。若以后重建仓，重新上传同一对文件。
 
 ## 旧历史
 

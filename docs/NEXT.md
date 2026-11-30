@@ -24,7 +24,7 @@
 
 1. **Project-Elyms 收口**：
    - ✅ 2026-11-30 clean start：tracked **17.1 MB** / `.git` 约 **14 MB**；旧历史只在外置 bundle；
-   - ✅ 外置包：`shot0-bundle` 21 MB + `assets-full` 79 MB（Release 待上传）；
+   - ✅ 外置包：`shot0-bundle` 21 MB + `assets-full` 79 MB（Release `clean-2026-11-30` 已上传）；
    - 剩余：处理 16 张 open issue；公开 clean-room 另起。
 2. **票收口**：#40（shot1 / shot4 SFX stem）、#9 / #11；#45 已 delivered。
 3. **第三仓**：clean-room 工具 + 文档 + 合成夹具；**不在本仓 rebase**。
