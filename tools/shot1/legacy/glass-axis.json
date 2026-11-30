@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 240,
+  "tracks": [
+    {
+      "name": "char",
+      "segments": [
+        {"unit": "pose-01-talk", "start": 0, "end": 120, "t0": 0, "t1": 120, "fill": "hold"},
+        {"unit": "pose-04-talk", "start": 0, "end": 120, "t0": 120, "t1": 240, "fill": "hold"}
+      ]
+    }
+  ]
+}

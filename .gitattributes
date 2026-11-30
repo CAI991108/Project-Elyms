@@ -1,0 +1,25 @@
+# 统一换行：仓库内一律 LF，检出到 Windows 也不转换成 CRLF
+* text=auto eol=lf
+
+# 二进制资产（截图、立绘、录音、成片）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.mp4 binary
+*.mov binary
+*.wav binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.ppm binary
+
+# shot0 的 manifest 是生成物、要求字节稳定（里面记了逐帧 sha256 与 rollup）；
+# 不做 CRLF→LF 转换，否则每次重跑都会「内容没变但 git 说变了」
+assets/shot0/**/manifest.json -text
+
+# shot1 的索引同理：逐文件 sha256，要求字节稳定
+assets/shot1/MANIFEST.json -text
+# shot2 的索引同样要求字节稳定（逐文件 sha256）
+assets/shot2/MANIFEST.json -text

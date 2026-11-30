@@ -1,0 +1,463 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/03_01m58s-02m08s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 01:58–02:08 段（239 帧 / 9.97 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像，不含右下角 Y 聊天小窗"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-clip03-portrait-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 1340,
+    "y": 270,
+    "w": 320,
+    "h": 360
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 9.9
+  },
+  "fps": 30,
+  "palette_colors": 32,
+  "keys": [
+    {
+      "t": 1.6,
+      "pose": "睁眼、垂眼",
+      "situation": "起势",
+      "action": "站定",
+      "energy": "低"
+    },
+    {
+      "t": 1.633,
+      "pose": "睁眼、垂眼",
+      "situation": "起势",
+      "action": "站定",
+      "energy": "低"
+    },
+    {
+      "t": 1.667,
+      "pose": "睁眼、垂眼",
+      "situation": "起势",
+      "action": "站定",
+      "energy": "低"
+    },
+    {
+      "t": 1.7,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.733,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.767,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.8,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.833,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.867,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.9,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.933,
+      "pose": "闭眼 / 眨眼",
+      "situation": "一瞬",
+      "action": "眨眼",
+      "energy": "低"
+    },
+    {
+      "t": 1.967,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.0,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.033,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.067,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.1,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.133,
+      "pose": "睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 2.167,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.2,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.233,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.267,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.3,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.333,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.367,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.4,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.433,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.467,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.5,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.533,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.567,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.633,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.667,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.7,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.733,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.767,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.8,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.833,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.867,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.9,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.933,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 2.967,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 3.0,
+      "pose": "睁眼、侧头",
+      "situation": "说话",
+      "action": "侧头",
+      "energy": "中低"
+    },
+    {
+      "t": 3.033,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.067,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.1,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.133,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.167,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.2,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.233,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.267,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.3,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.333,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.367,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.4,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.433,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.467,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.5,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.533,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    },
+    {
+      "t": 3.567,
+      "pose": "睁眼、抿唇",
+      "situation": "收住",
+      "action": "回正",
+      "energy": "低"
+    }
+  ],
+  "output_hint": "assets/bundles/clip-03-2026-11-11",
+  "notes": [
+    "160×90 cell = 160×180 px；从 320×360 取景缩到 160×180。",
+    "60 帧 / 30 fps / 2.0 s：1.6–3.57 s 的真实逐帧（眨眼 → 睁眼 → 侧头 → 收住），23.976→30 采样；不是插值。",
+    "循环接缝：3.57 s 的睁眼抿唇硬切回 1.6 s 的睁眼垂眼，读作「眨眼 → 说话 → 收住」的循环，不是无缝运动循环。",
+    "不含右下角 Y 聊天小窗；背景仍是存档菜单列表（肖像后的环境），没有把菜单当主体。",
+    "选帧避开 5.8–6.8 s 的 glitch 叠层；动画段 1.6–3.57 s 无 glitch。"
+  ]
+}

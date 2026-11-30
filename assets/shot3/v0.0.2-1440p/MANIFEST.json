@@ -1,0 +1,78 @@
+{
+  "version": "0.0.2",
+  "shot": "shot3",
+  "date": "2026-11-21",
+  "canvas": "2560x1440",
+  "fps": 30,
+  "frames": 457,
+  "duration": 15.233333,
+  "tag": "shot3-v0.0.2",
+  "base": [
+    {
+      "file": "shot3-v0.0.2-1440p-silent.mp4",
+      "role": "silent",
+      "audio": "none",
+      "size_bytes": 32280371,
+      "sha256": "8847b69fb48d5add5d4f07a9607a434921c7d82bd11af85ab0206b66a6c9d564"
+    },
+    {
+      "file": "shot3-v0.0.2-1440p-sfx.mp4",
+      "role": "sfx",
+      "audio": "sfx",
+      "size_bytes": 32362999,
+      "sha256": "58820f81badb29ff33bf3273dadcc0326674098de569b9220cc337e4718ff89e"
+    },
+    {
+      "file": "shot3-v0.0.2-1440p-bgm-preview.mp4",
+      "role": "bgm-preview",
+      "audio": "bgm+sfx (review only)",
+      "size_bytes": 32912927,
+      "sha256": "368a12e4ddb351d78e332e5b832fd128946654bb960b9e06e80da262b993972a"
+    }
+  ],
+  "preview": {
+    "file": "preview/shot3-v0.0.2-720p.mp4",
+    "role": "720p",
+    "audio": "bgm+sfx (review only)",
+    "size_bytes": 6496096,
+    "sha256": "12fef73eb5a12a7b8e20d7088a1898a348f038d54a495f6ad48c518324de8a10",
+    "removed": "2026-11-30",
+    "external": "assets-full-2026-11-30.tar.gz"
+  },
+  "contact": {
+    "file": "contact/shot3-contact.jpg",
+    "role": "contact",
+    "audio": "none",
+    "size_bytes": 683879,
+    "sha256": "3e7360085e2c387521b3ff4a85651f98d96d995e4b1c0c08966b1cf9e9f4fbcc"
+  },
+  "segments": [
+    {
+      "role": "A / fake close",
+      "duration": 10.0,
+      "bgm": "26.383-36.383"
+    },
+    {
+      "role": "B / close handoff",
+      "duration": 5.2,
+      "bgm": "36.383-41.583"
+    }
+  ],
+  "tail_hold": 0.033333,
+  "shot4_start": "41.61",
+  "warning_handoff": {
+    "dir": "work/shot3/handoff-2k",
+    "frames": 29,
+    "start_global": 41.61,
+    "note": "shot4 2K opening consumes these frames; not part of shot3 base"
+  },
+  "code": "tools/shot3/",
+  "docs": "docs/shot3/",
+  "work": "work/shot3/",
+  "note": "2K base stays local; preview, contact, stills and this index are in git.",
+  "stills_external": {
+    "archive": "assets-full-2026-11-30.tar.gz",
+    "count": 3,
+    "removed": "2026-11-30"
+  }
+}

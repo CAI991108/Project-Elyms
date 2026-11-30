@@ -1,0 +1,66 @@
+{
+  "tool": "tools/shot0/cut_pose.py",
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/02_01m46s-01m57s.mp4",
+    "sha256": "727f705678801ee6561228db72281bba1f8d2ec3c1b1ed0999bacbe994955df2",
+    "bytes": 5429084,
+    "frame_rate": "24000/1001"
+  },
+  "cut": {
+    "start_frame": 17,
+    "end_frame": 34,
+    "source_frames": 18,
+    "start_seconds": 0.709042,
+    "span_seconds": 0.75075,
+    "crop": "680:584:560:130",
+    "scaled": false,
+    "fps": 30,
+    "frames": 23,
+    "seconds": 0.7667,
+    "unique_frames": 18,
+    "duplicated_frames": 5,
+    "interpolated": false
+  },
+  "alpha": {
+    "method": "tools/habit bright mask (luma threshold + largest blob + holes filled) then erode",
+    "mask_mode": "bright",
+    "mask_tol": 16,
+    "mask_threshold": 110,
+    "mask_erode": 2,
+    "coverage": 0.3708
+  },
+  "outputs": {
+    "rgb": "rgb/%04d.png (RGB, source background)",
+    "rgba": "rgba/%04d.png (same pixels, silhouette alpha)",
+    "contact_sheet": "contact-sheet.jpg",
+    "preview": "preview.mp4"
+  },
+  "sha256": {
+    "rollup": "d20914ff35e98f10e16456f4d7bc2e3f80dd28e76eaca322b39d37b90952b0dd",
+    "files": {
+      "0001.png": "7c3cbdf47069da8d34c6884c4fa7259d4232eb7336c5089d7a092c0459bdef63",
+      "0002.png": "7711d4945cf316570a6ddb33cba6f8b052d52f6796ddcc7960a4f81ea651fc57",
+      "0003.png": "7711d4945cf316570a6ddb33cba6f8b052d52f6796ddcc7960a4f81ea651fc57",
+      "0004.png": "33cc994ecb5fea556f71c9ae02b0124d983a57661256ba92ad21f72dfef2cd0d",
+      "0005.png": "1e6a59dbe1655e3c664f4b9f765a8a322779cbe6e2b6ae732c61ef852897c3bd",
+      "0006.png": "90d47f6b8708248fdc7ebad9fdab31bcec38129ceec9a01516b6af6cf6f5c987",
+      "0007.png": "93e74233d69fa16919ccc5ba0199dc8445c3fd872bfeb0eb4ab1ebd65bb4f5ee",
+      "0008.png": "93e74233d69fa16919ccc5ba0199dc8445c3fd872bfeb0eb4ab1ebd65bb4f5ee",
+      "0009.png": "79ec14eb770c708949c8c9b978ba424b27643178756c1203402826285b781380",
+      "0010.png": "8b798b28cdff5f41628fdcf17d8b4059136099045a97abc22e51452a0d6836e8",
+      "0011.png": "84ecc36c7fdee7d0a7fdb652fb6548d78c7f3b57c0651e208318f531d3119975",
+      "0012.png": "d305bc081a98d94e77523ecc0517a8416e8a018cf7cd96f89e5ce2b696a4e0ca",
+      "0013.png": "d305bc081a98d94e77523ecc0517a8416e8a018cf7cd96f89e5ce2b696a4e0ca",
+      "0014.png": "02eafa39edb49974ba161d8fac7f8ec1e3bffd405535cdcbfe2f87a929481ab5",
+      "0015.png": "2a1fbce59fb5c611528fd217c8bb6021f6ab00dbd4163b7a03664d5e881453bd",
+      "0016.png": "c95c72e211484f1813e0a063b10bd4d5b00326e14c8b3310b75755dacc0bd8a1",
+      "0017.png": "8c980693fc1f42766bbff17f3d12053b893ca2a90b5595e5d1519f3223dd3615",
+      "0018.png": "8c980693fc1f42766bbff17f3d12053b893ca2a90b5595e5d1519f3223dd3615",
+      "0019.png": "8ce0d93f1fe5e68801076215a3ddd61eb4f4eabf5251da18e27ea7db03f61539",
+      "0020.png": "af75a95471349157cc13e74150a90b2617ec266c49b841d2980565469aa21902",
+      "0021.png": "1d6e5e6407faf56b17a29471a2431db7d2c5e72524919df521a1757f07523861",
+      "0022.png": "6a1d429931a5e82f92e847909c080a54cf6c95161449bee1b3eb66f790eb93cb",
+      "0023.png": "6a1d429931a5e82f92e847909c080a54cf6c95161449bee1b3eb66f790eb93cb"
+    }
+  }
+}

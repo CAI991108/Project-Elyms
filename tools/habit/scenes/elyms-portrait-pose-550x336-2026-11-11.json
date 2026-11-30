@@ -1,0 +1,83 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/01_00m28s-00m37s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 00:28–00:37 段；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁肖像窗，不含聊天列"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-portrait-pose-550x336-2026-11-11",
+  "grid": {
+    "cols": 550,
+    "rows": 336
+  },
+  "portrait": {
+    "w": 550,
+    "h": 672
+  },
+  "crop": {
+    "x": 925,
+    "y": 230,
+    "w": 550,
+    "h": 672
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 8.59
+  },
+  "fps": 1,
+  "palette_colors": 48,
+  "keys": [
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    }
+  ],
+  "table": "docs/habit/2026-11-11-clip-01-portrait-550x336.md",
+  "output_hint": "assets/bundles/clip-01-2026-11-11",
+  "notes": [
+    "1:1 取整幅肖像窗（550×672），不缩放；不含聊天列。",
+    "与 chatbox-2026-11-10 的特写单元同尺寸、不同批次：源是重切后的干净 clip，姿态换成上面 6 个。",
+    "48 色调色板；不做剪影遮罩；选帧避开桌面鼠标（5.2 s / 8.2 s）。"
+  ]
+}

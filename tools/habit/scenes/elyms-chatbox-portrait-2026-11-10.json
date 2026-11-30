@@ -1,0 +1,88 @@
+{
+  "slug": "elyms-chatbox-portrait-2026-11-10",
+  "layout": "portrait",
+  "grid": {
+    "cols": 550,
+    "rows": 336
+  },
+  "portrait": {
+    "w": 550,
+    "h": 672
+  },
+  "crop": {
+    "x": 925,
+    "y": 230,
+    "w": 550,
+    "h": 672
+  },
+  "palette_colors": 48,
+  "public": true,
+  "table": "docs/habit/2026-11-10-chatbox-portrait.md",
+  "source": {
+    "path": "assets/raw/bilibili/BV1PWxT6cE4E_p1 - 《异环》特别剧情短片丨X+Y=10KB世界 p01 【中】《异环》特别剧情短片丨X+Y=10KB世界.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片，00:28–00:37 的聊天窗镜头；只作 L3 参照与内部研究"
+  },
+  "segment": {
+    "start": 28.2,
+    "end": 37.3
+  },
+  "keys": [
+    {
+      "t": 30.1,
+      "pose": "叉腰低头、张口",
+      "situation": "消息发出去，对面没声",
+      "action": "双手叉腰、低头盯输入框、嘴微张",
+      "energy": "中",
+      "flow": "站立待机 → 叉腰质问"
+    },
+    {
+      "t": 32.0,
+      "pose": "侧倾垂眼、收手",
+      "situation": "对面连发三个 X，读不懂",
+      "action": "重心偏一侧、头低垂、眼半闭、手扶腰",
+      "energy": "低",
+      "flow": "叉腰 → 侧倾"
+    },
+    {
+      "t": 33.2,
+      "pose": "仰头张口、抬肩",
+      "situation": "被当成 X 的那个瞬间",
+      "action": "头后仰、张口、肩膀抬起",
+      "energy": "高",
+      "flow": "侧倾 → 仰头抗议"
+    },
+    {
+      "t": 34.4,
+      "pose": "垂头收手、闭眼",
+      "situation": "对面问「你是想说你叫 X 吗？」",
+      "action": "低头、双手收到胸前、闭眼",
+      "energy": "低",
+      "flow": "仰头 → 收拢"
+    },
+    {
+      "t": 35.6,
+      "pose": "低头含笑、双手交叠",
+      "situation": "对面说「那你可叫我 Y」",
+      "action": "低头、笑、双手叠在胸前",
+      "energy": "中低",
+      "flow": "收拢 → 笑"
+    },
+    {
+      "t": 36.6,
+      "pose": "抬头应答、手在胸前",
+      "situation": "决定回应，不再装死",
+      "action": "抬头、开口、手仍叠在胸前",
+      "energy": "中",
+      "flow": "笑 → 应答"
+    }
+  ],
+  "notes": [
+    "特写卡：只取肖像窗（925,230 550×672，头到裙摆），1:1 原尺寸，48 色；给片子特写 / 舞台 pane 用。",
+    "不是新画面：与高清版同一份 crop、同一套量化，只是去掉聊天窗，尺寸 550×672。",
+    "public 判 true：同源，发起人 2026-11-10 授权；license 仍 unlicensed，书面许可待补。",
+    "帧 1.11 MB/帧（550×672×3），6 帧约 6.7 MB；按 ADR-0004 属成片级分辨率，允许进 git。",
+    "时间列是节拍参照，量化不读节拍。"
+  ]
+}

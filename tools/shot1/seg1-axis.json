@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 148,
+  "tracks": [
+    {
+      "name": "char",
+      "segments": [
+        {"unit": "awake-loading", "start": 0, "end": 148, "t0": 0, "t1": 148, "fill": "hold"}
+      ]
+    }
+  ]
+}

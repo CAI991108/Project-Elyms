@@ -1,0 +1,104 @@
+{
+  "generated_by": "tools/shot1/seg1.py + seg2.py + stitch.py (profile 1440p)",
+  "tag": "shot1-v0.0.2",
+  "profile": {
+    "name": "1440p",
+    "ui_scale": 1.25,
+    "scene": [
+      2560,
+      1440
+    ],
+    "output": [
+      2560,
+      1440
+    ],
+    "fps": 30,
+    "frames": 584,
+    "duration_s": 19.4667,
+    "capture": "eDP-2 2560x1600 @ scale 1.0, scene (0,0), crop 2560x1440+0+0, 1:1",
+    "content_top": 33
+  },
+  "bar": {
+    "path": "assets/bar/omarchy-shell-bar-2k-1.25x.png",
+    "bytes": 77012,
+    "sha256": "c3af0d97ea06417da32bcfaef5c5748eb2ff3e6761e69804b3ddd502d0228fdb",
+    "scale": 1.25,
+    "height": 33,
+    "composited": "stitch.py overlay=0:0:shortest=1",
+    "note": "real Omarchy shell bar captured at scale 1.25 on workspace 9; clock/icons baked; opaque strip includes the capture wallpaper"
+  },
+  "audio": {
+    "base": "silent only (no BGM, per #40) - this is the delivery base",
+    "preview": "silent 720p preview of the no-BGM base",
+    "bgm_preview": {
+      "path": "work/shot1/archive/2026-11-21-2k-review/renders/shot1-v0.0.2-1440p-bgm-preview.mp4",
+      "review_only": true,
+      "note": "source BGM 0-19.4667, no loudnorm; archived, NOT a delivery base"
+    },
+    "delivery_mix": "#40 / #11"
+  },
+  "sources": {
+    "seg1": {
+      "path": "work/shot1/renders/seg1-v0.0.2-1440p-silent.mp4",
+      "frames": 148,
+      "duration_s": 4.933,
+      "sha256": "2ad0ac32ca689326f1ce4d1fe4b8c5616b5253ccc98587e1374ab58e006f03ba"
+    },
+    "seg2": {
+      "path": "work/shot1/renders/seg2-v0.0.2-1440p-silent.mp4",
+      "frames": 436,
+      "duration_s": 14.533,
+      "sha256": "387890e0ba710daf91e6776fb5512d675294fdf3d0e4c62bd0663921c57f2b64"
+    }
+  },
+  "local": {
+    "shot1-v0.0.2-1440p-silent.mp4": {
+      "path": "work/shot1/renders/shot1-v0.0.2-1440p-silent.mp4",
+      "bytes": 15577957,
+      "sha256": "2114ded0fcff44ed67dbd04114fb07479c6a83423e357024ef9f189d9ff5bc96"
+    },
+    "shot1-v0.0.2-1440p-720p-preview.mp4": {
+      "path": "work/shot1/renders/shot1-v0.0.2-1440p-720p-preview.mp4",
+      "bytes": 3266462,
+      "sha256": "8334536ddd3670863dbe56bae99a2978e02c9a7417d8ab61395c7830fc5d722c"
+    }
+  },
+  "files": {
+    "assets/shot1/v0.0.2-1440p/README.md": {
+      "path": "assets/shot1/v0.0.2-1440p/README.md",
+      "bytes": 3077,
+      "sha256": "44eb4a6f2e01b9ca987882b33473683aea9ca16f5664bd5f1811347547f2592b"
+    },
+    "assets/shot1/v0.0.2-1440p/contact/shot1-v0.0.2-1440p-contact.jpg": {
+      "path": "assets/shot1/v0.0.2-1440p/contact/shot1-v0.0.2-1440p-contact.jpg",
+      "bytes": 724068,
+      "sha256": "51f781ac46c6d818431809fe91c0cf5fd5a81d9e7518ea09adcdf9c83068955f"
+    }
+  },
+  "decision": "docs/shot1/2K-RERECORD-2026-11-21.md",
+  "notes": [
+    "v0.0.1 untouched; this is a separate 2K asset set.",
+    "BGM preview is not a delivery base.",
+    "The phone window is the final A/U3 animation at 800x1350, played in mpv with Hyprland opacity 0.65; the clip itself is silent.",
+    "P3 modem header reads ATDT 316651.",
+    "The shell bar is a 1.25x real capture composited at the top, not the 1.0 bar recorded in the raw."
+  ],
+  "archive": {
+    "path": "work/shot1/archive/2026-11-21-2k-review",
+    "contains": [
+      "BGM preview (review only)",
+      "test takes",
+      "segment previews/stills",
+      "seam review stills"
+    ]
+  },
+  "external": {
+    "removed": [
+      "assets/shot1/v0.0.2-1440p/preview/shot1-v0.0.2-1440p-720p-preview.mp4",
+      "assets/shot1/v0.0.2-1440p/stills/shot1-v0.0.2-1440p-still-04.9.jpg",
+      "assets/shot1/v0.0.2-1440p/stills/shot1-v0.0.2-1440p-still-08.0.jpg",
+      "assets/shot1/v0.0.2-1440p/stills/shot1-v0.0.2-1440p-still-19.4.jpg"
+    ],
+    "archive": "assets-full-2026-11-30.tar.gz"
+  }
+}

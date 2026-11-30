@@ -1,0 +1,42 @@
+{
+  "generated_by": "tools/shot1/seg1-phone-u3.py",
+  "variant": "A / PIXEL / U3 inset",
+  "frames": 148,
+  "fps": 30,
+  "duration_s": 4.9333,
+  "video": {
+    "width": 640,
+    "height": 1080
+  },
+  "files": {
+    "silent": {
+      "path": "work/shot1/phone-dial/u3/renders/phone-A-u3-640x1080-30fps-silent.mp4",
+      "sha256": "38c55f00331f49a6f90d23ac0f0560233a62c7679ce8a23a089281aa9961274f",
+      "bytes": 2433043
+    },
+    "bgm": {
+      "path": "work/shot1/phone-dial/u3/renders/phone-A-u3-640x1080-30fps-bgm.mp4",
+      "sha256": "24cd7b8316504a9b57147cd70fa15e113415933fa9790d3fe2be77308955c247",
+      "bytes": 2522396
+    },
+    "preview": {
+      "path": "work/shot1/phone-dial/u3/renders/phone-A-u3-360x608-preview.mp4",
+      "sha256": "c722a1fd88d3178ac4e19dbca7f9954fd2ea506059e7dae6457a65f2fa196c77",
+      "bytes": 651381
+    },
+    "contact": {
+      "path": "work/shot1/phone-dial/u3/contact/phone-A-u3-contact.png",
+      "sha256": "b7e2921b58fee53a3ceffd5300caa6e87297c34c5dea2279b5cc35cccbb4f7cd",
+      "bytes": 881529
+    },
+    "hero": {
+      "path": "work/shot1/phone-dial/u3/stills/u3-03.30.png",
+      "sha256": "ab412017f5b4e2306c8f9d41d8b3ae3b6b0407ac919aded277d0b287993825c0",
+      "bytes": 350209
+    },
+    "audio_env": {
+      "path": "work/shot1/phone-dial/u3/audio_env.json",
+      "sha256": "117211228bed101de5be08287b78a886e6324223bcd5274c07b86ad686c3d4e6"
+    }
+  }
+}

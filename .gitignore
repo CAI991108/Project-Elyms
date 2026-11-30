@@ -1,0 +1,51 @@
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 依赖与构建
+node_modules/
+target/
+dist/
+__pycache__/
+.venv/
+venv/
+
+# 日志与临时
+*.log
+.tmp/
+
+# 本地配置与密钥（下一阶段会用到 TTS / LLM key）
+.env
+.env.*
+!.env.example
+
+# 原始视频素材（体量大、来源与版权待核，仅本地，见 assets/README.md）
+assets/raw/
+
+# shot0 pose 原件：像素不进 git（1,783 帧 / rgb 623.4 MB + rgba 669.9 MB）；
+# 进 git 的是索引（manifest.json + 接触表 + preview.mp4，共 60 文件 / 11.5 MB）。
+# 要改成「原件进 git」：删这两行 + 在 .gitattributes 加
+#   assets/shot0/**/rgb/*.png filter=lfs
+# 并在两台机上都 git lfs install。见 docs/ASSETS-INVENTORY-2026-11-13.md §8。
+assets/shot0/**/rgb/
+assets/shot0/**/rgba/
+
+# 工作区（工具二进制、解包产物、一次性实验；只跟踪 README，见 work/README.md）
+work/*
+!work/README.md
+
+# 密钥材料（永不入库）
+keys.local.*
+*.aeskey
+
+# 渲染 / 语音产物（生成的视频、音频、帧缓存）
+out/
+*.pyc
+.pytest_cache/
+.ruff_cache/

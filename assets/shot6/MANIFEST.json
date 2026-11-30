@@ -1,0 +1,77 @@
+{
+  "current": "0.0.2",
+  "shot": "shot6",
+  "date": "2026-11-22",
+  "versions": {
+    "0.0.2": {
+      "resolution": "2560x1440",
+      "frames": 222,
+      "duration": 7.4,
+      "base": {
+        "file": "shot6-v0.0.2-1440p-sfx.mp4",
+        "note": "no-BGM base per #40 (picture + SFX)",
+        "size_bytes": 8149402,
+        "sha256": "5c74f2a21ae8e7466806fd9647a0e7382c3475a9cfdfcda0fff81d6efa4f0441",
+        "video": "h264 High 2560x1440 30fps level 5.1",
+        "audio": "aac 48000 stereo 320k (SFX only)",
+        "removed_local": "2026-11-30"
+      },
+      "silent": {
+        "file": "shot6-v0.0.2-1440p-silent.mp4",
+        "size_bytes": 8060830,
+        "sha256": "8d1426eea73df62fe92ff8bbf804d894199b982b086801361446dd04daa40bfc",
+        "local_path": "work/shot6/base/v0.0.2-2k/shot6-v0.0.2-1440p-silent.mp4"
+      },
+      "preview": {
+        "file": "v0.0.2-1440p/preview/shot6-v0.0.2-720p-preview.mp4",
+        "size_bytes": 2503245,
+        "sha256": "bdfd0bf01369f58863df333398d0376174eef5ba6595f647654181ce5177f76d",
+        "removed": "2026-11-30",
+        "external": "assets-full-2026-11-30.tar.gz"
+      },
+      "contact": {
+        "file": "v0.0.2-1440p/contact/shot6-v0.0.2-contact.jpg",
+        "size_bytes": 1657658,
+        "sha256": "dd6bdc81487edbd1fe8a556a029ee07d1636c9f021e2f2222130a70a93af373c"
+      },
+      "manifest": "v0.0.2-1440p/MANIFEST.json",
+      "tag": "shot6-v0.0.2",
+      "docs": "docs/shot6/2K-RENDER-2026-11-22.md",
+      "stills_external": {
+        "archive": "assets-full-2026-11-30.tar.gz",
+        "dir": "v0.0.2-1440p/stills/",
+        "removed": "2026-11-30"
+      }
+    },
+    "0.0.1": {
+      "resolution": "1920x1080",
+      "frames": 222,
+      "duration": 7.4,
+      "base": {
+        "file": "shot6-v0.0.1-1080p-bgm-sfx.mp4",
+        "size_bytes": 4839622,
+        "sha256": "763a50b4749d943c50d1bb7c55e56c2755950f0aad76163f53e78bc0bb1f20c1",
+        "note": "frozen; local base removed 2026-11-30; see tag shot6-v0.0.1",
+        "removed_local": "2026-11-30"
+      },
+      "preview": {
+        "removed": "2026-11-30",
+        "note": "旧 720p 已删；见 tag shot6-v0.0.1"
+      },
+      "contact": {
+        "removed": "2026-11-30",
+        "note": "旧 16 格 contact 已删；见 tag shot6-v0.0.1"
+      },
+      "tag": "shot6-v0.0.1"
+    }
+  },
+  "sound": {
+    "bgm_source": "assets/audio/BV1NWxT6cEEe - 《异环》曳尔沐EP丨Here we are again.mp3",
+    "base_audio": "SFX only (#40); BGM is laid once in the film",
+    "bgm_preview_range": "71.610-78.990 (reference only)"
+  },
+  "code": "tools/shot6/prototype_shot6.py",
+  "build": "tools/shot6/assemble_shot6_2k.py",
+  "film": "docs/film/README.md",
+  "note": "Base stays local; this index, previews, contacts and 2K stills are in git."
+}

@@ -1,0 +1,51 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/05_02m45s-02m51s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 02:45–02:51 段（143 帧 / 5.96 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像；存档弹窗不进帧，手群 / 闪电留在背景"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-clip05-portrait-pose-320x120-2026-11-11",
+  "grid": {
+    "cols": 320,
+    "rows": 120
+  },
+  "portrait": {
+    "w": 320,
+    "h": 240
+  },
+  "crop": {
+    "x": 690,
+    "y": 135,
+    "w": 640,
+    "h": 480
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 5.964
+  },
+  "fps": 1,
+  "palette_colors": 32,
+  "keys": [
+    {"t": 0.000, "pose": "低头垂眼、双手垂放", "situation": "压迫开场", "action": "垂眼", "energy": "低"},
+    {"t": 0.250, "pose": "微抬眼、头略侧", "situation": "被注视", "action": "抬眼", "energy": "中低"},
+    {"t": 1.000, "pose": "侧头垂眼、抿嘴", "situation": "沉默", "action": "侧头", "energy": "低"},
+    {"t": 3.583, "pose": "静立垂手、眼向下", "situation": "等待", "action": "站定", "energy": "低"},
+    {"t": 3.792, "pose": "垂手、眼向前", "situation": "预备", "action": "站定", "energy": "低"},
+    {"t": 3.875, "pose": "手到眉前、眯眼", "situation": "遮挡", "action": "遮眉", "energy": "中"},
+    {"t": 4.042, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.125, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"}
+  ],
+  "table": "docs/habit/2026-11-11-clip-05-portrait-320x120.md",
+  "output_hint": "assets/bundles/clip-05-2026-11-11",
+  "notes": [
+    "4:3 取景 640×480 → 320×240；头 + 肩 + 手，不切额头，装得下抬手。",
+    "8 个姿态与 550×336 单元同一批；只裁她的肖像，不含存档弹窗。",
+    "手群 / 闪电 / 故障条纹留在背景里；不抠剪影，直接裁真图后共享调色板量化（32 色）。",
+    "没取「双手捂耳」段：2.5–2.95 s 的故障条纹把脸切碎，按「渲染清楚合理」舍弃；要在片子里用压迫姿态，用 160×90 动画的抬手遮眉。",
+    "两重 / 三重残影帧也没进姿态：画面里不止一个她，不是单人特写。"
+  ]
+}

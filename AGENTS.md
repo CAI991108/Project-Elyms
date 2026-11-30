@@ -1,0 +1,44 @@
+# Project Elyms
+
+Agent-facing conventions for this repository.
+
+## 宪章
+
+先读 [docs/CHARTER.md](docs/CHARTER.md)：六条不变式 + 附则。任何方案与它冲突，都以它为准；要改它，走一次 L0 级决定。
+
+## 当前工作
+
+- **模式**：收敛 / to-spec / 骨架（2026-11-08 起）。不再做纯调研；每个调研都要落到票、规格或决定。
+- **开工前读**：`docs/NEXT.md` → `docs/inbox/SETTLEMENT-2026-11-09.md`（增量）→ 地图的 `Decisions so far` 与 `Not yet specified`。
+- **地图**：`gh issue list --label wayfinder:map`（阶段一目前一张）。
+- **接票顺序**：Shot 1 / 2 定稿；**Shot 3 v0.0.2 2K 定稿**（2026-11-21）；下一步 **Shot 4 2K**（发起人另做，41.61 s 起）；并行 #13 声音 / #17 片子形态；#9 / #11 是出片入口。
+- **法务口径**：素材许可、书面许可与公开风险由发起人负责；agent 不在每轮重复提醒，只在资产台账记录事实（source / license / public），不新增发布闸门。
+- **没有可接的票时，不要自己发明任务**：先问发起人，再动。
+- **落盘纪律**：先写文件 + commit，再回复；回复里不出现「下面执行」；收尾跑 `git status --short`。
+- **同步检查**：收工跑 `python3 tools/sync_check.py`；两仓必须 0/0，失败就停。
+- **收口**：关票按 `docs/agents/issue-tracker.md` 的 closeout 模板；每次交付做一次 frontier sweep。
+- **投稿节奏**：一天最多 10 条；超过就中途结算；当天结束更新结算文件 + 票 + 雾。
+- **拍第 2 段时必须做第二次取样**（2026-11-17 定）：第 2 段拍完要做一次合并，
+  判据是「改 `seg2.py` 超过 20 行就该抽流水线」。细节见 `docs/film/shots/shot-02.md` 顶部。
+  **开工第 2 段时主动提醒发起人这条。**
+- **两机边界（#34）**：本仓的工作分 **Windows（内容）** 与 **Arch（引擎）** 两台机做，`work/` 两边内容不同。
+  描述「本机有什么」的文档，**标题或开头必须写机器名**；索引见 `docs/ENVIRONMENT.md`。
+  不要把一台机的目录清单当成全仓事实。
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in this repo's GitHub Issues (`CAI991108/Project-Elyms`), driven with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five canonical triage roles use their own names as label strings (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+multi-context — one `GLOSSARY.md` per sub-project, indexed by a root `GLOSSARY-MAP.md`. See `docs/agents/domain.md`.
+
+## 投稿箱
+
+灵感、截图、零散设想一律先落 `docs/inbox/`（状态机 `raw → distilled → ticketed/foggy/decided/parked/rejected`），**不要直接开票**；蒸馏并分流之后再进地图。协议见 `docs/inbox/README.md`，判定树见 `docs/inbox/ROUTING.md`。

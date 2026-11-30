@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "note": "Index only. 2560x1440 bytes stay in work/shot2/renders; audio stays in work/shot2/audio; rebuild and verify with tools/shot2/make_index.py.",
+  "generated_by": "tools/shot2/make_index.py",
+  "shot": "shot2",
+  "title": "First Contact",
+  "tag": "shot2-v0.0.2",
+  "span_s": [
+    19.45,
+    26.38
+  ],
+  "duration_s": 6.933333,
+  "fps": 30,
+  "frames": 208,
+  "resolution": [
+    2560,
+    1440
+  ],
+  "profile": "1440p",
+  "base_versions": {
+    "voice": "shot2-first-contact-1440p-voice.mp4",
+    "silent": "shot2-first-contact-1440p-silent.mp4"
+  },
+  "preview_bgm": "shot2-first-contact-1440p-bgm-preview.mp4",
+  "pipeline": {
+    "render": "python3 tools/shot2/render.py --video --preview",
+    "mix": "python3 tools/shot2/voice_mix.py",
+    "post": "python3 tools/shot2/post.py",
+    "voices": {
+      "hello": {
+        "file": "hello-trim.mp3",
+        "at_s": 2.28,
+        "gain_db": -12.0
+      },
+      "greeting": {
+        "file": "greeting-trim.mp3",
+        "at_s": 3.36,
+        "gain_db": -12.0
+      },
+      "bgm": "preview only, not in base"
+    }
+  },
+  "renders": [
+    {
+      "file": "shot2-first-contact-1440p-voice.mp4",
+      "role": "base-voice",
+      "audio": "voice",
+      "bytes": 14099930,
+      "duration_s": 6.933333,
+      "sha256": "06d9605acc55a3d9ee645772372df12208436cd864056c0fad73918618c58bf0",
+      "width": 2560,
+      "height": 1440,
+      "fps": 30.0,
+      "frames": 208,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "shot2-first-contact-1440p-silent.mp4",
+      "role": "silent",
+      "audio": "none",
+      "bytes": 14001527,
+      "duration_s": 6.933333,
+      "sha256": "497b7b506838a395738a5e021f8e64535ecc0d5e70cc87490399e26323d01ba5",
+      "width": 2560,
+      "height": 1440,
+      "fps": 30.0,
+      "frames": 208,
+      "video_codec": "h264"
+    },
+    {
+      "file": "shot2-first-contact-1440p-bgm-preview.mp4",
+      "role": "preview-bgm",
+      "audio": "voice+bgm",
+      "bytes": 14285758,
+      "duration_s": 6.933333,
+      "sha256": "484f993aeb8865bc9ed795f09b11cdf9b378a8b527c39365c4d5fd48e6af5547",
+      "width": 2560,
+      "height": 1440,
+      "fps": 30.0,
+      "frames": 208,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "shot2-first-contact-1440p-720p-preview.mp4",
+      "role": "preview",
+      "audio": "voice",
+      "bytes": 2274271,
+      "duration_s": 6.933333,
+      "sha256": "fae1329b2a0815aa8bbb3232acbec0db0f17a59595a43e461eedf6c41228623e",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "frames": 208,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "shot2-first-contact-1440p-poster-hello.png",
+      "role": "poster",
+      "audio": "none",
+      "bytes": 3576342,
+      "sha256": "778c438413e50d55abc21805599f0d40fea1329af5325292639c2052a5795573",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "file": "shot2-first-contact-1440p-poster-greeting.png",
+      "role": "poster",
+      "audio": "none",
+      "bytes": 3776021,
+      "sha256": "b4f4d0cbcd0ae8577f83087abce0bdc24b21aa5625401ff208aff8a17d9428c4",
+      "width": 2560,
+      "height": 1440
+    }
+  ],
+  "audio": [
+    {
+      "file": "shot2-bgm.m4a",
+      "role": "bgm-bed",
+      "bytes": 286789,
+      "duration_s": 6.933333,
+      "sha256": "9b6e8261a2ae3a20ddce435deb70aed90e881027f509225f2ae2db9a9c35980b",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "shot2-voice-mix.m4a",
+      "role": "voice-mix",
+      "bytes": 95081,
+      "duration_s": 6.933333,
+      "sha256": "01ec7aaa7032554cf0b7dccceae18cb3ed597435698a788337c70069ee9f39df",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "shot2-bgm-preview-mix.m4a",
+      "role": "bgm-preview-mix",
+      "bytes": 280860,
+      "duration_s": 6.933333,
+      "sha256": "5b608e35c50a9f2b6d83422c782d3a04e59012405bc222fc4b475f038d8c999d",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "hello-trim.mp3",
+      "role": "voice-trim",
+      "bytes": 19780,
+      "duration_s": 0.75,
+      "sha256": "d429f4e1a17ba654c46b068c36047b85e24fe48800d75b364a559534a95a1a29",
+      "audio_codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "greeting-trim.mp3",
+      "role": "voice-trim",
+      "bytes": 57220,
+      "duration_s": 2.306667,
+      "sha256": "7a8ed6f8b26ca728ee8d98c58524743c23c605b10927ac6c6006982d30097f35",
+      "audio_codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "hello-trim-12db.mp3",
+      "role": "voice-reference-12db",
+      "bytes": 19780,
+      "duration_s": 0.75,
+      "sha256": "cdb798b9fee295fc692764736dc4def7004031868f1825c8a91b4eae8f6d100e",
+      "audio_codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "greeting-trim-12db.mp3",
+      "role": "voice-reference-12db",
+      "bytes": 57220,
+      "duration_s": 2.306667,
+      "sha256": "f98a71baff92717154694a091e043f709f72cc840a80adb750cbbd2352497212",
+      "audio_codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "source/hello.mp4",
+      "role": "source",
+      "bytes": 658168,
+      "duration_s": 3.666667,
+      "sha256": "563e4c17c588e08f4f037a2a51e4d636cd72461f3327a9fe672782891524907f",
+      "width": 592,
+      "height": 1280,
+      "fps": 30.0,
+      "frames": 110,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": 44100,
+      "channels": 1
+    },
+    {
+      "file": "source/greeting.mp4",
+      "role": "source",
+      "bytes": 605997,
+      "duration_s": 3.267007,
+      "sha256": "4f447761b69b640f05854a3e728fb567a1395d72b4de8bb25968c43f0935333a",
+      "width": 592,
+      "height": 1280,
+      "fps": 30.0,
+      "frames": 98,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": 44100,
+      "channels": 1
+    }
+  ],
+  "contact": {
+    "bytes": 368451,
+    "sha256": "f3194d52d78b60b0ad4cbc373498e78121693999a91769b05b4bb97c4cf27cd2",
+    "width": 1960,
+    "height": 1120,
+    "file": "contact/shot2-contact-final.jpg"
+  },
+  "preview": {
+    "bytes": 2274271,
+    "duration_s": 6.933333,
+    "sha256": "fae1329b2a0815aa8bbb3232acbec0db0f17a59595a43e461eedf6c41228623e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 208,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "file": "preview/shot2-720p-preview.mp4",
+    "removed": "2026-11-30",
+    "external": "assets-full-2026-11-30.tar.gz"
+  },
+  "stills_external": {
+    "archive": "assets-full-2026-11-30.tar.gz",
+    "count": 3,
+    "removed": "2026-11-30"
+  }
+}

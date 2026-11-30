@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 584,
+  "tracks": [
+    {
+      "name": "char",
+      "segments": [
+        {"unit": "awake-loading", "start": 0, "end": 148, "t0": 0, "t1": 148, "fill": "hold"},
+        {"unit": "pose-01-talk", "start": 0, "end": 145, "t0": 148, "t1": 293, "fill": "hold"},
+        {"unit": "pose-04-talk", "start": 0, "end": 145, "t0": 293, "t1": 438, "fill": "hold"},
+        {"unit": "pose-06-talk", "start": 0, "end": 146, "t0": 438, "t1": 584, "fill": "hold"}
+      ]
+    }
+  ]
+}

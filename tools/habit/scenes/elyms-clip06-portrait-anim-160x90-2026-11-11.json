@@ -1,0 +1,463 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/06_02m56s-03m07s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 02:56–03:07 段（261 帧 / 10.89 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms（自称 Y 的女孩）特写，不含紫发少年 / 窗口边框 / 标题栏 / 字幕"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "segment": {
+    "start": 0.0,
+    "end": 10.886
+  },
+  "output_hint": "assets/bundles/clip-06-2026-11-11",
+  "slug": "elyms-clip06-portrait-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 480,
+    "y": 70,
+    "w": 800,
+    "h": 900
+  },
+  "fps": 30,
+  "palette_colors": 32,
+  "keys": [
+    {
+      "t": 2.4,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.433,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.467,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.5,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.533,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.567,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.6,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.633,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.667,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.7,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.733,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.767,
+      "pose": "正面微笑、睁眼",
+      "situation": "被看着",
+      "action": "微笑",
+      "energy": "低"
+    },
+    {
+      "t": 2.8,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 2.833,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 2.867,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 2.9,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 2.933,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 2.967,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.0,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.033,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.067,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.1,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.133,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.167,
+      "pose": "张口、数据块爬上右脸",
+      "situation": "信号开始不稳",
+      "action": "开口",
+      "energy": "中低"
+    },
+    {
+      "t": 3.2,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.233,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.267,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.3,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.333,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.367,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.433,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.467,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.5,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.533,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.567,
+      "pose": "说话、右眼故障泪",
+      "situation": "解释 / 邀请",
+      "action": "开口",
+      "energy": "中"
+    },
+    {
+      "t": 3.6,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.633,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.667,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.7,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.733,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.767,
+      "pose": "抿嘴浅笑、睁眼",
+      "situation": "等回应",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 3.8,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 3.833,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 3.867,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 3.9,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 3.933,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 3.967,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.0,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.033,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.067,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.1,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.133,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.167,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.2,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.233,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.267,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.3,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.333,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    },
+    {
+      "t": 4.367,
+      "pose": "闭眼、故障条压眼",
+      "situation": "信号断 / 过载",
+      "action": "闭眼",
+      "energy": "低"
+    }
+  ],
+  "notes": [
+    "160×90 cell = 160×180 px；从 800×900 取景（x=480,y=70）缩到 160×180。",
+    "60 帧 / 30 fps / 2.0 s：2.40–4.37 s 的真实逐帧（微笑 / 数据故障 / 说话 / 眨眼+故障条），23.976→30 采样，不是插值。",
+    "循环接缝：故障条闭眼硬切回微笑；不是无缝循环。",
+    "只裁 Elyms（自称 Y 的女孩）特写：不含紫发少年、窗口边框、标题栏、字幕。",
+    "背景是故障场景，不抠剪影。"
+  ]
+}

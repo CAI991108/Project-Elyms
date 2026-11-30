@@ -1,0 +1,465 @@
+{
+  "slug": "elyms-portrait-cutout-anim-160x90-2026-11-11",
+  "sequence": true,
+  "layout": "portrait",
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 1005,
+    "y": 265,
+    "w": 420,
+    "h": 472
+  },
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/01_00m28s-00m37s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 00:28–00:37 段；发起人 2026-11-10 授权直接用官方画面；只裁肖像窗，抠剪影后背景留纯洋红键"
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 8.59
+  },
+  "fps": 30,
+  "palette_colors": 24,
+  "mask": true,
+  "mask_erode": 1,
+  "background": "key",
+  "public": true,
+  "keys": [
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 1.0,
+      "pose": "双手叉腰、低头侧视",
+      "situation": "站定打量",
+      "action": "叉腰立姿",
+      "energy": "低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 2.6,
+      "pose": "右手扶腰、侧头抬眼",
+      "situation": "对方发来一句",
+      "action": "侧头看他",
+      "energy": "中低"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 3.4,
+      "pose": "前倾、手抬到胸前、抬眼",
+      "situation": "被问到要害",
+      "action": "前倾追问",
+      "energy": "中"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 5.2,
+      "pose": "张口惊呼、手抬到脸侧",
+      "situation": "听到意料之外的话",
+      "action": "惊呼",
+      "energy": "高"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 6.2,
+      "pose": "抱臂低头、开口说话",
+      "situation": "解释自己的来历",
+      "action": "抱臂低语",
+      "energy": "中低"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    },
+    {
+      "t": 8.2,
+      "pose": "近景张口、手按胸口",
+      "situation": "说完最后一句",
+      "action": "按胸表态",
+      "energy": "中"
+    }
+  ],
+  "output_hint": "assets/bundles/clip-01-cutout-2026-11-11",
+  "notes": [
+    "透明背景版：背景一律写纯洋红 #FF00FF（255,0,255）当键；契约 v2 的 ppm-p6 没有 alpha 通道，这是唯一的透明表达。",
+    "抠剪影：对边框环拟二次曲面算背景渐变 → 从边框灌水（容差 16）→ 反选 → 留最大连通块 → 4 邻域腐蚀 1 px。",
+    "和 elyms-portrait-anim-160x90-2026-11-11 同一批 60 帧、同一取景、同一 30 fps 姿态循环，只是背景换成键色。",
+    "用的时候把 #FF00FF 当透明：渲染端先判等再合成；不要对键色做半透明混合。"
+  ],
+  "mask_mode": "fit"
+}

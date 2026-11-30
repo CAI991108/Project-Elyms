@@ -1,0 +1,63 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/05_02m45s-02m51s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 02:45–02:51 段（143 帧 / 5.96 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像，抠剪影后背景留纯洋红键"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": true,
+  "slug": "elyms-clip05-portrait-cutout-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 760,
+    "y": 125,
+    "w": 500,
+    "h": 562
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 5.964
+  },
+  "fps": 30,
+  "palette_colors": 32,
+  "keys": [
+    {"t": 3.583, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.625, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.667, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.792, "pose": "垂手、眼向前", "situation": "预备", "action": "站定", "energy": "低"},
+    {"t": 3.833, "pose": "右手抬起、眼半闭", "situation": "抬手遮挡", "action": "抬手", "energy": "中"},
+    {"t": 3.875, "pose": "手到眉前、眯眼", "situation": "遮挡", "action": "遮眉", "energy": "中"},
+    {"t": 3.917, "pose": "手在眉前、眯眼", "situation": "遮挡", "action": "遮眉", "energy": "中"},
+    {"t": 4.042, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.083, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.125, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"}
+  ],
+  "output_hint": "assets/bundles/clip-05-cutout-2026-11-11",
+  "notes": [
+    "透明背景版：背景一律写纯洋红 #FF00FF（255,0,255）当键；契约 v2 的 ppm-p6 没有 alpha 通道，这是唯一的透明表达。",
+    "抠剪影走 tools/habit/cutout_glitch.py：亮度 max(R,G,B) > 150 + 饱和度 max-min <= 110 → 去小块 → 闭运算 1 px → 保留 >=1500 px 的块 → 灌水填洞 → 裁掉 4 px 边框 → 去 40 px 以下碎点；不装模型。",
+    "和 elyms-clip05-portrait-anim-160x90-2026-11-11 同一批 15 帧、同一取景、同一 30 fps 动效，只是背景换成键色。",
+    "已知边界：她手边那块青/品红玻璃碎片是源片叠在她手前的故障特效，抠像会一起留下；边缘是二值硬边；底部是裁切线；边框有少量故障条残留。",
+    "用的时候把 #FF00FF 当透明：渲染端先判等再合成；不要对键色做半透明混合。"
+  ],
+  "mask_mode": "bright",
+  "mask_threshold": 150,
+  "mask_pink": false,
+  "mask_erode": 1,
+  "background": "key"
+}

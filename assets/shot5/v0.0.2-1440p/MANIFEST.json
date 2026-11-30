@@ -1,0 +1,91 @@
+{
+  "version": "0.0.2",
+  "shot": "shot5",
+  "date": "2026-11-22",
+  "base": {
+    "file": "shot5-v0.0.2-1440p-bgm.mp4",
+    "previous": "work/shot5/base/v0.0.1/shot5-v0.0.1-1080p-bgm.mp4 (frozen 1080p review proxy; not superseded)",
+    "local_path": "work/shot5/base/v0.0.2-2k/shot5-v0.0.2-1440p-bgm.mp4",
+    "duration": 15.233333,
+    "frames": 457,
+    "size_bytes": 13589867,
+    "sha256": "b024fe9963308bae5fa36b8a5083f72899690c4c68a43e9d6962067ba110dd44",
+    "video": "h264 High 2560x1440 30fps level 5.1",
+    "audio": "aac 48000 stereo 320k",
+    "bit_rate": 6802933
+  },
+  "preview": {
+    "file": "preview/shot5-v0.0.2-720p-preview.mp4",
+    "size_bytes": 3690055,
+    "sha256": "0ef039fa1dd9a3e87936f217b60cc16cdb0b211a7327c007d89f6883b4a8cbd8",
+    "removed": "2026-11-30",
+    "external": "assets-full-2026-11-30.tar.gz"
+  },
+  "contact": {
+    "file": "contact/shot5-v0.0.2-contact.jpg",
+    "size_bytes": 951457,
+    "sha256": "4248671cc2e7e96fbfd93be3892f9bc3e29d05fa91b940098fc2e3668ca0295b"
+  },
+  "verify": {
+    "file": "verify.json",
+    "note": "local acceptance report (probe / bar / fade / seams)",
+    "exists": true
+  },
+  "segments": [
+    {
+      "role": "handoff / shot4 2K tail -> [ 好呀 ] -> collapse",
+      "duration": 0.3,
+      "frames": 9,
+      "source": "work/shot5/assets/shot4-last-2k.png"
+    },
+    {
+      "role": "seg1 / 拍 (stage + 4 stalls + shots + annotate)",
+      "duration": 7.1,
+      "frames": 213,
+      "source": "tools/shot5/prototype_shot5.py scene_stage"
+    },
+    {
+      "role": "seg2 / 留 (scrapbook + transcode + screensaver)",
+      "duration": 2.767,
+      "frames": 83,
+      "source": "tools/shot5/prototype_shot5.py scene_keep"
+    },
+    {
+      "role": "desktop (photo wall + live cam + selfie + widget)",
+      "duration": 5.067,
+      "frames": 152,
+      "source": "tools/shot5/prototype_shot5.py scene_desktop"
+    }
+  ],
+  "total": 15.233333,
+  "scale": "S = 4/3 (1080p design layout x 4/3, native 2K type; c2 pose NEAREST)",
+  "bar": {
+    "source": "assets/bar/omarchy-shell-bar-2k-1.25x.png",
+    "size": "2560x33 native (1080p proxy 1920x26 = 0.75x)",
+    "date": "周六 21 11月",
+    "clock": "14:32 (0.30-10.17) -> 14:47 (10.17-15.23)",
+    "patch": "baked 16:01 glyph box only (2K x 1206-1352); the coffee cup and the four weather icons stay"
+  },
+  "decisions": "D1 no end fade / D2 shot1 2K bar 14:32-14:47 / D3 144px widget toast + 13.60 click / D4 I LIKE ELYMS BTW 64px / D5 photo wall 14:32:07-14:45:46 / D7 3 clipboard shots / D8 cam://elyms / D9 OCR text in the screenshot",
+  "bgm": {
+    "source": "assets/audio/BV1NWxT6cEEe - 《异环》曳尔沐EP丨Here we are again.mp3",
+    "range": "56.380-71.610",
+    "gain": 0.85,
+    "sfx": "work/shot5/sfx/shot5-sfx.wav",
+    "sfx_gain": 0.85,
+    "mix": "amix normalize=0, alimiter 0.95, AAC 320k",
+    "voice": false
+  },
+  "build_doc": "docs/shot5/2K-BUILD-2026-11-22.md",
+  "code": "tools/shot5/prototype_shot5.py",
+  "assemble": "tools/shot5/assemble_shot5_2k.py",
+  "check": "tools/shot5/check_shot5_2k.py",
+  "review": "work/shot5/review-2k/ (local)",
+  "docs": "docs/film/shots/shot-05.md",
+  "note": "Base stays local; preview, contact, stills and this index are in git.",
+  "stills_external": {
+    "archive": "assets-full-2026-11-30.tar.gz",
+    "count": 6,
+    "removed": "2026-11-30"
+  }
+}

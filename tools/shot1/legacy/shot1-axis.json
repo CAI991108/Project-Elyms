@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 584,
+  "tracks": [
+    {
+      "name": "char",
+      "segments": [
+        {"unit": "awake-loading", "start": 0, "end": 198, "t0": 0, "t1": 198, "fill": "hold"},
+        {"unit": "pose-04-idle", "start": 0, "end": 90, "t0": 198, "t1": 584, "fill": "loop"}
+      ]
+    }
+  ]
+}

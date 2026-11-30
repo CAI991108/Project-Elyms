@@ -1,0 +1,462 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/02_01m46s-01m57s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 01:46–01:57 段（262 帧 / 10.93 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像，不含手机聊天窗 / 爱心 / 消息 / 小头像"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-clip02-portrait-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 650,
+    "y": 145,
+    "w": 484,
+    "h": 545
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 10.927
+  },
+  "fps": 30,
+  "palette_colors": 32,
+  "keys": [
+    {
+      "t": 9.0,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.033,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.067,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.1,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.133,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.167,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.2,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.233,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.267,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.3,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.333,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.367,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.4,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.433,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.467,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.5,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.533,
+      "pose": "抱臂、闭眼低头",
+      "situation": "听对方说",
+      "action": "抱臂",
+      "energy": "低"
+    },
+    {
+      "t": 9.567,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.6,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.633,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.667,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.7,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.733,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.767,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.8,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.833,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.867,
+      "pose": "抱臂、睁眼",
+      "situation": "重新看过来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 9.9,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 9.933,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 9.967,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.0,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.033,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.067,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.1,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.133,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.167,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.2,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.233,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.267,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.3,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.333,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.367,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.4,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.433,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.467,
+      "pose": "抱臂、睁眼说话",
+      "situation": "回答",
+      "action": "解释",
+      "energy": "中"
+    },
+    {
+      "t": 10.5,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.533,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.567,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.6,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.633,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.667,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.7,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.733,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.767,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.8,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.833,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.867,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.88,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.88,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 10.88,
+      "pose": "抱臂、侧头浅笑",
+      "situation": "收尾",
+      "action": "浅笑",
+      "energy": "低"
+    }
+  ],
+  "output_hint": "assets/bundles/clip-02-2026-11-11",
+  "notes": [
+    "160×90 cell = 160×180 px；从 484×545 取景缩到 160×180。",
+    "60 帧 / 30 fps / 2.0 s：9.0–10.88 s 的真实逐帧（眼部 / 嘴部 / 头部），23.976→30 采样 + 末尾 4 帧 hold；不是插值。",
+    "循环接缝：浅笑硬切回闭眼低头，读作「听完 → 回应」的循环，不是无缝运动循环。",
+    "选帧避开 VICTORY 叠字与粉色消息气泡；不含聊天窗。"
+  ]
+}

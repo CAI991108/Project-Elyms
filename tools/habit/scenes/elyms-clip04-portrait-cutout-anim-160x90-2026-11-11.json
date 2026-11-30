@@ -1,0 +1,471 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/04_02m37s-02m42s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 02:37–02:42 段（120 帧 / 5.00 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像特写，抠剪影后背景写纯洋红键 #FF00FF；不含窗口边框 / 字幕 / 录制鼠标指针"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": true,
+  "slug": "elyms-clip04-portrait-cutout-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 704,
+    "y": 75,
+    "w": 462,
+    "h": 520
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 5.0
+  },
+  "fps": 30,
+  "palette_colors": 48,
+  "keys": [
+    {
+      "t": 2.85,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 2.883,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 2.917,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 2.95,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 2.983,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 3.017,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 3.05,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 3.083,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 3.117,
+      "pose": "双臂张开、衣摆外翻",
+      "situation": "把话说完",
+      "action": "张臂",
+      "energy": "中"
+    },
+    {
+      "t": 3.15,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.183,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.217,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.25,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.283,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.317,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.35,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.383,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.417,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.45,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.483,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.517,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.55,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.583,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.617,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.65,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.683,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.717,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.75,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.783,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.817,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.85,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.883,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.917,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.95,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 3.983,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 4.017,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 4.05,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 4.083,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 4.117,
+      "pose": "张臂、静止凝视",
+      "situation": "等对方回应",
+      "action": "凝视",
+      "energy": "中低"
+    },
+    {
+      "t": 4.15,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.183,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.217,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.25,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.283,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.317,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.35,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.383,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.417,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.45,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.483,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.517,
+      "pose": "张臂、右眼裂纹、数字残片",
+      "situation": "故障峰值",
+      "action": "故障闪烁",
+      "energy": "中"
+    },
+    {
+      "t": 4.55,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.583,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    },
+    {
+      "t": 4.617,
+      "pose": "张臂、收势凝视",
+      "situation": "镜头将断",
+      "action": "收势",
+      "energy": "低"
+    }
+  ],
+  "notes": [
+    "透明背景版：背景一律写纯洋红 #FF00FF（255,0,255）当键；契约 v2 的 ppm-p6 没有 alpha 通道，这是唯一的透明表达。",
+    "抠剪影：亮度 max(R,G,B) > 110 + 冷色判定（G ≥ R−40 且 B ≥ R−20）→ 最大 8 连通块 → 从边框灌水填洞 → 4 邻域腐蚀 1 px；不装模型。",
+    "和 elyms-clip04-portrait-anim-160x90-2026-11-11 同一批 60 帧、同一取景（x=704,y=75,462×520）、同一 30 fps 动效，只是背景换成键色。",
+    "为什么不用 bright：这一段背景是红 / 品红故障墙，亮度阈值会把红墙和青色手形一起留下；冷色判定按 R 通道把红墙排除，青色手形再被最大连通块丢掉。",
+    "已知边界：呆毛尖与主体之间可能断开 1–2 px；发丝 / 袖口边缘是二值硬边；底部被裁切处没有身体外轮廓；右眼故障碎片会作为角色的一部分保留。",
+    "用的时候把 #FF00FF 当透明：渲染端先判等再合成；不要对键色做半透明混合。"
+  ],
+  "table": "docs/habit/2026-11-11-clip-04-cutout-anim.md",
+  "output_hint": "assets/bundles/clip-04-cutout-2026-11-11",
+  "mask_mode": "cool",
+  "mask_threshold": 110,
+  "mask_g_gap": 40,
+  "mask_b_gap": 20,
+  "mask_erode": 1,
+  "background": "key"
+}

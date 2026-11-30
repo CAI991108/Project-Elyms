@@ -1,0 +1,151 @@
+{
+  "name": "shot1-v0",
+  "fps": 30,
+  "duration": 19.45,
+  "seed": 20261113,
+  "cast": [
+    {
+      "track": "char-1",
+      "class": "elyms-shot1-char-1",
+      "title": "shot1 char 1",
+      "cols": 160,
+      "rows": 90,
+      "pixel_width": 480,
+      "pixel_height": 810,
+      "x": 262,
+      "y": 89,
+      "segments": [
+        {"unit": "pose-01-idle", "start": 0, "end": 90, "from": 0.0, "to": 3.0, "fill": "hold"},
+        {"unit": "pose-01-talk", "start": 0, "end": 180, "from": 3.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-2",
+      "class": "elyms-shot1-char-2",
+      "title": "shot1 char 2",
+      "cols": 160,
+      "rows": 90,
+      "pixel_width": 480,
+      "pixel_height": 810,
+      "x": 2852,
+      "y": 485,
+      "segments": [
+        {"unit": "pose-04-talk", "start": 0, "end": 180, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-3",
+      "class": "elyms-shot1-char-3",
+      "title": "shot1 char 3",
+      "cols": 160,
+      "rows": 90,
+      "pixel_width": 480,
+      "pixel_height": 810,
+      "x": 1557,
+      "y": 357,
+      "segments": [
+        {"unit": "pose-06-talk", "start": 0, "end": 180, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-4",
+      "class": "elyms-shot1-char-4",
+      "title": "shot1 char 4",
+      "cols": 160,
+      "rows": 69,
+      "pixel_width": 480,
+      "pixel_height": 621,
+      "x": 2222,
+      "y": 92,
+      "segments": [
+        {"unit": "c02-pose-02-real", "start": 0, "end": 23, "from": 0.0, "to": 2.0, "fill": "loop"},
+        {"unit": "c02-pose-04-real", "start": 0, "end": 70, "from": 2.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-5",
+      "class": "elyms-shot1-char-5",
+      "title": "shot1 char 5",
+      "cols": 160,
+      "rows": 69,
+      "pixel_width": 480,
+      "pixel_height": 621,
+      "x": 858,
+      "y": 641,
+      "segments": [
+        {"unit": "c02-pose-05-real", "start": 0, "end": 28, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-6",
+      "class": "elyms-shot1-char-6",
+      "title": "shot1 char 6",
+      "cols": 160,
+      "rows": 69,
+      "pixel_width": 480,
+      "pixel_height": 621,
+      "x": 2253,
+      "y": 724,
+      "segments": [
+        {"unit": "c02-pose-01-idle", "start": 0, "end": 90, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-7",
+      "class": "elyms-shot1-char-7",
+      "title": "shot1 char 7",
+      "cols": 160,
+      "rows": 90,
+      "pixel_width": 480,
+      "pixel_height": 810,
+      "x": 1018,
+      "y": 82,
+      "segments": [
+        {"unit": "pose-01", "start": 0, "end": 44, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    },
+    {
+      "track": "char-8",
+      "class": "elyms-shot1-char-8",
+      "title": "shot1 char 8",
+      "cols": 160,
+      "rows": 90,
+      "pixel_width": 480,
+      "pixel_height": 810,
+      "x": 115,
+      "y": 518,
+      "segments": [
+        {"unit": "pose-05-boil", "start": 0, "end": 88, "from": 0.0, "to": 19.45, "fill": "loop"}
+      ]
+    }
+  ],
+  "terminals": [
+    {
+      "class": "elyms-shot1-term-a",
+      "title": "shot1 term A",
+      "cols": 160,
+      "rows": 26,
+      "x": 1500,
+      "y": 60,
+      "script": "term-a.sh"
+    },
+    {
+      "class": "elyms-shot1-term-b",
+      "title": "shot1 term B",
+      "cols": 160,
+      "rows": 26,
+      "x": 1500,
+      "y": 700,
+      "script": "term-b.sh"
+    }
+  ],
+  "cues": [
+    {"t": 2.5, "track": "char-4", "x": 2350, "y": 700},
+    {"t": 5.0, "track": "char-6", "x": 1700, "y": 80},
+    {"t": 7.5, "track": "char-2", "x": 1200, "y": 500},
+    {"t": 10.0, "track": "char-8", "x": 800, "y": 80},
+    {"t": 12.5, "track": "char-5", "x": 2000, "y": 500},
+    {"t": 15.0, "track": "char-1", "x": 600, "y": 400},
+    {"t": 17.5, "track": "char-7", "x": 2500, "y": 700}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 436,
+  "tracks": [
+    {
+      "name": "char",
+      "segments": [
+        {"unit": "char", "start": 0, "end": 436, "t0": 0, "t1": 436, "fill": "hold"}
+      ]
+    }
+  ]
+}

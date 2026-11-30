@@ -1,0 +1,57 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/05_02m45s-02m51s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 02:45–02:51 段（143 帧 / 5.96 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像；存档弹窗不进帧，手群 / 闪电留在背景"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-clip05-portrait-anim-160x90-2026-11-11",
+  "sequence": true,
+  "grid": {
+    "cols": 160,
+    "rows": 90
+  },
+  "portrait": {
+    "w": 160,
+    "h": 180
+  },
+  "crop": {
+    "x": 760,
+    "y": 125,
+    "w": 500,
+    "h": 562
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 5.964
+  },
+  "fps": 30,
+  "palette_colors": 32,
+  "keys": [
+    {"t": 3.583, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.625, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.667, "pose": "低头垂眼、双手垂放", "situation": "压迫逼近", "action": "站定", "energy": "低"},
+    {"t": 3.792, "pose": "垂手、眼向前", "situation": "预备", "action": "站定", "energy": "低"},
+    {"t": 3.833, "pose": "右手抬起、眼半闭", "situation": "抬手遮挡", "action": "抬手", "energy": "中"},
+    {"t": 3.875, "pose": "手到眉前、眯眼", "situation": "遮挡", "action": "遮眉", "energy": "中"},
+    {"t": 3.917, "pose": "手在眉前、眯眼", "situation": "遮挡", "action": "遮眉", "energy": "中"},
+    {"t": 4.042, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.083, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.125, "pose": "手遮眉、抬眼看", "situation": "防御定势", "action": "遮眉", "energy": "中低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"},
+    {"t": 4.167, "pose": "手放下、垂眼看", "situation": "回稳", "action": "放下", "energy": "低"}
+  ],
+  "output_hint": "assets/bundles/clip-05-2026-11-11",
+  "notes": [
+    "160×90 cell = 160×180 px；从 500×562 取景缩到 160×180。",
+    "15 帧 / 30 fps / 0.5 s：3.583–4.167 s 的真实逐帧（站立 → 抬手遮眉 → 放下），跳过 3.708 / 3.750 / 3.958 / 4.000 四个被故障条纹压住脸的源帧；末尾 5 帧 hold。",
+    "循环接缝：放下后站定，接回开头站定，是「抬手 — 放下」的近无缝循环；中间没有插值。",
+    "只裁她的肖像：手群、闪电、故障条纹留在背景里；不含存档弹窗（`是否读取存档？` + YES）。"
+  ]
+}

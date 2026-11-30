@@ -1,0 +1,99 @@
+{
+  "source": {
+    "path": "assets/raw/clips/BV1PWxT6cE4E_p1/03_01m58s-02m08s.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片 01:58–02:08 段（239 帧 / 9.97 s，头尾干净版）；发起人 2026-11-10 授权直接用官方画面，权限由其与官方沟通；只裁 Elyms 肖像，不含右下角 Y 聊天小窗"
+  },
+  "public": true,
+  "layout": "portrait",
+  "mask": false,
+  "slug": "elyms-clip03-portrait-pose-320x120-2026-11-11",
+  "grid": {
+    "cols": 320,
+    "rows": 120
+  },
+  "portrait": {
+    "w": 320,
+    "h": 240
+  },
+  "crop": {
+    "x": 1300,
+    "y": 270,
+    "w": 400,
+    "h": 300
+  },
+  "segment": {
+    "start": 0.0,
+    "end": 9.9
+  },
+  "fps": 1,
+  "palette_colors": 32,
+  "keys": [
+    {
+      "t": 0.6,
+      "pose": "睁眼、微讶、看左",
+      "situation": "被叫住 / 抬头",
+      "action": "抬眼",
+      "energy": "低"
+    },
+    {
+      "t": 2.5,
+      "pose": "睁眼、侧看、抿唇",
+      "situation": "听 / 打量",
+      "action": "侧看",
+      "energy": "低"
+    },
+    {
+      "t": 3.0,
+      "pose": "睁眼、直视、微蹙",
+      "situation": "认真",
+      "action": "凝视",
+      "energy": "低"
+    },
+    {
+      "t": 3.85,
+      "pose": "睁眼、浅笑、侧头",
+      "situation": "释然",
+      "action": "浅笑",
+      "energy": "低"
+    },
+    {
+      "t": 4.5,
+      "pose": "半闭眼、侧头浅笑",
+      "situation": "被逗 / 回应",
+      "action": "笑",
+      "energy": "中低"
+    },
+    {
+      "t": 5.2,
+      "pose": "半睁眼、侧看",
+      "situation": "看回来",
+      "action": "抬眼",
+      "energy": "中低"
+    },
+    {
+      "t": 7.5,
+      "pose": "闭眼低头、开口",
+      "situation": "低声",
+      "action": "低语",
+      "energy": "低"
+    },
+    {
+      "t": 9.0,
+      "pose": "闭眼低头、抿唇",
+      "situation": "收住",
+      "action": "沉默",
+      "energy": "低"
+    }
+  ],
+  "table": "docs/habit/2026-11-11-clip-03-portrait-320x120.md",
+  "output_hint": "assets/bundles/clip-03-2026-11-11",
+  "notes": [
+    "4:3 取景 400×300 → 320×240；头 + 肩，不切额头；不含右下角 Y 聊天小窗。",
+    "8 个姿态与 550×336 单元同一批；fps=1，每帧 hold 1 s。",
+    "选帧避开 6.2–6.6 s 的 glitch 叠层；8 个姿态全部来自 0.6–5.2 s 与 7.5–9.0 s 的干净窗口。",
+    "不抠剪影：背景是存档菜单列表；直接裁窗内真图后共享调色板量化。",
+    "姿态时间：0.60 / 2.50 / 3.00 / 3.85 / 4.50 / 5.20 / 7.50 / 9.00 s。"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "elyms-chatbox-full-2026-11-10",
+  "fps": 1,
+  "grid": {
+    "cols": 320,
+    "rows": 120
+  },
+  "portrait": {
+    "w": 155,
+    "h": 189
+  },
+  "palette_colors": 24,
+  "crop": {
+    "x": 925,
+    "y": 230,
+    "w": 550,
+    "h": 672
+  },
+  "segment": {
+    "start": 28.2,
+    "end": 37.3
+  },
+  "public": true,
+  "output_hint": "work/habit/bundle",
+  "source": {
+    "path": "assets/raw/bilibili/BV1PWxT6cE4E_p1 - 《异环》特别剧情短片丨X+Y=10KB世界 p01 【中】《异环》特别剧情短片丨X+Y=10KB世界.mp4",
+    "class": "A",
+    "license": "unlicensed",
+    "note": "B 站官方号「异环」特别剧情短片，00:28–00:37 的聊天窗镜头；只作 L3 参照与内部研究"
+  },
+  "keys": [
+    {
+      "t": 30.1,
+      "pose": "叉腰低头、张口",
+      "situation": "消息发出去，对面没声",
+      "action": "双手叉腰、低头盯输入框、嘴微张",
+      "energy": "中",
+      "flow": "站立待机 → 叉腰质问",
+      "cursor": true,
+      "messages": [
+        {
+          "time": "19:45",
+          "text": "HEY",
+          "mine": false
+        },
+        {
+          "time": "19:45",
+          "text": "WHO R U",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        }
+      ]
+    },
+    {
+      "t": 32.0,
+      "pose": "侧倾垂眼、收手",
+      "situation": "对面连发三个 X，读不懂",
+      "action": "重心偏一侧、头低垂、眼半闭、手扶腰",
+      "energy": "低",
+      "flow": "叉腰 → 侧倾",
+      "cursor": false,
+      "messages": [
+        {
+          "time": "19:45",
+          "text": "HEY",
+          "mine": false
+        },
+        {
+          "time": "19:45",
+          "text": "WHO R U",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        }
+      ]
+    },
+    {
+      "t": 33.2,
+      "pose": "仰头张口、抬肩",
+      "situation": "被当成 X 的那个瞬间",
+      "action": "头后仰、张口、肩膀抬起",
+      "energy": "高",
+      "flow": "侧倾 → 仰头抗议",
+      "cursor": true,
+      "messages": [
+        {
+          "time": "19:45",
+          "text": "HEY",
+          "mine": false
+        },
+        {
+          "time": "19:45",
+          "text": "WHO R U",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "CALL ME Y?",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        }
+      ]
+    },
+    {
+      "t": 34.4,
+      "pose": "垂头收手、闭眼",
+      "situation": "对面问「你是想说你叫 X 吗？」",
+      "action": "低头、双手收到胸前、闭眼",
+      "energy": "低",
+      "flow": "仰头 → 收拢",
+      "cursor": false,
+      "messages": [
+        {
+          "time": "19:45",
+          "text": "HEY",
+          "mine": false
+        },
+        {
+          "time": "19:45",
+          "text": "WHO R U",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "CALL ME Y?",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:47",
+          "text": "X",
+          "mine": false
+        }
+      ]
+    },
+    {
+      "t": 35.6,
+      "pose": "低头含笑、双手交叠",
+      "situation": "对面说「那你可叫我 Y」",
+      "action": "低头、笑、双手叠在胸前",
+      "energy": "中低",
+      "flow": "收拢 → 笑",
+      "cursor": true,
+      "messages": [
+        {
+          "time": "19:45",
+          "text": "WHO R U",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "CALL ME Y?",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:47",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:47",
+          "text": "STILL THERE?",
+          "mine": false
+        }
+      ]
+    },
+    {
+      "t": 36.6,
+      "pose": "抬头应答、手在胸前",
+      "situation": "决定回应，不再装死",
+      "action": "抬头、开口、手仍叠在胸前",
+      "energy": "中",
+      "flow": "笑 → 应答",
+      "cursor": false,
+      "messages": [
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:46",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "CALL ME Y?",
+          "mine": false
+        },
+        {
+          "time": "19:46",
+          "text": "...",
+          "mine": true
+        },
+        {
+          "time": "19:47",
+          "text": "X",
+          "mine": false
+        },
+        {
+          "time": "19:47",
+          "text": "STILL THERE?",
+          "mine": false
+        },
+        {
+          "time": "19:47",
+          "text": "SIGNAL OK",
+          "mine": true
+        },
+        {
+          "time": "19:47",
+          "text": "STAY",
+          "mine": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "public 判 true：发起人 2026-11-10 明确授权直接使用官方素材（由发起人负责与异环官方沟通权限）；license 仍写 unlicensed，书面许可待补——public:true 是发起人的决定，不是仓库默认口径。",
+    "全身版取景：crop 取整个肖像窗（925,230 550×672，头到裙摆），缩到 155×189，画幅 320×120 cell（320×240 px）。",
+    "与半身版是同一场景的两个取景，不是两个场景：同一批 6 个时间点、同一份源、同样的消息列。",
+    "L1 锚点同半身版：粉色小花发夹已去掉；白色听筒画在标题栏；紫瞳在量化后偏灰。",
+    "改版次的两个原因（2026-11-10）：发起人要求去掉发夹；原视频的肖像到裙子，半身版裁掉了下半身。",
+    "量化保真度：24 色（原 15 色），其余不变；这是「直接用官方画面」的版本，不是重绘。"
+  ],
+  "table": "docs/habit/2026-11-10-chatbox-full.md",
+  "generated_at_override": null
+}

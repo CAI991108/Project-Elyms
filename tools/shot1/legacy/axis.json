@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "fps": 30,
+  "ticks": 584,
+  "tracks": [
+    {
+      "name": "char-1",
+      "segments": [
+        {
+          "unit": "pose-01-idle",
+          "start": 0,
+          "end": 90,
+          "t0": 0,
+          "t1": 90,
+          "fill": "hold"
+        },
+        {
+          "unit": "pose-01-talk",
+          "start": 0,
+          "end": 180,
+          "t0": 90,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-2",
+      "segments": [
+        {
+          "unit": "pose-04-talk",
+          "start": 0,
+          "end": 180,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-3",
+      "segments": [
+        {
+          "unit": "pose-06-talk",
+          "start": 0,
+          "end": 180,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-4",
+      "segments": [
+        {
+          "unit": "c02-pose-02-real",
+          "start": 0,
+          "end": 23,
+          "t0": 0,
+          "t1": 60,
+          "fill": "loop"
+        },
+        {
+          "unit": "c02-pose-04-real",
+          "start": 0,
+          "end": 70,
+          "t0": 60,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-5",
+      "segments": [
+        {
+          "unit": "c02-pose-05-real",
+          "start": 0,
+          "end": 28,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-6",
+      "segments": [
+        {
+          "unit": "c02-pose-01-idle",
+          "start": 0,
+          "end": 90,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-7",
+      "segments": [
+        {
+          "unit": "pose-01",
+          "start": 0,
+          "end": 44,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    },
+    {
+      "name": "char-8",
+      "segments": [
+        {
+          "unit": "pose-05-boil",
+          "start": 0,
+          "end": 88,
+          "t0": 0,
+          "t1": 584,
+          "fill": "loop"
+        }
+      ]
+    }
+  ]
+}

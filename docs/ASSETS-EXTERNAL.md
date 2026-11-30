@@ -1,0 +1,52 @@
+# 外置资产（2026-11-30 clean start）
+
+> 2026-11-30 起，**仓里不再放 bundles / BGM / previews / stills**。
+> 这些文件只在外置备份 / GitHub Release；本页是唯一的取回说明。
+> 仓内保留：`docs/`、`tools/`、`persona/`、各段 `MANIFEST` + `README` + `contact`、
+> `phone-dial/u3`、`refs/`、`bar/`。口径见 [spec/050](spec/050-assets.md) §存储与发布体积。
+
+## 外置文件
+
+| 文件 | 内容 | 大小 | sha256（前 16 位） |
+| --- | --- | --- | --- |
+| `shot0-bundle-2026-11-13.tar.gz` | 契约束：19 单元 / 1,783 帧 / 契约 3.0 | 21 MB | `a19d1cac9e3f41ee` |
+| `assets-full-2026-11-30.tar.gz` | 当前 `assets/` 全量快照（含 bundles / BGM / previews / stills / shot0） | 79 MB | `1f68d5cc81ffcaf8` |
+| `work-final-2026-11-30.tar.gz` | 最终片 + 六段 base + stems + phone-dial u3 | 699 MB | `e80edf336ff5f2ed` |
+| `Project-Elyms-full-2026-11-30.bundle` | 重写前的完整 git 历史 / 19 个 tag | 246 MB | `4883510628811608` |
+
+本地备份目录（Arch）：
+
+```
+/home/zcai/备份/Project-Elyms-2026-11-30/
+```
+
+> 该目录还在同一块盘上；**需要再复制一份到移动硬盘 / Windows**。GitHub Release 只是
+> 分发副本，不是唯一备份。
+
+## 取回
+
+```bash
+# 全量 assets（推荐；恢复后和 2026-11-30 之前完全一样）
+tar -xzf assets-full-2026-11-30.tar.gz -C .
+
+# 或只恢复 bundle
+mkdir -p assets/bundles
+tar -xzf shot0-bundle-2026-11-13.tar.gz -C assets/bundles
+
+# 最终片 / base
+tar -xzf work-final-2026-11-30.tar.gz -C .
+```
+
+恢复后 `assets/bundles/shot0-2026-11-13/` 就是引擎跨机输入；`work/` 的最终片路径
+与 [work/README](../work/README.md) 一致。
+
+## Release
+
+这些文件会在新仓 / 当前仓的 GitHub Release 上传（`assets-2026-11-30`）。
+上传前本地是唯一副本；上传后 Release URL 回填到本页。
+
+## 旧历史
+
+2026-11-30 的 orphan 重写删除了旧 commit / 19 个 tag；旧版只在
+`Project-Elyms-full-2026-11-30.bundle`。issue 正文里的旧 commit hash 仍是文字，
+需要查旧文件时从 bundle 恢复，不要在 GitHub 上找。
