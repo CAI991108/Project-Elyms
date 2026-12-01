@@ -36,6 +36,15 @@ Infer the repo from `git remote -v`; `gh` does this automatically when run insid
 
 Frontier sweep：每次交付后 10 分钟，只做三件事——这次交付的票能不能关；跨仓还有没有旧票号；NEXT 的当前下一步是不是只剩 3–5 张活跃票。
 
+## 改动的落法（PR 闸门）
+
+`main` 受分支保护，改动一律走 PR；完整规则与例外见 AGENTS.md 的「合并流程」。要点：
+
+- 开 PR 就带上 reviewer：`gh pr create --reviewer CAI991108 ...`，或事后 `gh pr edit <n> --add-reviewer CAI991108`；确认 review 请求真的挂上了。
+- 作者不能自审，也不能在没拿到 approve 时 `gh pr merge`。
+- 不要 `git push origin main`、不要 `gh pr merge --admin`：token 是发起人的，能绕过不等于可以绕过。
+- approve 之后再合；合完 `python3 tools/sync_check.py`，两仓必须 0/0。
+
 ## Pull requests as a triage surface
 
 **PRs as a request surface: no.** _(Set to `yes` if this repo treats external PRs as feature requests; `/triage` reads this flag.)_
