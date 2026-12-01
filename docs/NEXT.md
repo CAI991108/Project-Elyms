@@ -15,8 +15,9 @@
 - **外置资产**：bundles / BGM / previews / stills 见 [ASSETS-EXTERNAL.md](ASSETS-EXTERNAL.md)。
 - **仓库整理**：`work/` **19 GB → 约 780 MB**；git tracked **210.8 → 17.1 MB**；
   `.git` 约 **14 MB**；bundles / BGM / previews / stills 外置。
-- **开源**：ElymsPrism **暂停**（发起人 2026-11-30；公开前自行清票 / 过文档）；
-  Project-Elyms 保持私有。
+- **公开**：**Project-Elyms 转 public（2026-12-01，发起人决定）**——连同 Releases 与
+  官方派生媒体一起公开；发起人判断素材可由公开资源转化，风险低。ElymsPrism **暂停**
+  （发起人 2026-11-30）。
 - **两机边界**：Windows 仍在用，边界保留（Windows 内容 / Arch 引擎）；见
   [ENVIRONMENT.md](ENVIRONMENT.md)。
 
@@ -25,14 +26,14 @@
 1. **Project-Elyms 收口**：
    - ✅ 2026-11-30 clean start：tracked **17.1 MB** / `.git` 约 **14 MB**；旧历史只在外置 bundle；
    - ✅ 外置包：`shot0-bundle` 21 MB + `assets-full` 79 MB（Release `clean-2026-11-30` 已上传）；
-   - 票已清空（2026-12-01 全关，仅地图 #1 开着）；公开 clean-room 另起。
+   - 票已清空（2026-12-01 全关，仅地图 #1 开着）；公开 = 本仓转 public，clean-room 不再另起。
 2. **票收口**：2026-12-01 清空全部 open 票（#5/#20/#7–#11/#13–#18/#21/#40）；只剩地图 #1。
-3. **第三仓**：clean-room 工具 + 文档 + 合成夹具；**不在本仓 rebase**。
+3. **第三仓**：不另起（2026-12-01 决定本仓直接公开，不再做 clean-room）。
 
 ## 待拍板
 
 - 无；片子以当前成品收尾，TUI 与记忆机制都不在本轮（#13/#15/#18 已关，见地图雾）。
-- ElymsPrism 的公开时机：暂停，不阻塞本仓。
+- ElymsPrism 的公开时机：暂停，不阻塞本仓（本仓已公开，2026-12-01）。
 
 ## 不要在 NEXT 里找
 
