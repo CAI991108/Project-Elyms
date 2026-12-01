@@ -40,6 +40,6 @@
 
 - 每日过程：[journal/2026-11.md](journal/2026-11.md)。
 - 2026-11-22 之前的工作段落：[NEXT-ARCHIVE-2026-11.md](archive/NEXT-ARCHIVE-2026-11.md)。
-- 每段详情：[shot1/README.md](shot1/README.md) … [shot4/README.md](shot4/README.md)、
+- 每段详情：[shot-01/README.md](film/shots/shot-01/README.md) … [shot-04/README.md](film/shots/shot-04/README.md)、
   [film/shots/](film/shots/)（shot5 / shot6 以段卡与过程文档为准）。
 - 资产版本：[../assets/STATUS.md](../assets/STATUS.md)。

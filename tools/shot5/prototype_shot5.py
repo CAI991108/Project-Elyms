@@ -8,7 +8,7 @@ ASCII screensaver + collage wallpaper + a tiny top-bar widget.
 The layout is **authored in 1080p design px** and rendered either at
 1920x1080 (review proxy) or 2560x1440 (master).  At 2K every coordinate is
 multiplied by 4/3 and every glyph is rendered at the device size — the frame
-is never upscaled wholesale (docs/shot5/2K-BUILD-2026-11-22.md s2):
+is never upscaled wholesale (docs/film/shots/shot-05/2K-BUILD-2026-11-22.md s2):
 
     configure(2560)          # device canvas + scale
     d = SD(base)             # draw with design coords on a device image

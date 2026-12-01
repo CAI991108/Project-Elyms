@@ -59,4 +59,4 @@ related: ["2026-11-09-034", "2026-11-09-035", "2026-11-09-036"]
 
 ## 分流记录
 
-- 2026-11-09：`raw` → `distilled` → `ticketed`。落点：[ADR-0003](../adr/0003-engine-and-instance-split.md)（已接受）+ [建仓 handoff](../handoff/2026-11-09-engine-repo.md)。
+- 2026-11-09：`raw` → `distilled` → `ticketed`。落点：[ADR-0003](../adr/0003-engine-and-instance-split.md)（已接受）+ [建仓 handoff](../archive/handoff/2026-11-09-engine-repo.md)。

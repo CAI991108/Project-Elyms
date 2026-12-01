@@ -10,7 +10,7 @@
 > 起幅 = shot1 v0.0.2 尾帧；base = voice + silent（无 BGM），BGM 只出 preview；
 > 索引 [assets/shot2/v0.0.2-1440p](../../../assets/shot2/v0.0.2-1440p/)；
 > tag `shot2-v0.0.2`；**2026-11-21 定稿收工**。确认单
-> [2K-RERECORD-2026-11-21.md](../../shot2/2K-RERECORD-2026-11-21.md)；
+> [2K-RERECORD-2026-11-21.md](shot-02/2K-RERECORD-2026-11-21.md)；
 > 过程物收纳在 `work/shot2/archive/2026-11-21-2k-final/`。
 
 > 段表事实来自 [010-film.md](../../spec/010-film.md)（2026-11-16 定稿）。段轴与场景画布由发起人定。
@@ -77,7 +77,7 @@ char start 614×1037 @ (19,11)       → 800×1350 @ (56,33)
 当前产物（本地，不进 git）：
 `work/shot2/renders/shot2-first-contact-1440p-voice.mp4`（base）+
 `-silent.mp4` + `-bgm-preview.mp4`；v0.0.1 的 1080p 版本保留。
-实现与调整入口：[docs/shot2/README.md](../../shot2/README.md) · `tools/shot2/`。
+实现与调整入口：[docs/film/shots/shot-02/README.md](shot-02/README.md) · `tools/shot2/`。
 
 ## 灵感索引
 
@@ -85,11 +85,11 @@ char start 614×1037 @ (19,11)       → 800×1350 @ (56,33)
 
 ## 执行
 
-- **窗口审阅（2026-11-21）**：[WINDOW-REVIEW-2026-11-21.md](../../shot2/WINDOW-REVIEW-2026-11-21.md)：
+- **窗口审阅（2026-11-21）**：[WINDOW-REVIEW-2026-11-21.md](shot-02/WINDOW-REVIEW-2026-11-21.md)：
   6 个状态 / 16 个窗口区域的逐窗审阅包；生成器 `tools/shot2/make_window_review.py`。
 - **2026-11-21 决策**：S0 ✅；P0-1 b；**整段 shot2 2K**；base = silent + voice，
   BGM 只出 preview；B–G 默认见审阅包 §0.5。
-- **2K 开工前确认单**：[2K-RERECORD-2026-11-21.md](../../shot2/2K-RERECORD-2026-11-21.md)
+- **2K 开工前确认单**：[2K-RERECORD-2026-11-21.md](shot-02/2K-RERECORD-2026-11-21.md)
   （已拍板、已执行）。eDP-2 是 2560×1600，shot1 2K 是 2560×1440；shot2 是离线
   Pillow 合成，不是实机录屏。4/3 / 2560×1440 / P2-6 保留。
 - 执行票：v0.0.1 [#39](https://github.com/CAI991108/Project-Elyms/issues/39)；

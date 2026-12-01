@@ -70,7 +70,7 @@
     "range": "41.610-56.380",
     "file": "shot4-bgm.wav"
   },
-  "build_doc": "docs/shot4/2K-BUILD-2026-11-21.md",
+  "build_doc": "docs/film/shots/shot-04/2K-BUILD-2026-11-21.md",
   "code": "tools/shot4/assemble_shot4_2k.py",
   "docs": "docs/film/shots/shot-04.md",
   "work": "work/shot4/",

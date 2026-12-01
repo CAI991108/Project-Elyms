@@ -40,7 +40,7 @@
   "sound": "base = SFX only (#40); BGM is laid once in the film",
   "code": "tools/shot6/prototype_shot6.py --pass1 --2k --master",
   "build": "tools/shot6/assemble_shot6_2k.py",
-  "docs": "docs/film/shots/shot-06.md + docs/shot6/2K-RENDER-2026-11-22.md",
+  "docs": "docs/film/shots/shot-06.md + docs/film/shots/shot-06/2K-RENDER-2026-11-22.md",
   "note": "Base stays local; preview/contact/stills and this index are in git.",
   "stills_external": {
     "archive": "assets-full-2026-11-30.tar.gz",

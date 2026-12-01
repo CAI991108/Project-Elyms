@@ -2,7 +2,7 @@
 
 > **定稿：A / PIXEL + U3 留边**，640×1080 / 30 fps / 148 f / 4.933 s。
 > 主片是窗口内容，留在 `work/shot1/phone-dial/u3/renders/`；这里是审阅件。
-> 文档：[docs/shot1/PHONE-DIAL-2026-11-21.md](../../../docs/shot1/PHONE-DIAL-2026-11-21.md)。
+> 文档：[docs/film/shots/shot-01/PHONE-DIAL-2026-11-21.md](../../../docs/film/shots/shot-01/PHONE-DIAL-2026-11-21.md)。
 > 参考图：`../refs/phone-reference-2026-11-21.webp`（台账 S-021）。
 
 ## 定稿（`u3/`）

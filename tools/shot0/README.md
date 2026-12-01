@@ -20,7 +20,7 @@
 **shot1 的两个 canonical 束都从这里来**：`tools/shot1/seg2-make-fx.py` 与
 `tools/shot1/make_shot1_char_bundle.py` 都读 `work/shot0/keyed-preview-2026-11-13/units`。
 这条链以前只在本机 `work/` 里，删了就断；2026-11-17 收进 git。见
-[docs/shot0/keyed-preview-2026-11-13-report.md](../../docs/shot0/keyed-preview-2026-11-13-report.md)。
+[docs/archive/shot0/keyed-preview-2026-11-13-report.md](../../docs/archive/shot0/keyed-preview-2026-11-13-report.md)。
 
 ## 桌面 take（2026-11-12/13/16 的实验驱动）
 
@@ -41,5 +41,5 @@
 - import_pose.py 与 RAW-CUT.md 已移除：前者写死 160×180/grid、依赖 ImageMagick，已由
   to_bundle.py 取代；后者是已完成的 raw 切段交接。
 - 产物写 `work/shot0/`；契约束写 `assets/bundles/shot0-2026-11-13/`。
-- 具体切法 / 验收见 [docs/handoff/2026-11-13-shot0-contract-preview.md](../../docs/handoff/2026-11-13-shot0-contract-preview.md)
-  与 [docs/shot0/](../../docs/shot0/)。
+- 具体切法 / 验收见 [docs/archive/handoff/2026-11-13-shot0-contract-preview.md](../../docs/archive/handoff/2026-11-13-shot0-contract-preview.md)
+  与 [docs/archive/shot0/](../../docs/archive/shot0)。

@@ -1,6 +1,6 @@
 # legacy —— 被取代的 Shot 1 迭代（2026-11-16 / 11-17）
 
-**不维护。** 只作记录：当前基线（`docs/shot1/seg1.md` 与 `seg2.md`）之前那几版是
+**不维护。** 只作记录：当前基线（`docs/film/shots/shot-01/seg1.md` 与 `seg2.md`）之前那几版是
 怎么做的。要找当前代码看 [../README.md](../README.md)。
 
 ⚠️ 这些文件**没有**按 [../../README.md](../../README.md) §约定改过：`ENGINE` / `ROOT` 仍是

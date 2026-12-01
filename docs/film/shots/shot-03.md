@@ -3,7 +3,7 @@
 > **2026-11-30 clean start**：旧 commit/tag 已删；`assets/shot3` 只留 MANIFEST + contact，preview/stills 外置（[ASSETS-EXTERNAL](../../ASSETS-EXTERNAL.md)）。
 
 
-> 段表事实来自 [010-film.md](../../spec/010-film.md)（2026-11-16 定稿）。段轴与场景画布见 [docs/shot3/](../../shot3/README.md)（2026-11-21 v0.0.2 2K 定稿）。
+> 段表事实来自 [010-film.md](../../spec/010-film.md)（2026-11-16 定稿）。段轴与场景画布见 [docs/film/shots/shot-03/](shot-03/README.md)（2026-11-21 v0.0.2 2K 定稿）。
 
 > **2026-11-21 22:45 定稿**：Shot 3 **v0.0.2 / 2560×1440 / 457 f** 已出；
 > v0.0.1 / 1920×1080 保留为旧 cut。bar 契约
@@ -22,7 +22,7 @@
 
 ## 段轴
 
-> 2026-11-21 v0.0.2 2K 定稿；事实来源 [docs/shot3/README.md](../../shot3/README.md)。
+> 2026-11-21 v0.0.2 2K 定稿；事实来源 [docs/film/shots/shot-03/README.md](shot-03/README.md)。
 
 | 字段 | 值 |
 | --- | --- |
@@ -35,7 +35,7 @@
 
 ## 场景画布
 
-> 2026-11-19 定稿。完整逐拍见 [docs/shot3/README.md](../../shot3/README.md) 与 [shot3b.md](../../shot3/shot3b.md)。
+> 2026-11-19 定稿。完整逐拍见 [docs/film/shots/shot-03/README.md](shot-03/README.md) 与 [shot3b.md](shot-03/shot3b.md)。
 
 **A 0:00–10.00。** 接 shot2 尾帧；假关闭：点红点只闪 not implemented；六次 X、名字陷阱、Y 句；角色保持 pose-05/pose-06-talk 的对话姿态，表情包像素重组。
 
@@ -55,5 +55,5 @@
 
 - 票：**#42**（v0.0.2 2K）；v0.0.1 无独立执行票。
 - 状态：executed（2026-11-21）。
-- 代码：`tools/shot3/`；文档：`docs/shot3/`；确认单
-  [2K-RERECORD-2026-11-21.md](../../shot3/2K-RERECORD-2026-11-21.md)。
+- 代码：`tools/shot3/`；文档：`docs/film/shots/shot-03/`；确认单
+  [2K-RERECORD-2026-11-21.md](shot-03/2K-RERECORD-2026-11-21.md)。

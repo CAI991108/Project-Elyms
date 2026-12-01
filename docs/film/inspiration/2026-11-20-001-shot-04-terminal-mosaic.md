@@ -6,7 +6,7 @@ title: 第四段：终端先拼成她，再换成她的壁纸
 captured: 2026-11-20T12:26+08:00
 source: 截图+文字
 status: distilled
-related: ["docs/shot4/CONCEPT-2026-11-20.md"]
+related: ["docs/film/shots/shot-04/CONCEPT-2026-11-20.md"]
 ---
 
 ## 原始材料
@@ -39,7 +39,7 @@ wallpaper 上的正确位置。`ACCESS DENIED // 你不许看她！` 压住胸�
 1920×1080 她的壁纸；按 `SUPER + CTRL + SHIFT + SPACE` 打开 Omarchy 主题
 picker，选 `elyms`，换成她准备好的壁纸；小 Elyms 开心卡收尾。
 
-完整逐拍、拍点与 Omarchy 事实：`docs/shot4/CONCEPT-2026-11-20.md`。
+完整逐拍、拍点与 Omarchy 事实：`docs/film/shots/shot-04/CONCEPT-2026-11-20.md`。
 
 ## 段轴影响（待确认）
 
@@ -59,4 +59,4 @@ picker，选 `elyms`，换成她准备好的壁纸；小 Elyms 开心卡收尾�
 ## 分流记录
 
 - 2026-11-20：`raw` 建档（截图 3 张）。
-- 2026-11-20：蒸馏为三段概念稿 `docs/shot4/CONCEPT-2026-11-20.md`；状态 `distilled`。
+- 2026-11-20：蒸馏为三段概念稿 `docs/film/shots/shot-04/CONCEPT-2026-11-20.md`；状态 `distilled`。

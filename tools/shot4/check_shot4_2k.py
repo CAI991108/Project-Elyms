@@ -3,7 +3,7 @@
 
     work/shot2/.venv/bin/python tools/shot4/check_shot4_2k.py
 
-Checks (docs/shot4/2K-BUILD-2026-11-21.md §7):
+Checks (docs/film/shots/shot-04/2K-BUILD-2026-11-21.md §7):
 
 1. 443 f / 2560x1440 / 30 fps / 14.7667 s / H.264 High / AAC 48k stereo.
 2. opening is the shot3 2K warning handoff: opening f000 == handoff f000

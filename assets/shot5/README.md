@@ -11,5 +11,5 @@
 - preview / stills 在 `assets-full-2026-11-30.tar.gz`；取回见
   [docs/ASSETS-EXTERNAL.md](../../docs/ASSETS-EXTERNAL.md)。
 
-代码：`tools/shot5/`；文档：[docs/shot5/](../../docs/shot5/)、
+代码：`tools/shot5/`；文档：[docs/film/shots/shot-05/](../../docs/film/shots/shot-05)、
 [docs/film/shots/shot-05.md](../../docs/film/shots/shot-05.md)。

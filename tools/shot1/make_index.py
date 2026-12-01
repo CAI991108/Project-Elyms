@@ -15,7 +15,7 @@ copied. See `assets/shot1/README.md` §18 段的索引政策.
 `--check` recomputes every sha256 and exits non-zero on any drift, so the
 tracked index can be audited against the local renders at any time.
 
-See docs/shot1/ for the decisions behind these files.
+See docs/film/shots/shot-01/ for the decisions behind these files.
 """
 
 import argparse
