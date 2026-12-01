@@ -65,8 +65,18 @@
   宿主不写 start 文件时播放器报错退出而不是无限挂住；`playback::resolve_start` 与 `Timeline::tick_at` 进库。
   **契约与束格式未变**，v2 / v3 解析路径逐字节不变，夹具 sha256 一致。
   钉版本改为 `v0.1.1`。
-  注：本次**没有**在 Arch 上跑内容束复检 —— 束已于 2026-11-30 外置，本机没有
-  `~/备份/Project-Elyms-2026-11-30/`。取回外置包后建议补跑一次（见 ASSETS-EXTERNAL）。
+  **内容束复检已补跑（2026-12-01）**：外置包在 `~/项目/备份/Project-Elyms-2026-11-30/`
+  （`sha256sum -c SHA256SUMS` 全部通过）。解出 `shot0-bundle-2026-11-13.tar.gz` 后用 v0.1.1 检查：
+
+  ```
+  OK: 19 unit(s), 1783 frame(s), contract 3.0,
+      bundle sha256 bcab5d541c01ea8a58095f63808742212a97f763fe1ef9881fbbe88bb0b48713
+  ```
+
+  与 v0.1.0 时期的记录**逐字节相同**；Python 检查器与 Rust CLI 输出 `diff` 为空。
+  另在真实内容上跑了重放：`pose-04-talk` 180 ticks 两次哈希一致；
+  `--at` 在 5.9833 s / 9.0 s 均正确钳到 tick 179；`--wait-timeout 0.3` 在真实束上同样 421 ms 退出。
+  → 没有跨仓回归。
 
 ## 5. 不能传过去的东西
 

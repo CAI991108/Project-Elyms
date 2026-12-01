@@ -17,7 +17,7 @@
 本地备份目录（Arch）：
 
 ```
-/home/zcai/备份/Project-Elyms-2026-11-30/
+/home/zcai/项目/备份/Project-Elyms-2026-11-30/
 ```
 
 > 该目录还在同一块盘上；**需要再复制一份到移动硬盘 / Windows**。GitHub Release 只是
