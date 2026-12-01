@@ -1,0 +1,30 @@
+# 与 .gitattributes 的 LF 约定一致；这里只补编辑器层面的默认值。
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Markdown 里的行尾两空格是硬换行，不要裁掉
+[*.md]
+trim_trailing_whitespace = false
+
+[*.py]
+indent_style = space
+indent_size = 4
+
+[*.{json,yaml,yml}]
+indent_style = space
+indent_size = 2
+
+# 这些 manifest 由 .gitattributes 标为 -text（逐帧 sha256，字节稳定优先），保持 CRLF
+[assets/shot0/**/manifest.json]
+end_of_line = crlf
+
+[assets/shot1/MANIFEST.json]
+end_of_line = crlf
+
+[assets/shot2/MANIFEST.json]
+end_of_line = crlf

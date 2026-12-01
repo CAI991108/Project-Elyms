@@ -6,7 +6,7 @@ title: 第六段：一张桌面，一天赛跑——13 拍 13 个今天的瞬间
 captured: 2026-11-20T20:22+08:00
 source: 截图+文字
 status: distilled
-related: ["docs/shot6/CONCEPT-2026-11-20.md"]
+related: ["docs/film/shots/shot-06/CONCEPT-2026-11-20.md"]
 ---
 
 ## 原始材料
@@ -20,7 +20,7 @@ related: ["docs/shot6/CONCEPT-2026-11-20.md"]
 ## 场景构想
 
 > 由 agent 蒸馏：具体到镜头 / 动作 / 节奏 / 窗口。发起人可以改。
-> 完整稿见 [docs/shot6/CONCEPT-2026-11-20.md](../../shot6/CONCEPT-2026-11-20.md)。
+> 完整稿见 [docs/film/shots/shot-06/CONCEPT-2026-11-20.md](../shots/shot-06/CONCEPT-2026-11-20.md)。
 
 **音频事实（本机 mp3 实测，130 BPM / 首拍 0.070 s）**
 
@@ -75,7 +75,7 @@ related: ["docs/shot6/CONCEPT-2026-11-20.md"]
 - 2026-11-20：`raw` 建档（纯文字）。
 - 2026-11-20：蒸馏出音频事实（16 拍 / 13+3 记底鼓 / 四句进拍 / 78.5–79.05 空白）
   +《今天 / TODAY》推荐概念与 13 节点逐拍；状态 `distilled`。
-  完整稿 [docs/shot6/CONCEPT-2026-11-20.md](../../shot6/CONCEPT-2026-11-20.md)。
+  完整稿 [docs/film/shots/shot-06/CONCEPT-2026-11-20.md](../shots/shot-06/CONCEPT-2026-11-20.md)。
 - 2026-11-20 20:42：发起人「就按建议走」——S1–S10 全按建议；方向锁定 A。
 - 2026-11-20：v0.1 预览（1080p BGM+SFX / 720p / GIF / 16 格 contact / 印相静帧）出，
-  可拍版 [docs/shot6/STORYBOARD-2026-11-20.md](../../shot6/STORYBOARD-2026-11-20.md)。
+  可拍版 [docs/film/shots/shot-06/STORYBOARD-2026-11-20.md](../shots/shot-06/STORYBOARD-2026-11-20.md)。

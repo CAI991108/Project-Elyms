@@ -7,7 +7,7 @@
 > 443 f / 14.766667 s；base
 > `work/shot4/base/v0.0.5-2k/shot4-v0.0.5-1440p-bgm.mp4`；opening 用
 > shot3 `handoff-2k/` 29 帧；seg2 / B2 4/3 重排 + 原生 2K 字号；
-> 结果 [2K-RENDER-2026-11-22.md](../../shot4/2K-RENDER-2026-11-22.md)；
+> 结果 [2K-RENDER-2026-11-22.md](shot-04/2K-RENDER-2026-11-22.md)；
 > `shot4-v0.0.5`（2026-11-30 发布即验收）；1080p v0.0.4 冻结。
 >
 > **v0.0.4 定稿（2026-11-20）**：1920×1080 / 30 fps / 14.767 s / BGM；
@@ -15,7 +15,7 @@
 > live warning + 红线，0.967 s 第一块终端；索引
 > [assets/shot4/README.md](../../../assets/shot4/README.md)；tag
 > **`shot4-v0.0.4`**。v0.0.3 上一版；完整清单见
-> [docs/shot4/README.md](../../shot4/README.md)。
+> [docs/film/shots/shot-04/README.md](shot-04/README.md)。
 
 > 段表事实来自 [010-film.md](../../spec/010-film.md)（2026-11-16 定稿）。段轴与场景画布由发起人定。
 
@@ -33,10 +33,10 @@
 
 > seg1 overload 5.20 + seg2 v3.3 7.59 + friendship B2 1.98；30 fps 单条
 > 时间线 443 帧。seg1 以
-> [SEG1-NOTES-2026-11-20.md](../../shot4/SEG1-NOTES-2026-11-20.md) 为准；
-> seg2 以 [SEG2-NOTES-2026-11-20.md](../../shot4/SEG2-NOTES-2026-11-20.md)
+> [SEG1-NOTES-2026-11-20.md](shot-04/SEG1-NOTES-2026-11-20.md) 为准；
+> seg2 以 [SEG2-NOTES-2026-11-20.md](shot-04/SEG2-NOTES-2026-11-20.md)
 > 为准；全量决定见
-> [DECISIONS-2026-11-20.md](../../shot4/DECISIONS-2026-11-20.md)。
+> [DECISIONS-2026-11-20.md](shot-04/DECISIONS-2026-11-20.md)。
 
 | 字段 | 值 |
 | --- | --- |
@@ -91,7 +91,7 @@
 - `work/shot4/friendship/b/avatar-check.png`；A/C 归档在
   `work/shot4/friendship/archive/2026-11-20-variants-a-c/`
 - `work/shot4/storyboard.jpg`（15 格，含 pose-04 / pose-05 / 铺开 / B2；seg2 用 v3.3 帧）
-- seg2 mock v3.3 的时间/资产/待拍板：[SEG2-NOTES-2026-11-20.md](../../shot4/SEG2-NOTES-2026-11-20.md)
+- seg2 mock v3.3 的时间/资产/待拍板：[SEG2-NOTES-2026-11-20.md](shot-04/SEG2-NOTES-2026-11-20.md)
 
 ## v0.0.3 定稿
 
@@ -140,10 +140,10 @@
 
 - 执行票：等 #38 之后的镜头表（上游 #9 时间轴与转场）在开票；场景画布先在本卡长。
 - **逐窗审阅（v0.0.4 首轮，2026-11-21）**：
-  [WINDOW-REVIEW-2026-11-21.md](../../shot4/WINDOW-REVIEW-2026-11-21.md)；
+  [WINDOW-REVIEW-2026-11-21.md](shot-04/WINDOW-REVIEW-2026-11-21.md)；
   生成器 `tools/shot4/make_window_review.py`；套件
   `work/shot4/review/`（本地，不进 git）。**P0 = warning handoff 时钟**，
-  见该文件 §2.5。**2K 施工单**：[2K-BUILD-2026-11-21.md](../../shot4/2K-BUILD-2026-11-21.md)。
-  **2K 结果**：[2K-RENDER-2026-11-22.md](../../shot4/2K-RENDER-2026-11-22.md)；
+  见该文件 §2.5。**2K 施工单**：[2K-BUILD-2026-11-21.md](shot-04/2K-BUILD-2026-11-21.md)。
+  **2K 结果**：[2K-RENDER-2026-11-22.md](shot-04/2K-RENDER-2026-11-22.md)；
   2K 逐窗套件 `work/shot4/review-2k/`（`make_window_review.py --scale 4/3`）。
 - 资产：`assets/bundles/shot0-2026-11-13`（契约 v3，19 单元）

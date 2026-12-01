@@ -7,11 +7,11 @@
 > **2026-11-22 出 2K v0.0.2**：2560×1440 / 222 f / 7.400 s；A《今天 / TODAY》+ 观感 v2
 > （舞台/live/ascii = c2，照片 = shot1–4 的 `pose-01…06`）+ shot1 原生 2560×33 bar；
 > base 在 `work/shot6/base/v0.0.2-2k/`（**无 BGM，只有 SFX，按 #40**），`shot6-v0.0.2`（2026-11-30 发布即验收）。
-> 2K 施工单：[2K-RENDER-2026-11-22](../../shot6/2K-RENDER-2026-11-22.md)。
+> 2K 施工单：[2K-RENDER-2026-11-22](shot-06/2K-RENDER-2026-11-22.md)。
 > **2026-11-20 定稿 v0.0.1（历史）**：1080p / BGM+SFX，base 在
 > `work/shot6/base/v0.0.1/`，tag **`shot6-v0.0.1`**；不覆盖。
-> 概念：[docs/shot6/CONCEPT-2026-11-20.md](../../shot6/CONCEPT-2026-11-20.md)；
-> 逐拍 / 坐标 / 节点：[STORYBOARD-2026-11-20.md](../../shot6/STORYBOARD-2026-11-20.md)。
+> 概念：[docs/film/shots/shot-06/CONCEPT-2026-11-20.md](shot-06/CONCEPT-2026-11-20.md)；
+> 逐拍 / 坐标 / 节点：[STORYBOARD-2026-11-20.md](shot-06/STORYBOARD-2026-11-20.md)。
 
 | 事实 | 值 |
 | --- | --- |
@@ -98,15 +98,15 @@ dwindle 区落下「今天的一个瞬间」；顶栏时钟跟着跳、18:27 整
 
 ## 审阅
 
-- 逐窗审阅包（2026-11-22）：[docs/shot6/WINDOW-REVIEW-2026-11-22.md](../../shot6/WINDOW-REVIEW-2026-11-22.md)
+- 逐窗审阅包（2026-11-22）：[docs/film/shots/shot-06/WINDOW-REVIEW-2026-11-22.md](shot-06/WINDOW-REVIEW-2026-11-22.md)
   —— 6 幕 / 13 节点 / 33 个区域；套件在 `work/shot6/review/`（本地）；
   生成器 `tools/shot6/make_window_review.py`。首轮 P0/P1/P2 与 Q1–Q10 都在这页。
 - **Q1–Q10 全部落码**；final candidate：
   `work/shot6/preview-v002/shot6-v0.0.2-candidate-1080p-bgm-sfx.mp4`
   （1080p / 222 f / 7.400 s）；33 窗审阅完成。
-- **2K 已出**：`docs/shot6/2K-RENDER-2026-11-22.md`；shot6 2K base 无 BGM（#40），
+- **2K 已出**：`docs/film/shots/shot-06/2K-RENDER-2026-11-22.md`；shot6 2K base 无 BGM（#40），
   成片 shot1–6 2K 已合成并用于 2026-11-23 发布；tag `film-v0.0.2`。
-- 制作交接：[HANDOFF-2026-11-22.md](../../shot6/HANDOFF-2026-11-22.md)。
+- 制作交接：[HANDOFF-2026-11-22.md](shot-06/HANDOFF-2026-11-22.md)。
 
 ## 执行
 

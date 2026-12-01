@@ -6,7 +6,7 @@ title: 第五段：街角演出 / 截图日记——和用户一起逛 Omarchy
 captured: 2026-11-20T18:15+08:00
 source: 文字
 status: distilled
-related: ["docs/shot5/CONCEPT-2026-11-20.md"]
+related: ["docs/film/shots/shot-05/CONCEPT-2026-11-20.md"]
 ---
 
 ## 原始材料
@@ -24,8 +24,8 @@ related: ["docs/shot5/CONCEPT-2026-11-20.md"]
 ## 场景构想
 
 > 由 agent 蒸馏：具体到镜头 / 动作 / 节奏 / 窗口。发起人可以改。
-> 完整稿见 [docs/shot5/CONCEPT-2026-11-20.md](../../shot5/CONCEPT-2026-11-20.md)；
-> 可拍版 / c2 pose 分配 / 预览见 [docs/shot5/STORYBOARD-2026-11-20.md](../../shot5/STORYBOARD-2026-11-20.md)。
+> 完整稿见 [docs/film/shots/shot-05/CONCEPT-2026-11-20.md](../shots/shot-05/CONCEPT-2026-11-20.md)；
+> 可拍版 / c2 pose 分配 / 预览见 [docs/film/shots/shot-05/STORYBOARD-2026-11-20.md](../shots/shot-05/STORYBOARD-2026-11-20.md)。
 
 **时间拆分（按本机 mp3 的 130 BPM 拍点 + 人声气口）**
 
@@ -93,6 +93,6 @@ Elyms 把 Omarchy 功能当街角小把戏表演，用户拿「相机」（截�
 
 - 2026-11-20：`raw` 建档（纯文字）。
 - 2026-11-20：蒸馏出四句/两段的时间拆分 + 《街角演出 / 截图日记》推荐概念；
-  状态 `distilled`。完整稿见 [docs/shot5/CONCEPT-2026-11-20.md](../../shot5/CONCEPT-2026-11-20.md)。
+  状态 `distilled`。完整稿见 [docs/film/shots/shot-05/CONCEPT-2026-11-20.md](../shots/shot-05/CONCEPT-2026-11-20.md)。
 - 2026-11-20：发起人确认走《街角演出 / 截图日记》，要求尽量使用 c2 pose；出 v0 预览
-  （MP4/GIF/contact），可拍版进 [STORYBOARD-2026-11-20.md](../../shot5/STORYBOARD-2026-11-20.md)。
+  （MP4/GIF/contact），可拍版进 [STORYBOARD-2026-11-20.md](../shots/shot-05/STORYBOARD-2026-11-20.md)。

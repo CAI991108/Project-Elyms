@@ -25,7 +25,7 @@ Why 1080p only
 --------------
 Shot 4 v0.0.4 is 1920x1080.  Shot 3 is now 2560x1440 (v0.0.2) and the 2K
 handoff frames live in ``work/shot3/handoff-2k/``; shot4 2K is a re-author
-(see docs/shot3/2K-RERECORD-2026-11-21.md §6), not an upscale.  Every rect
+(see docs/film/shots/shot-03/2K-RERECORD-2026-11-21.md §6), not an upscale.  Every rect
 below is 1080p screen px from the renderers.
 
 Clock

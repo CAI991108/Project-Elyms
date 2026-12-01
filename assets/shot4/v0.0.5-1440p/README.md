@@ -2,7 +2,7 @@
 
 Shot 4 v0.0.5 的 31 MB base **不在 git**；仓内保留索引、720p 预览、
 15 格接触表、5 张 2K still。1080p v0.0.4 冻结，另见
-[../../../docs/shot4/README.md](../../../docs/shot4/README.md)。
+[../../../docs/film/shots/shot-04/README.md](../../../docs/film/shots/shot-04/README.md)。
 
 | 文件 | 是什么 |
 | --- | --- |
@@ -18,7 +18,7 @@ Shot 4 v0.0.5 的 31 MB base **不在 git**；仓内保留索引、720p 预览�
 - BGM：源曲 41.610–56.380 s；单段，`-shortest`
 - 代码：`tools/shot4/assemble_shot4_2k.py` + `render_scale.py`；
   验收 `check_shot4_2k.py`；文档
-  [docs/shot4/2K-RENDER-2026-11-22.md](../../../docs/shot4/2K-RENDER-2026-11-22.md)
+  [docs/film/shots/shot-04/2K-RENDER-2026-11-22.md](../../../docs/film/shots/shot-04/2K-RENDER-2026-11-22.md)
 - **tag：无**（等发起人过目）
 
 ## 分段

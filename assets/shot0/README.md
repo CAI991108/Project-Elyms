@@ -7,7 +7,7 @@
 
 > 2026-11-13 从 `work/shot0/raw/` 迁到这里。**这里是成果，不是中间物**；`work/` 只留过程（`syn/` `probe/` `test/`）。
 > 生成工具：[tools/shot0/](../../tools/shot0/)（`cut_pose.py` 真实段 / `synth_buffer.py` idle·talk·boil）。
-> 逐 pose 的分析卡在 [docs/handoff/](../../docs/handoff/)；产出规则在 [2026-11-12-shot0-pose-rules.md](../../docs/handoff/2026-11-12-shot0-pose-rules.md)。
+> 逐 pose 的分析卡在 [docs/archive/handoff/](../../docs/archive/handoff)；产出规则在 [2026-11-12-shot0-pose-rules.md](../../docs/archive/handoff/2026-11-12-shot0-pose-rules.md)。
 
 ## 1. 目录约定
 
@@ -111,7 +111,7 @@ python C:\Users\jim_c\Downloads\Project\ElymsPrism\tools\check_bundle.py assets\
 
 ## 5. 重建
 
-每张卡（`docs/handoff/2026-11-12-shot0-*.md` 与 `2026-11-13-shot0-*.md`）都带完整命令，`--out` 已经指向 `assets/shot0/<slug>`。
+每张卡（`docs/archive/handoff/2026-11-12-shot0-*.md` 与 `2026-11-13-shot0-*.md`）都带完整命令，`--out` 已经指向 `assets/shot0/<slug>`。
 
 需要 `assets/raw/clips/BV1PWxT6cE4E_p1/01_00m28s-00m37s.mp4`（clip 01）与 `02_01m46s-01m57s.mp4`（clip 02）+ ffmpeg；这两支母版**不在 git 里**（宪章附则 A），只在 Windows 本机。
 

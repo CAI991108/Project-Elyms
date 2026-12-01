@@ -13,4 +13,4 @@
   [docs/ASSETS-EXTERNAL.md](../../docs/ASSETS-EXTERNAL.md)。
 - `work/shot3/handoff-2k/` 已按 work 精简方案删除；需要时从定稿 base 重出。
 
-代码：`tools/shot3/`；文档：`docs/shot3/`。
+代码：`tools/shot3/`；文档：`docs/film/shots/shot-03/`。

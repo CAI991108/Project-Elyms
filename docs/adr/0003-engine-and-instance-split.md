@@ -38,7 +38,7 @@
 
 4. **不做「ElymsTerminal」式的命名承诺**。名字要 promise 渲染阶梯，不 promise VT 战场。**造差异化，租 VT。**
 
-5. **契约先行**：两仓之间只过一个东西 —— **内容束（content bundle）**：bundle.json + 像素帧 + 逐帧哈希 + version。它同时服务三条边界：Windows↔Arch、内容↔引擎、终端↔浏览器。详见 [handoff §互通协议](../handoff/2026-11-09-engine-repo.md)。
+5. **契约先行**：两仓之间只过一个东西 —— **内容束（content bundle）**：bundle.json + 像素帧 + 逐帧哈希 + version。它同时服务三条边界：Windows↔Arch、内容↔引擎、终端↔浏览器。详见 [handoff §互通协议](../archive/handoff/2026-11-09-engine-repo.md)。
 
 6. **许可与可见性**：引擎仓 **MIT**，**先私有**，第一笔提交就带 LICENSE 与 CI。本仓没有 LICENSE 且宪章禁止追认许可 —— 产品代码留在这里等于永远不能被人合法使用。
 
@@ -90,5 +90,5 @@
 
 - 取代：[ADR-0002](0002-terminal-surface-not-a-product.md)
 - 投稿：[037](../inbox/2026-11-09-037-render-ladder-not-terminal.md)、[034](../inbox/2026-11-09-034-two-machine-boundary.md)、[035](../inbox/2026-11-09-035-terminal-multi-render.md)、[036](../inbox/2026-11-09-036-terminal-product-or-surface.md)
-- 交接：[2026-11-09 建仓 handoff](../handoff/2026-11-09-engine-repo.md)
+- 交接：[2026-11-09 建仓 handoff](../archive/handoff/2026-11-09-engine-repo.md)
 - 宪章 §3 / §4；票 #8（渲染核心）、#23（先例，已结）

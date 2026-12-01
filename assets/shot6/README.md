@@ -14,5 +14,5 @@
   [docs/ASSETS-EXTERNAL.md](../../docs/ASSETS-EXTERNAL.md)。
 
 代码：`tools/shot6/prototype_shot6.py --pass1 --2k`；打包：`tools/shot6/assemble_shot6_2k.py`；
-结果：[docs/shot6/2K-RENDER-2026-11-22.md](../../docs/shot6/2K-RENDER-2026-11-22.md)；
+结果：[docs/film/shots/shot-06/2K-RENDER-2026-11-22.md](../../docs/film/shots/shot-06/2K-RENDER-2026-11-22.md)；
 段卡：[docs/film/shots/shot-06.md](../../docs/film/shots/shot-06.md)。

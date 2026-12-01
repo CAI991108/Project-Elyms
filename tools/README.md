@@ -59,7 +59,7 @@ tag / 文档 / 旧渲染仍引用它们；删了会断链。以下**已不能直
 - `shot4/prototype_friendship.py`、`prototype_mosaic.py`、`prototype_wallpaper.py`：概念稿，不参与最终片。
 
 `check_shot4_2k.py` 依赖 `work/shot3/handoff-2k/`，该目录已按 work 精简方案删除；
-验收记录见 [docs/shot4/2K-RENDER-2026-11-22.md](../docs/shot4/2K-RENDER-2026-11-22.md)。
+验收记录见 [docs/film/shots/shot-04/2K-RENDER-2026-11-22.md](../docs/film/shots/shot-04/2K-RENDER-2026-11-22.md)。
 
 ## 约定
 
