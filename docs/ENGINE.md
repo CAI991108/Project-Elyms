@@ -38,9 +38,9 @@
 | 项 | 值 |
 | --- | --- |
 | 引擎仓 | https://github.com/CAI991108/ElymsPrism |
-| 钉住的版本 | **`v0.1.0`**（2026-11-30 release；init 提交 `811b135`） |
-| 当前开发 HEAD | `e28ac26`（public-ready 文档；功能仍为 36d815d） |
-| 最后功能提交 | `faf351e`（#15 host 段轴 + shot 播放器）+ `9c4a7b3`（#13 L1 透明格 `SGR 49`）+ `dffa175`（#15 生产形状回归） |
+| 钉住的版本 | **`v0.1.1`**（2026-12-01 release；init 提交 `811b135`） |
+| 当前开发 HEAD | `c889da2`（v0.1.1：`--wait-for` 超时） |
+| 最后功能提交 | `c889da2`（v0.1.1 握手超时）+ `faf351e`（#15 host 段轴 + shot 播放器）+ `9c4a7b3`（#13 L1 透明格 `SGR 49`）+ `dffa175`（#15 生产形状回归） |
 | 本仓产物契约 major | **3**（`assets/bundles/shot0-2026-11-13`） |
 | 引擎解析器接受的 major | **2 + 3**；`fixtures/bundle-key` 与 shot0 束均可读，CLI 与 checker 输出逐行一致 |
 | 引擎在成片里的位置 | `shot_play` 例程渲染 Shot 1 的角色 pane（2026-11-17，见下） |
@@ -61,6 +61,12 @@
 - 2026-11-13：引擎 `9a05fb1` 让 Rust 解析器接受 major 2 + 3 并校验 `transparency`；shot0 束已能进引擎。
 - 2026-11-17：`9c4a7b3`（#13）让 L1 真能画透明格；`faf351e` / `001d03b`（#15）让段轴播放进成片。
   2026-11-30：引擎发 **`v0.1.0`**（release + tag）；钉版本从 pending 改为 `v0.1.0`。
+- 2026-12-01：引擎发 **`v0.1.1`** —— `--wait-for` 加了 deadline（默认 30 s，`--wait-timeout` 可调），
+  宿主不写 start 文件时播放器报错退出而不是无限挂住；`playback::resolve_start` 与 `Timeline::tick_at` 进库。
+  **契约与束格式未变**，v2 / v3 解析路径逐字节不变，夹具 sha256 一致。
+  钉版本改为 `v0.1.1`。
+  注：本次**没有**在 Arch 上跑内容束复检 —— 束已于 2026-11-30 外置，本机没有
+  `~/备份/Project-Elyms-2026-11-30/`。取回外置包后建议补跑一次（见 ASSETS-EXTERNAL）。
 
 ## 5. 不能传过去的东西
 
