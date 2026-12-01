@@ -113,7 +113,7 @@ python C:\Users\jim_c\Downloads\Project\ElymsPrism\tools\check_bundle.py assets\
 
 每张卡（`docs/handoff/2026-11-12-shot0-*.md` 与 `2026-11-13-shot0-*.md`）都带完整命令，`--out` 已经指向 `assets/shot0/<slug>`。
 
-需要 `assets/raw/clips/BV1PWxT6cE4E_p1/01_00m28s-00m37s.mp4`（clip 01）与 `02_01m46s-01m57s.mp4`（clip 02）+ ffmpeg；这两支母版**不在 git 里**（宪章附则 A），只在 Windows 本机。
+需要 `assets/raw/clips/BV1PWxT6cE4E_p1/01_00m28s-00m37s.mp4`（clip 01）与 `02_01m46s-01m57s.mp4`（clip 02）+ ffmpeg；这两支母版**不在 git 里**（宪章附则 A），**2026-12-01 起两台机都没有副本** —— 重建前先按 `BV1PWxT6cE4E` 重新下载。
 
 ## 6. 已知边界
 

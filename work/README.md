@@ -54,10 +54,10 @@ Windows 那台仍在用（内容侧）；它的清单见
 
 | 目录 | 放什么 | 跟踪 |
 | --- | --- | --- |
-| `assets/bundles/` | **契约 v2/v3 单元**（跨机复用的成果） | **是** |
-| `assets/raw/` | 媒体原件（母版视频、切段） | 否（**只在 Windows**） |
+| `assets/bundles/` | **契约 v2/v3 单元**（跨机复用的成果） | 否（2026-11-30 起外置，见 [ASSETS-EXTERNAL](../docs/ASSETS-EXTERNAL.md)） |
+| `assets/raw/` | 媒体原件（母版视频、切段） | 否（**2026-12-01 起两台机都无副本**） |
 | `assets/shot0/` | shot0 pose 成果的索引（像素不进） | 索引 |
-| `assets/shot1/`–`assets/shot6/` | 各段成品索引（MANIFEST + 接触表 + 720p 预览 + stills） | **是** |
+| `assets/shot1/`–`assets/shot6/` | 各段成品索引（MANIFEST + 接触表 + 720p 预览 + stills） | **是**（MANIFEST + contact；预览 / stills 已外置） |
 | `assets/audio/` `assets/bar/` | 成片 BGM / 真实 bar 条 | **是**（ADR-0004） |
 | `work/` | 最终片、定稿 base、混音 stem、检查环境、重录 / 重渲输入 | 否（只留本 README） |
 | `tools/` | **我们自己写的代码** | **是** |
