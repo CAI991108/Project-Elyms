@@ -25,6 +25,18 @@ Agent-facing conventions for this repository.
   描述「本机有什么」的文档，**标题或开头必须写机器名**；索引见 `docs/ENVIRONMENT.md`。
   不要把一台机的目录清单当成全仓事实。
 
+## 合并流程（2026-12-01 起）
+
+main 已开分支保护：**任何改动（文档、脚本、资产清单都算）必须走 PR，并由发起人以 Code Owner 身份 review 后合并。**
+
+- 流程：分支 → PR → **Request review `@CAI991108`** → approve → merge。分支名用 `docs/…`、`fix/…`、`revert/…`。
+- **禁止自开自合**：PR 作者不能批自己的 PR，也不许在拿到发起人 approve 前合并。
+  2026-12-01 的 #48 就是开 PR 后 37 秒自己合掉、全程没申请 review，随后被 #49 revert。
+- **agent 不许用 `--admin` 绕过保护**：会话 token 是发起人的，技术上能绕，规矩上不能。
+  拿不到 approve 时，把 PR 开好、写清现状，停下等发起人。
+- 唯一例外：发起人当轮明确指示的回滚 / 修复（如 2026-12-01 revert #48 的 #49）。
+- 下游 `ElymsPrism` 是同一道闸门（同样有 CODEOWNERS + 分支保护）。
+
 ## Agent skills
 
 ### Issue tracker
