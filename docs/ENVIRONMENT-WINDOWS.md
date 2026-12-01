@@ -7,6 +7,11 @@
 > 2026-11-09。仓库只含 md；raw 资产、解包资产都在仓库外。
 > 这份清单不是决定，是「换机时别丢东西」的检查表。
 
+**2026-12-01：本机已清空重拉。** 整棵仓库删除后从远端 `main` 重新 clone（`ae92d89`）；
+`assets/raw/`、`assets/shot0/**/rgb|rgba`、`work/`（约 5 GB）与旧 `.git`
+（含 clean start 之前的 305 个提交）一起删掉，**没有留副本**。
+现在本机只有远端 tracked 的 500 个文件 + `.env`。§4 因此改成历史口径。
+
 ## 1. 克隆与 Git
 
 - git clone https://github.com/CAI991108/Project-Elyms
@@ -40,18 +45,19 @@
 
 ## 4. 仓库外资产（换机重点）
 
-### 4.1 assets/raw（B 站参照素材）
+### 4.1 assets/raw（B 站参照素材）—— 已删，无副本
 
-- 9 个投稿 / 12 个文件 / 约 1.0 GB；A 类 4、B 类 8
-- 从旧机整体拷 assets/raw/（含 MANIFEST.md、MANIFEST.json、.download-archive.txt）
-- 校验：按 MANIFEST.json 的 sha256 逐文件核对
-- 不要 git add；assets/raw/ 已忽略
+- 旧清单（历史）：9 个投稿 / 12 个文件 / 约 1.0 GB；A 类 4、B 类 8。
+- **2026-12-01 本机删除；raw 现在 Windows 与 Arch 都没有副本。**
+  再要母版只能按原 BV 重新下载 —— `MANIFEST.json` 也随目录删了，没法再逐文件核 sha256。
+- 重下后照旧：不要 git add（`assets/raw/` 已忽略）。
 
-### 4.2 解包资产（曳尔沐本体）
+### 4.2 解包资产（曳尔沐本体）—— 已删
 
-- Zen 原件：%USERPROFILE%\Downloads\nte_extract\assets\（5,188 文件 / 625 MB）
-- legacy：%USERPROFILE%\Downloads\nte_extract\legacy\（5,054 包 / 645 MB）
-- 均不进 git；只作内部研究
+- 旧路径：`%USERPROFILE%\Downloads\nte_extract\{assets,legacy}\`
+  （5,188 + 5,054 个文件）与 `work/nte_extract/`（1.4 GB）；**2026-12-01 已删**。
+- 重建：游戏客户端还在（§4.3），用 `.env` 里的 `NTE_AES_KEY` 重解；工具链见 research。
+- 均不进 git；只作内部研究。
 - research 里的 C:\Users\jim_c\... 是旧机实测路径；换机后替换成自己的路径
 
 ### 4.3 游戏客户端

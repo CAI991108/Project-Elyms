@@ -33,8 +33,11 @@
 [audio](audio/README.md) 记来源与转码；本文记 `raw/` 的来源与三类判定；
 外置资产见 [docs/ASSETS-EXTERNAL.md](../docs/ASSETS-EXTERNAL.md)。
 
-> ⚠️ **`raw/` 只在 Windows 那台机上**。本仓（Arch）没有 `assets/raw/`，也没有
-> `shot0/` 的 `rgb/` `rgba/` 像素 —— 两处都是 git 忽略的本地原件，不会随 clone 过来。
+> ⚠️ **`raw/` 现在两台机都没有副本**（2026-12-01 Windows 清空重拉时删除，见
+> [ENVIRONMENT-WINDOWS.md](../docs/ENVIRONMENT-WINDOWS.md) §4.1）。`shot0/` 的
+> `rgb/` `rgba/` 像素是 git 忽略的本地派生件，也一起没了；重建要么从外置
+> `shot0-bundle` 取，要么按 `manifest.json` 记的源 clip 重新拿到 `raw/clips/`，
+> 再跑 `tools/shot0/synth_buffer.py`。
 > 在 Arch 上重建 shot0/shot1/shot2 的束，靠的是外置 `shot0-bundle` 与
 > `tools/shot0/derive_keyed_preview.py`，不需要 `raw/`。
 
