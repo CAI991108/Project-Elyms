@@ -5,7 +5,7 @@
 | ID | 标题 | 日期 | 来源 | 阶段 | 状态 | 落点 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [2026-11-21-038](2026-11-21-038-elyms-fan-video-screenshots.md) | 二创视频里的 Elyms 视觉母题（11 张） | 2026-11-21 | 截图 | P1 | raw | 待结算（错误屏 / 接触表 / 手机线母题；`public: false`） |
-| [2026-11-09-037](2026-11-09-037-render-ladder-not-terminal.md) | 渲染阶梯不止终端：产品才是目的 | 2026-11-09 | 对话 | P1 | ticketed | [ADR-0003](../adr/0003-engine-and-instance-split.md)（已接受）+ [handoff](../archive/handoff/2026-11-09-engine-repo.md) |
+| [2026-11-09-037](2026-11-09-037-render-ladder-not-terminal.md) | 渲染阶梯不止终端：产品才是目的 | 2026-11-09 | 对话 | P1 | ticketed | [ADR-0003](../adr/0003-engine-and-instance-split.md)（已接受）+ [handoff](../handoff/2026-11-09-engine-repo.md) |
 | [2026-11-09-036](2026-11-09-036-terminal-product-or-surface.md) | 终端是 Elyms 的一个「面」，还是一个产品 | 2026-11-09 | 对话 | P1 | ticketed | **改判**：ADR-0002 Superseded → ADR-0003 分仓 |
 | [2026-11-09-035](2026-11-09-035-terminal-multi-render.md) | 终端里的「多元渲染」其实是三条轴 | 2026-11-09 | 对话 | P1 | ticketed | P1 适配器；**§4 L0 提案已撤销**（引擎在另一仓，§4 只约束她的底线）；终端选品见 037 |
 | [2026-11-09-034](2026-11-09-034-two-machine-boundary.md) | 双机分工：Windows 出资产，Arch 出帧 | 2026-11-09 | 对话 | P1 | distilled | 待拍板：单元格式与同步方式 |

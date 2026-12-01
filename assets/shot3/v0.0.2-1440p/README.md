@@ -9,4 +9,4 @@
 - 规格：2560×1440 / 30 fps / 457 f / 15.233333 s
 - 接缝资产：`work/shot3/handoff-2k/`（29 f warning 连续帧）
 - 审阅：`work/shot3/review-2k/`
-- 明细：[MANIFEST.json](MANIFEST.json)；文档 [docs/film/shots/shot-03/README.md](../../../docs/film/shots/shot-03/README.md)
+- 明细：[MANIFEST.json](MANIFEST.json)；文档 [docs/shot3/README.md](../../../docs/shot3/README.md)

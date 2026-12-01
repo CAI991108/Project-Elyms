@@ -10,7 +10,7 @@ design px while the underlying ``ImageDraw`` works on the device image:
     d.rectangle((12, 12, 552, 612))           # -> device (16,16,736,816)
     d.text((x, y), "nvim", font=mono(12))     # -> 16 px glyphs
 
-Those numbers match the 2K tables in ``docs/film/shots/shot-04/2K-BUILD-2026-11-21.md``
+Those numbers match the 2K tables in ``docs/shot4/2K-BUILD-2026-11-21.md``
 (nvim 12 -> 16, lazygit 11 -> 15, pipeline 16 -> 21, picker label 38 -> 51,
 radius 12 -> 16, blur 140 -> 187, scanline 4 -> 5).
 

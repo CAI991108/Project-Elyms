@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble Shot 5 v0.0.2 2K — 2560x1440 / 30 fps / 457 f / 15.2333 s.
 
-Follows docs/film/shots/shot-05/2K-BUILD-2026-11-22.md (s4 timeline, s5 products, s6
+Follows docs/shot5/2K-BUILD-2026-11-22.md (s4 timeline, s5 products, s6
 acceptance):
 
   * tools/shot5/prototype_shot5.py renders all 457 frames with
@@ -278,7 +278,7 @@ def manifest():
             "mix": "amix normalize=0, alimiter 0.95, AAC 320k",
             "voice": False,
         },
-        "build_doc": "docs/film/shots/shot-05/2K-BUILD-2026-11-22.md",
+        "build_doc": "docs/shot5/2K-BUILD-2026-11-22.md",
         "code": "tools/shot5/prototype_shot5.py",
         "assemble": "tools/shot5/assemble_shot5_2k.py",
         "check": "tools/shot5/check_shot5_2k.py",

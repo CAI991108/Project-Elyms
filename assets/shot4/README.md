@@ -11,4 +11,4 @@
 - preview / stills 在 `assets-full-2026-11-30.tar.gz`；取回见
   [docs/ASSETS-EXTERNAL.md](../../docs/ASSETS-EXTERNAL.md)。
 - 旧版 base / CRT archive 已按 work 精简方案删除；逐段重渲见
-  [docs/film/shots/shot-04/README.md](../../docs/film/shots/shot-04/README.md)。
+  [docs/shot4/README.md](../../docs/shot4/README.md)。

@@ -29,4 +29,4 @@ Shot 6 **v0.0.2 / 2K** 的 base 不进 git（本地 8.15 MB）。仓内保留 72
 - 成片：`work/film/renders/elyms-shot1-6-1440p-voice-bgm.mp4`（BGM 整片一次）。
 - **tag 待过目**；v0.0.1 1080p 冻结、不覆盖。
 - 代码：`tools/shot6/prototype_shot6.py --pass1 --2k` + `tools/shot6/assemble_shot6_2k.py`；
-  文档：`docs/film/shots/shot-06/2K-RENDER-2026-11-22.md`。
+  文档：`docs/shot6/2K-RENDER-2026-11-22.md`。

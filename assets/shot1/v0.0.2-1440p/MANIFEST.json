@@ -75,7 +75,7 @@
       "sha256": "51f781ac46c6d818431809fe91c0cf5fd5a81d9e7518ea09adcdf9c83068955f"
     }
   },
-  "decision": "docs/film/shots/shot-01/2K-RERECORD-2026-11-21.md",
+  "decision": "docs/shot1/2K-RERECORD-2026-11-21.md",
   "notes": [
     "v0.0.1 untouched; this is a separate 2K asset set.",
     "BGM preview is not a delivery base.",

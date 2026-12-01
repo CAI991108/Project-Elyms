@@ -5,8 +5,8 @@
 
 > 段表事实来自 [010-film.md](../../spec/010-film.md)（2026-11-16 定稿）。段轴与场景画布由发起人定。
 > **2026-11-20 草稿**：四句歌词 / 两段场景的时间拆分与《街角演出 / 截图日记》推荐概念见
-> [docs/film/shots/shot-05/CONCEPT-2026-11-20.md](shot-05/CONCEPT-2026-11-20.md)；可拍版（c2 pose 分配、
-> 舞台坐标、逐拍、预览）见 [docs/film/shots/shot-05/STORYBOARD-2026-11-20.md](shot-05/STORYBOARD-2026-11-20.md)。
+> [docs/shot5/CONCEPT-2026-11-20.md](../../shot5/CONCEPT-2026-11-20.md)；可拍版（c2 pose 分配、
+> 舞台坐标、逐拍、预览）见 [docs/shot5/STORYBOARD-2026-11-20.md](../../shot5/STORYBOARD-2026-11-20.md)。
 > 本文只放段轴与画布短版，等发起人看完预览后再收敛。
 
 | 事实 | 值 |
@@ -32,7 +32,7 @@
 ## 场景画布（草稿 2026-11-20）
 
 > 完整逐拍、歌词对齐、manual/本机改动清单见
-> [docs/film/shots/shot-05/CONCEPT-2026-11-20.md](shot-05/CONCEPT-2026-11-20.md)。
+> [docs/shot5/CONCEPT-2026-11-20.md](../../shot5/CONCEPT-2026-11-20.md)。
 
 **seg1 56.380–63.762（7.382 s / 16 拍 / 222 帧）「拍」。** 接 shot4 最后一帧
 （friendship 窗口雨）；0–0.3 s 点 `[ 好呀 ]`、窗口向按钮收束，露出 shot4 刚换好的
@@ -67,13 +67,13 @@ v0.0.1 不再加 Elyms 小部件，照片墙保持 v0.3 密度。
 ## 执行
 
 - 执行票：**#44（2K 重排，已关闭 / delivered）**；v0 预览已出（c2 pose / 720p + BGM / GIF / contact）。
-- **2026-11-22 首轮逐窗审阅**：[docs/film/shots/shot-05/WINDOW-REVIEW-2026-11-22.md](shot-05/WINDOW-REVIEW-2026-11-22.md)
+- **2026-11-22 首轮逐窗审阅**：[docs/shot5/WINDOW-REVIEW-2026-11-22.md](../../shot5/WINDOW-REVIEW-2026-11-22.md)
   （3 场景 / 12 状态 / 35 区域含 6 过渡；1 P0 + 8 P1 + 13 P2；
   套件 `work/shot5/review/`，生成器 `tools/shot5/make_window_review.py`）。
   **P0 = 结尾淡出没做完（456 f / 15.200 s 视频，末帧 15.1667 vs 音频 15.23 s）**；
   待发起人按 §6 的 A–F 批过、填 §7 表并定 Q1–Q8。
 - **2026-11-22 决策 pass 1（v0.0.2 candidate，D1–D9）**：
-  [docs/film/shots/shot-05/DECISIONS-2026-11-22.md](shot-05/DECISIONS-2026-11-22.md)。
+  [docs/shot5/DECISIONS-2026-11-22.md](../../shot5/DECISIONS-2026-11-22.md)。
   已定：取消结尾淡出 / 顶栏换 shot1 最新 2K bar，正确时间
   **`周六 21 11月 14:32 → 14:47`** / Elyms 像素 widget toast /
   屏保 `I LIKE ELYMS BTW` / photo wall 时间戳修复 / 剪贴板 3 张渐进 /
@@ -87,10 +87,10 @@ v0.0.1 不再加 Elyms 小部件，照片墙保持 v0.3 密度。
   索引 [assets/shot5/v0.0.2-1440p/](../../../assets/shot5/v0.0.2-1440p/)；验收
   `tools/shot5/check_shot5_2k.py`（全 PASS，报告 `verify.json`）；
   2K 逐窗套件 `work/shot5/review-2k/`；结果页
-  [2K-RENDER-2026-11-22.md](shot-05/2K-RENDER-2026-11-22.md)。
-  `shot5-v0.0.2`（2026-11-30 发布即验收）；施工单 [2K-BUILD](shot-05/2K-BUILD-2026-11-22.md)、执行票 #44。
+  [2K-RENDER-2026-11-22.md](../../shot5/2K-RENDER-2026-11-22.md)。
+  `shot5-v0.0.2`（2026-11-30 发布即验收）；施工单 [2K-BUILD](../../shot5/2K-BUILD-2026-11-22.md)、执行票 #44。
   **shot6 之后也要按 2K 素材重做（统一到 `周六 21 11月 14:47`）。**
-- 可拍版：[docs/film/shots/shot-05/STORYBOARD-2026-11-20.md](shot-05/STORYBOARD-2026-11-20.md)。
-- 概念稿：[docs/film/shots/shot-05/CONCEPT-2026-11-20.md](shot-05/CONCEPT-2026-11-20.md)。
+- 可拍版：[docs/shot5/STORYBOARD-2026-11-20.md](../../shot5/STORYBOARD-2026-11-20.md)。
+- 概念稿：[docs/shot5/CONCEPT-2026-11-20.md](../../shot5/CONCEPT-2026-11-20.md)。
 - 原始灵感：[2026-11-20-003-shot-05-omarchy-playdate](../inspiration/2026-11-20-003-shot-05-omarchy-playdate.md)。
 - 资产：`assets/bundles/shot0-2026-11-13`（契约 v3，19 单元）；shot4 的窗口/壁纸代码可复用。

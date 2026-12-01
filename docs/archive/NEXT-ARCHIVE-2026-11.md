@@ -90,7 +90,7 @@
 - **接法**：shot5 取 456 f（shot6 f0 = shot5 f456）；切点 19.4667 / 26.4000 /
   41.6333 / 56.4000 / 71.6000；shot6 前与 1080 版同为 71.600。
 - **没有 tag**：等发起人过目 Shot 4 / 5 / 6 后再定。
-- 文档：`docs/film/shots/shot-06/2K-RENDER-2026-11-22.md`、`docs/film/README.md`、
+- 文档：`docs/shot6/2K-RENDER-2026-11-22.md`、`docs/film/README.md`、
   `docs/film/shots/shot-06.md`；代码：`tools/shot6/prototype_shot6.py --2k`、
   `tools/shot6/assemble_shot6_2k.py`、`tools/film/assemble_shot1_6_2k.py`。
 
@@ -113,7 +113,7 @@
   音频 −13.9 LUFS（v0.0.1 −14.0）；v0.0.1 base 未覆盖（sha256 不变）。
 - **审阅件**：`assets/shot5/v0.0.2-1440p/`（720p / 24 格 contact / 6 张 2K stills / MANIFEST）；
   2K 逐窗套件 `work/shot5/review-2k/`（`--scale 1.3333333333`）。
-- **结果文档**：[shot5/2K-RENDER-2026-11-22.md](../film/shots/shot-05/2K-RENDER-2026-11-22.md)；执行票 #44。
+- **结果文档**：[shot5/2K-RENDER-2026-11-22.md](../shot5/2K-RENDER-2026-11-22.md)；执行票 #44。
 - **无 tag**：等发起人过目；1080p v0.0.1 不替换；film cut 1–6 不动。
 - **下一步**：发起人过目 Shot 4 / Shot 5 的 2K；通过后定 tag / 全片 2K（#11）；
   **shot6 按 2K 素材重做**（统一 `周六 21 11月 14:47`）；#40 仍开着。
@@ -123,7 +123,7 @@
 - **33 个窗口全部过完**；A–F 六批决定全部落进 final candidate：
   `work/shot6/preview-v002/shot6-v0.0.2-candidate-1080p-bgm-sfx.mp4`
   （1920×1080 / 222 f / 7.400 s / BGM+SFX / 5,391,849 B / sha256 `1804a245f956…`）。
-- 制作交接：[shot6/HANDOFF-2026-11-22.md](../film/shots/shot-06/HANDOFF-2026-11-22.md)
+- 制作交接：[shot6/HANDOFF-2026-11-22.md](../shot6/HANDOFF-2026-11-22.md)
   —— 新对话从这里开始出 **2K shot6 base**；tag `shot6-v0.0.2`；不要覆盖 v0.0.1。
 - **没有下一轮审阅了**；只剩新对话制作、2K 重排、tag、film cut #11。
 
@@ -131,7 +131,7 @@
 
 - 基线：`work/shot6/base/v0.0.1/shot6-v0.0.1-1080p-bgm-sfx.mp4`
   （1920×1080 / 222 f / 7.400 s / sha256 `763a50b4…1f20c1`）。
-- 文档：[shot6/WINDOW-REVIEW-2026-11-22.md](../film/shots/shot-06/WINDOW-REVIEW-2026-11-22.md)
+- 文档：[shot6/WINDOW-REVIEW-2026-11-22.md](../shot6/WINDOW-REVIEW-2026-11-22.md)
   —— 6 幕 / 13 节点 / 33 个区域；首轮 2 P0 + 11 P1 + 17 P2，10 个决定 Q1–Q10。
 - 套件：`work/shot6/review/`（本地，不进 git）；生成器
   `tools/shot6/make_window_review.py`（精确帧抽取，可复跑）。
@@ -161,7 +161,7 @@
 
 ## 2026-11-22 01:20：Shot 5 决策 pass 1（D1–D9）
 
-- **已定 D1–D9**：[DECISIONS-2026-11-22.md](../film/shots/shot-05/DECISIONS-2026-11-22.md)。
+- **已定 D1–D9**：[DECISIONS-2026-11-22.md](../shot5/DECISIONS-2026-11-22.md)。
   ① **取消结尾淡出**，硬切 shot6（shot6 第 0 帧是同一张 Elyms1 + 照片墙 + 14:47）；
   ② **顶栏换 shot1 最新 2K bar**（`assets/bar/omarchy-shell-bar-2k-1.25x.png`），
   确认正确时间是 **`周六 21 11月 14:32 → 14:47`**（不是旧 1080p 的周五 20 / 20:25，
@@ -177,7 +177,7 @@
   本地资产 `work/shot5/assets/elyms-widget/`；预览
   `work/shot5/preview-v002/`（still + widget-click.gif + changes-contact.png）。
 - **还没重出整条 base**：v0.0.2 正式母版按 **2K 重排**（bar 原生 2560×33）；
-  施工单 [2K-BUILD-2026-11-22.md](../film/shots/shot-05/2K-BUILD-2026-11-22.md)，执行票 **#44**。
+  施工单 [2K-BUILD-2026-11-22.md](../shot5/2K-BUILD-2026-11-22.md)，执行票 **#44**。
   1080p 只作为审阅代理。**shot6 之后也要按 2K 素材重做**，统一到
   `周六 21 11月 14:47`；在它重做前，shot5→shot6 日期差异是已知临时状态。
 - **审阅**：A 批 01–05 已过（04/05 按 D2）；B 批 09 按 D7、C 批 17 按 D9、
@@ -198,7 +198,7 @@
   光标走廊外 max diff 0；shot3 编码尾帧→2K f000 **MAE 2.7345**（≤3）。
 - **审阅件**：`assets/shot4/v0.0.5-1440p/`（720p / contact / 5 stills /
   MANIFEST）；2K 逐窗套件 `work/shot4/review-2k/`。
-- **结果文档**：[shot4/2K-RENDER-2026-11-22.md](../film/shots/shot-04/2K-RENDER-2026-11-22.md)；
+- **结果文档**：[shot4/2K-RENDER-2026-11-22.md](../shot4/2K-RENDER-2026-11-22.md)；
   执行票 #43。
 - **无 tag**：等发起人过目；1080p v0.0.4 不替换。
 - **下一步**：发起人过目 2K；通过后 tag `shot4-v0.0.5` + 全片 2K 母版 #11；
@@ -206,7 +206,7 @@
 
 ## 2026-11-22 00:30：Shot 5 首轮逐窗审阅
 
-- **审阅包**：[docs/film/shots/shot-05/WINDOW-REVIEW-2026-11-22.md](../film/shots/shot-05/WINDOW-REVIEW-2026-11-22.md)
+- **审阅包**：[docs/shot5/WINDOW-REVIEW-2026-11-22.md](../shot5/WINDOW-REVIEW-2026-11-22.md)
   （3 场景 / 12 状态 / 35 区域含 6 过渡；1 P0 + 8 P1 + 13 P2）；
   生成器 `tools/shot5/make_window_review.py`；套件 `work/shot5/review/`
   （本地，1080p 代理）。
@@ -223,7 +223,7 @@
 
 ## 2026-11-21 23:37–23:55：Shot 4 逐窗审阅 + 内容审 + 只做 2K
 
-- **审阅包**：[docs/film/shots/shot-04/WINDOW-REVIEW-2026-11-21.md](../film/shots/shot-04/WINDOW-REVIEW-2026-11-21.md)
+- **审阅包**：[docs/shot4/WINDOW-REVIEW-2026-11-21.md](../shot4/WINDOW-REVIEW-2026-11-21.md)
   （12 状态 / 29 区域 + 5 过渡；**P0 = warning handoff 时钟**，§2.5）；
   生成器 `tools/shot4/make_window_review.py`；套件 `work/shot4/review/`
   （本地，1080p 代理审阅）。
@@ -232,12 +232,12 @@
   `warning_frame(5.2)` 的 2K 帧；切点仍 41.61。
 - **默认收口**：光标入场、palette 从 hex 取色、pose 标签右对齐、
   B2 ok 窗挪位、B2 背景 −15%、nvim 循环、pipeline 数字修正等，逐项见
-  [WINDOW-REVIEW](../film/shots/shot-04/WINDOW-REVIEW-2026-11-21.md) §0.6。
+  [WINDOW-REVIEW](../shot4/WINDOW-REVIEW-2026-11-21.md) §0.6。
 - **O1/O2 已定**：Elyms1 接受 1.16× 放大 + 上下各裁 ~94 px；拼图保持
   2K 竖构图（她 1280 + 两侧 640 mirror）。
 - **内容审 S2–S11**：见 WINDOW-REVIEW §7.5；C1–C18 清单 + 2K 字符串清单
   （1920x1080 → 2560x1440 / 3440 → 2560 / 090/090 → 180/180 / crop +0+94）。
-- **2K 施工单已出**：[2K-BUILD-2026-11-21](../film/shots/shot-04/2K-BUILD-2026-11-21.md)；
+- **2K 施工单已出**：[2K-BUILD-2026-11-21](../shot4/2K-BUILD-2026-11-21.md)；
   opening + cursor 已生成（`work/shot4/opening-2k/`），seg1 已能出 2K 帧；
   seg2 / B2 待 4/3 重排。
 - **下一步**：新对话做 shot4 2K 成片（按施工单）；2K base 出来后再跑
@@ -275,7 +275,7 @@
 - **下一步已完成（2026-11-21 15:42）**：eDP-2 上录完 **2560×1440** 的 shot1
   v0.0.2（1.25× 等比重排，手机窗 800×1350，mpv + Hyprland 0.65 玻璃，
   P3 `ATDT 316651`）。见下面 §2026-11-21 15:42。
-- 详情：[shot1/PHONE-DIAL-2026-11-21.md](../film/shots/shot-01/PHONE-DIAL-2026-11-21.md)。
+- 详情：[shot1/PHONE-DIAL-2026-11-21.md](../shot1/PHONE-DIAL-2026-11-21.md)。
 
 ## 2026-11-21 16:12：Shot 1 v0.0.2 2K 定稿
 
@@ -293,7 +293,7 @@
 - **手机窗**：A/U3 800×1350（raw pipe 最近邻 1.25×）+ mpv/Hyprland 0.65 玻璃；
   与源帧 offset 0（互相关 0.99）。
 - **审阅件**：`assets/shot1/v0.0.2-1440p/`（silent 720p + 10 格 contact + 3 张 still +
-  MANIFEST）；细节 [shot1/2K-RERECORD-2026-11-21.md](../film/shots/shot-01/2K-RERECORD-2026-11-21.md) §8–§10。
+  MANIFEST）；细节 [shot1/2K-RERECORD-2026-11-21.md](../shot1/2K-RERECORD-2026-11-21.md) §8–§10。
 - **状态**：v0.0.2 **定稿**；测试 take / 分段中间件 / BGM preview 已收纳到
   `work/shot1/archive/2026-11-21-2k-review/`。下一次：**Shot 2**（新对话）。
 - **下一步**：#40 连续 BGM / 20 ms 接缝 / loudnorm；全片 2K 母版等 #11；其余 shot 仍是 1080p。
@@ -312,7 +312,7 @@
 - **审阅件**：`assets/shot2/v0.0.2-1440p/`（MANIFEST + 3 stills + contact + 720p）；
   2K 逐窗审阅 `work/shot2/archive/2026-11-21-2k-final/review-2k/`。
 - **tag**：`shot2-v0.0.2`；执行票 #41；确认单
-  [shot2/2K-RERECORD-2026-11-21.md](../film/shots/shot-02/2K-RERECORD-2026-11-21.md)。
+  [shot2/2K-RERECORD-2026-11-21.md](../shot2/2K-RERECORD-2026-11-21.md)。
 - **收工（2026-11-21 17:50）**：tag `shot2-v0.0.2`；#41 已关；
   canonical 留在 `work/shot2/renders/`；审阅包/测试帧收纳到
   `work/shot2/archive/2026-11-21-2k-final/`（README 内有 hashes/清单）。
@@ -326,24 +326,24 @@
 >
 > **Shot 3 现状**：v0.0.1 / 1920×1080 / 15.233 s（0:26.38–0:41.61），
 > base 在 `work/shot3/base/v0.0.1/`，索引 `assets/shot3/MANIFEST.json`；
-> 文档 [shot3/README.md](../film/shots/shot-03/README.md) / [film/shots/shot-03.md](../film/shots/shot-03.md)。
+> 文档 [shot3/README.md](../shot3/README.md) / [film/shots/shot-03.md](../film/shots/shot-03.md)。
 > **2K 版未做**；bar 契约（[film/BAR-CONTRACT-2026-11-21.md](../film/BAR-CONTRACT-2026-11-21.md)）
 > 把 Shot 3 归为 inside mode：**不加 shell bar**。
 >
 > **2026-11-21 21:50 定**：D1 = **a：整段 shot3 2K 重出，起幅用 shot2 v0.0.2
 > 2K 尾帧**；P1-1 = **保留**（桌面视觉锚点在 shot1，ghost 不视为问题）。首轮逐窗
-> 审阅包 [shot3/WINDOW-REVIEW-2026-11-21.md](../film/shots/shot-03/WINDOW-REVIEW-2026-11-21.md)；
-> 余下问题用问答卡收在 [shot3/DECISIONS-2026-11-21.md](../film/shots/shot-03/DECISIONS-2026-11-21.md)
+> 审阅包 [shot3/WINDOW-REVIEW-2026-11-21.md](../shot3/WINDOW-REVIEW-2026-11-21.md)；
+> 余下问题用问答卡收在 [shot3/DECISIONS-2026-11-21.md](../shot3/DECISIONS-2026-11-21.md)
 > （**全部按推荐 a / 默认收口**）。**2K 重出在新对话做；本对话不渲染、不重出视频。**
 >
 > Shot 2 的审阅/2K 决定/结果已收口，详见
-> [shot2/2K-RERECORD-2026-11-21.md](../film/shots/shot-02/2K-RERECORD-2026-11-21.md) 与上面
+> [shot2/2K-RERECORD-2026-11-21.md](../shot2/2K-RERECORD-2026-11-21.md) 与上面
 > §2026-11-21 17:30；不再占 NEXT。
 >
 > **2026-11-21 声音/接缝复核**：shot1 段 loudness 实测 -14.2 LUFS / TP -1.0 / LRA 2.9
 > （base 是 -17.5 / 10.7 / -6.0）；成片 shot1→shot2 视频切点 19.4667（README 19.433），
 > 19.455–19.475 有 ~20 ms 静音，A mix 里就有。详见
-> [shot1/SOUND-SEAM-REVIEW-2026-11-21.md](../film/shots/shot-01/SOUND-SEAM-REVIEW-2026-11-21.md)。
+> [shot1/SOUND-SEAM-REVIEW-2026-11-21.md](../shot1/SOUND-SEAM-REVIEW-2026-11-21.md)。
 > #40 的 loudness 口径和 A 的 shot1→shot2 接缝要一起修。
 
 - **#40 音频管线**（新开）：shot base 只带 **silent + SFX + voice**，BGM 在成片用完整音乐
@@ -368,8 +368,8 @@
   索引 `assets/shot6/MANIFEST.json` + `preview/` 720p + `contact/` 16 格。
 - 代码 `tools/shot6/prototype_shot6.py --look v2` + `make_sfx.py`；
   旧版在 `work/shot6/archive/2026-11-20-v0.1-looks/`。
-- 文档：[STORYBOARD-2026-11-20.md](../film/shots/shot-06/STORYBOARD-2026-11-20.md) /
-  [CONCEPT-2026-11-20.md](../film/shots/shot-06/CONCEPT-2026-11-20.md) /
+- 文档：[STORYBOARD-2026-11-20.md](../shot6/STORYBOARD-2026-11-20.md) /
+  [CONCEPT-2026-11-20.md](../shot6/CONCEPT-2026-11-20.md) /
   [film/shots/shot-06.md](../film/shots/shot-06.md)。
 - film cut 1–6：`work/film/renders/elyms-shot1-6-1080p-voice-bgm.mp4` +
   `elyms-shot1-6-720p-preview.mp4` + `work/film/stills/elyms-shot1-6-contact.jpg`；
@@ -388,8 +388,8 @@
   标注器回到合成版；0.30 走 `好呀` → 舞台 boot；branding 文字居中。
 - 代码：`tools/shot5/prototype_shot5.py` + `make_sfx.py`；bar 素材
   `work/shot5/assets/real-shell-bar.png`。
-- 文档：[CONCEPT-2026-11-20.md](../film/shots/shot-05/CONCEPT-2026-11-20.md) /
-  [STORYBOARD-2026-11-20.md](../film/shots/shot-05/STORYBOARD-2026-11-20.md)；段卡
+- 文档：[CONCEPT-2026-11-20.md](../shot5/CONCEPT-2026-11-20.md) /
+  [STORYBOARD-2026-11-20.md](../shot5/STORYBOARD-2026-11-20.md)；段卡
   [film/shots/shot-05.md](../film/shots/shot-05.md)。
 
 ## 现在：Shot 2 v0.0.1 定稿（2026-11-19）
@@ -402,19 +402,19 @@
 - 索引：`assets/shot2/MANIFEST.json`（6 canonical 渲染 + 8 音频/素材），
   `python3 tools/shot2/make_index.py --check` 通过；接触表 + 720p 预览进 git。
 - 预 v0.0.1 过程物：`work/shot2/archive/2026-11-19-pre-v0.0.1/`。
-- 文档：[docs/film/shots/shot-02/README.md](../film/shots/shot-02/README.md)、[shot-02.md](../film/shots/shot-02.md)、
+- 文档：[docs/shot2/README.md](../shot2/README.md)、[shot-02.md](../film/shots/shot-02.md)、
   [assets/shot2/README.md](../../assets/shot2/README.md)。
 - **第二次取样结论**：没有改 `tools/shot1/seg2.py`，不触发 >20 行判据；**不抽**
   `pipeline.py`。shot1 实拍 host 与 shot2 离线管线各自保留。
 - Shot 1 仍是 `shot1-full-1080p-bgm.mp4` / tag `shot1-v0.0.1`；
-  [docs/film/shots/shot-01/README.md](../film/shots/shot-01/README.md)。
+  [docs/shot1/README.md](../shot1/README.md)。
 
 ## 现在：Shot 3 v0.0.1 定稿（2026-11-19）
 
 - 15.233 s / 30 fps / 1920×1080；A 0–10.0 + B 10.0–15.233；tag `shot3-v0.0.1`。
 - base 22 MB 只在本机 `work/shot3/base/v0.0.1/`；仓内索引 `assets/shot3/MANIFEST.json` + 720p 预览 + 接触表。
 - A：假关闭、六次 X、名字陷阱、Y 句；B：吃醋离开、KILLED 坍塌、红色 warning，交给 Shot 4。
-- 文档：[docs/film/shots/shot-03/README.md](../film/shots/shot-03/README.md)、[shot3b.md](../film/shots/shot-03/shot3b.md)、[shot-03.md](../film/shots/shot-03.md)。
+- 文档：[docs/shot3/README.md](../shot3/README.md)、[shot3b.md](../shot3/shot3b.md)、[shot-03.md](../film/shots/shot-03.md)。
 - 无独立执行票（直接交付）；下一段起按 #39 模式开票。
 
 ## 现在：Film 进度 cut 1–6（2026-11-20）
@@ -455,10 +455,10 @@
   `我们做朋友吧！！！` / `一起玩，好不好？` / `你愿意吗？` / `好呀`；
   旧 B 已进 `work/shot4/archive/friendship-old-b/`，B2 在
   `work/shot4/friendship/b2/`。
-- 完整清单/资产：[docs/film/shots/shot-04/README.md](../film/shots/shot-04/README.md)。
-- 文档：[SEG1-NOTES](../film/shots/shot-04/SEG1-NOTES-2026-11-20.md) /
-  [SEG2-NOTES](../film/shots/shot-04/SEG2-NOTES-2026-11-20.md) /
-  [DECISIONS](../film/shots/shot-04/DECISIONS-2026-11-20.md) /
+- 完整清单/资产：[docs/shot4/README.md](../shot4/README.md)。
+- 文档：[SEG1-NOTES](../shot4/SEG1-NOTES-2026-11-20.md) /
+  [SEG2-NOTES](../shot4/SEG2-NOTES-2026-11-20.md) /
+  [DECISIONS](../shot4/DECISIONS-2026-11-20.md) /
   [shot-04.md](../film/shots/shot-04.md)。
 - 归档：`work/shot4/archive/`（旧 seg1 cover/patch/4.70、seg2 mock v0/v1、
   旧 B、A/C、mosaic、wallpaper mock、旧 stack、CRT v0.0.2；v0.0.1 base
@@ -469,13 +469,13 @@
 - 代码：`prototype_seg1.py` / `prototype_seg2.py` /
   `prototype_friendship_b2.py` / `assemble_shot4_v3.py`（v0.0.3）+
   `assemble_shot4_v2.py`（v0.0.2 CRT，弃用）/ `assemble_shot4.py`（v0.0.1）。
-- 概念稿：[docs/film/shots/shot-04/CONCEPT-2026-11-20.md](../film/shots/shot-04/CONCEPT-2026-11-20.md)
-- 决策清单：[docs/film/shots/shot-04/DECISIONS-2026-11-20.md](../film/shots/shot-04/DECISIONS-2026-11-20.md)
+- 概念稿：[docs/shot4/CONCEPT-2026-11-20.md](../shot4/CONCEPT-2026-11-20.md)
+- 决策清单：[docs/shot4/DECISIONS-2026-11-20.md](../shot4/DECISIONS-2026-11-20.md)
 - 段卡：[shot-04.md](../film/shots/shot-04.md)
 - 灵感：[2026-11-20-001-shot-04-terminal-mosaic](../film/inspiration/2026-11-20-001-shot-04-terminal-mosaic.md) /
   [2026-11-20-002-shot-04-friendship-burst](../film/inspiration/2026-11-20-002-shot-04-friendship-burst.md)
 - **已无阻塞**：Shot 4 v0.0.3 已定稿；CRT 已弃用，seg1 尾帧 glitch 已采用。
   下一步是 Shot 5 接法；真实终端内容、真 picker 录屏留作后续可选替换。
-  全量清单：[docs/film/shots/shot-04/README.md](../film/shots/shot-04/README.md)。
+  全量清单：[docs/shot4/README.md](../shot4/README.md)。
 - 可选、不阻塞：补 `你叫什么名字？` 的语音，按 Shot 2 的 5.72 s 位置加。
 - 引擎侧契约 v3 不变；Shot 4 用不用角色 pane 由场景决定。

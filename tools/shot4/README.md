@@ -31,4 +31,4 @@ work/shot2/.venv/bin/python tools/shot4/prototype_friendship.py --variant b --st
 - `reference/screenrec/`：发起人 2026-11-20 的参考录屏（仅本地，不复制素材）
 
 概念、拍点、Omarchy 事实与待确认项：
-[docs/film/shots/shot-04/CONCEPT-2026-11-20.md](../../docs/film/shots/shot-04/CONCEPT-2026-11-20.md)。
+[docs/shot4/CONCEPT-2026-11-20.md](../../docs/shot4/CONCEPT-2026-11-20.md)。

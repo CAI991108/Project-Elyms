@@ -36,7 +36,7 @@
       },
       "manifest": "v0.0.2-1440p/MANIFEST.json",
       "tag": "shot6-v0.0.2",
-      "docs": "docs/film/shots/shot-06/2K-RENDER-2026-11-22.md",
+      "docs": "docs/shot6/2K-RENDER-2026-11-22.md",
       "stills_external": {
         "archive": "assets-full-2026-11-30.tar.gz",
         "dir": "v0.0.2-1440p/stills/",

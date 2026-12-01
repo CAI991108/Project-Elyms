@@ -204,7 +204,7 @@ git push --force
 - 进 git：**139.61 MB 的束进**；19 个全转全进。
 - 旧资产：**退出 git**，`work/retired/` 留本地。
 - `c02-pose-08`/`09`：都留。
-- 源帧 232–247：近景「睁眼 + 张嘴」，见 [clip 02 pose 卡 §八](handoff/2026-11-13-shot0-clip02-poses-card.md)。
+- 源帧 232–247：近景「睁眼 + 张嘴」，见 [clip 02 pose 卡 §八](../handoff/2026-11-13-shot0-clip02-poses-card.md)。
 
 ---
 
