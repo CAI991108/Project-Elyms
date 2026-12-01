@@ -3,7 +3,7 @@
 - **状态**：**接受**（2026-11-17，发起人）
 - **日期**：2026-11-17
 - **决策者**：项目发起人
-- **来源**：Shot 1 交付复盘（[docs/film/shots/shot-01/](../film/shots/shot-01/README.md)、[HEALTH-2026-11-17](../archive/HEALTH-2026-11-17.md)）
+- **来源**：Shot 1 交付复盘（[docs/shot1/](../shot1/README.md)、[HEALTH-2026-11-17](../archive/HEALTH-2026-11-17.md)）
 
 ## 背景
 
@@ -51,6 +51,6 @@ shot_play --bundle <束> --timeline <段轴> --track <name>
 ## 关联
 
 - [docs/ENGINE.md](../ENGINE.md)（唯一门）
-- [docs/film/shots/shot-01/](../film/shots/shot-01/README.md)
+- [docs/shot1/](../shot1/README.md)
 - ElymsPrism #14（已关）· #16（已砍关）· #17（验收）
 - [ADR-0003](0003-engine-and-instance-split.md)（引擎与实例拆分）

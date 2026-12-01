@@ -59,8 +59,8 @@ SHOT1_PROFILE=1440p ./stitch.py --verify
 
 ## 关联
 
-- 开工前确认单 + 结果：[docs/film/shots/shot-01/2K-RERECORD-2026-11-21.md](../../../docs/film/shots/shot-01/2K-RERECORD-2026-11-21.md)
+- 开工前确认单 + 结果：[docs/shot1/2K-RERECORD-2026-11-21.md](../../../docs/shot1/2K-RERECORD-2026-11-21.md)
 - 顶栏资产（1.25× 真实 bar）：[assets/bar/README.md](../../bar/README.md)
-- 手机窗定稿：[docs/film/shots/shot-01/PHONE-DIAL-2026-11-21.md](../../../docs/film/shots/shot-01/PHONE-DIAL-2026-11-21.md)
-- 逐窗 review（v0.0.1）：[docs/film/shots/shot-01/WINDOW-REVIEW-2026-11-21.md](../../../docs/film/shots/shot-01/WINDOW-REVIEW-2026-11-21.md)
+- 手机窗定稿：[docs/shot1/PHONE-DIAL-2026-11-21.md](../../../docs/shot1/PHONE-DIAL-2026-11-21.md)
+- 逐窗 review（v0.0.1）：[docs/shot1/WINDOW-REVIEW-2026-11-21.md](../../../docs/shot1/WINDOW-REVIEW-2026-11-21.md)
 - 音频口径：#40

@@ -67,7 +67,7 @@
     "note": "shot4 2K opening consumes these frames; not part of shot3 base"
   },
   "code": "tools/shot3/",
-  "docs": "docs/film/shots/shot-03/",
+  "docs": "docs/shot3/",
   "work": "work/shot3/",
   "note": "2K base stays local; preview, contact, stills and this index are in git.",
   "stills_external": {

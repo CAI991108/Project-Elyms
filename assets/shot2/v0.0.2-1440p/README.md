@@ -14,7 +14,7 @@ Shot 2「First Contact」的 **2560×1440 / 30 fps** 定稿索引（2026-11-21�
 - **tag**：`shot2-v0.0.2`；执行票 #41（已关）；2026-11-21 定稿收工。
 - **过程物**：`work/shot2/archive/2026-11-21-2k-final/`（2K 审阅包 / v0.0.1 审阅 /
   测试帧；canonical 渲染仍在 `work/shot2/renders/`）。
-- **确认单**：[docs/film/shots/shot-02/2K-RERECORD-2026-11-21.md](../../../docs/film/shots/shot-02/2K-RERECORD-2026-11-21.md)。
+- **确认单**：[docs/shot2/2K-RERECORD-2026-11-21.md](../../../docs/shot2/2K-RERECORD-2026-11-21.md)。
 
 ## 文件
 

@@ -3,7 +3,7 @@
 
     work/shot2/.venv/bin/python tools/shot5/check_shot5_2k.py
 
-Checks (docs/film/shots/shot-05/2K-BUILD-2026-11-22.md s6):
+Checks (docs/shot5/2K-BUILD-2026-11-22.md s6):
 
 1. 2560x1440 / 30 fps / 457 f / 15.2333 s / H.264 High level 5.1 /
    AAC 48k stereo 320k.

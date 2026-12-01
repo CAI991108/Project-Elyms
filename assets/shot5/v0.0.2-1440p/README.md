@@ -19,8 +19,8 @@ Shot 5 **v0.0.2**（2560×1440 / 30 fps / **457 f / 15.2333 s** / BGM + SFX，�
 - 验收：`tools/shot5/check_shot5_2k.py` → `work/shot5/base/v0.0.2-2k/verify.json`
 - 逐窗审阅（本地）：`work/shot5/review-2k/`
 - 代码：`tools/shot5/prototype_shot5.py` + `assemble_shot5_2k.py` + `check_shot5_2k.py`
-- 文档：[docs/film/shots/shot-05/2K-RENDER-2026-11-22.md](../../../docs/film/shots/shot-05/2K-RENDER-2026-11-22.md)；
-  施工单 [2K-BUILD](../../../docs/film/shots/shot-05/2K-BUILD-2026-11-22.md)；决策 [DECISIONS](../../../docs/film/shots/shot-05/DECISIONS-2026-11-22.md)
+- 文档：[docs/shot5/2K-RENDER-2026-11-22.md](../../../docs/shot5/2K-RENDER-2026-11-22.md)；
+  施工单 [2K-BUILD](../../../docs/shot5/2K-BUILD-2026-11-22.md)；决策 [DECISIONS](../../../docs/shot5/DECISIONS-2026-11-22.md)
 
 ## 这一版相对 v0.0.1（1080p 审阅代理）
 

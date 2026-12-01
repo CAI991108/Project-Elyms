@@ -6,7 +6,7 @@ title: 第四段结尾：开心终端雨 / 我们做朋友吧
 captured: 2026-11-20T12:37+08:00
 source: 截图+文字
 status: distilled
-related: ["docs/film/shots/shot-04/CONCEPT-2026-11-20.md"]
+related: ["docs/shot4/CONCEPT-2026-11-20.md"]
 ---
 
 ## 原始材料
@@ -33,7 +33,7 @@ related: ["docs/film/shots/shot-04/CONCEPT-2026-11-20.md"]
 **整屏抖动、RGB split、淡闪恢复**（窗口自身不晃），靠大窗 + 堆叠纸 + 阴影/描边/
 glow 做深度。**已选 B**，角色 render 改 `pose-06-talk`，左侧大肖像逐帧讲，
 头像/图标 head-and-shoulders 裁切 `(5,0,135,158)`，pastel 对话框文字/按钮按窗口比例放大，按钮文案
-`[ 好 ！]` / `[ 好呀 ]`。见 `docs/film/shots/shot-04/BURST-VARIANTS-2026-11-20.md`。中央最大的是
+`[ 好 ！]` / `[ 好呀 ]`。见 `docs/shot4/BURST-VARIANTS-2026-11-20.md`。中央最大的是
 `我们做朋友吧！！！ / 一起玩，好不好？`，右下 `你愿意吗？`，右侧大字 `朋友`，
 左下终端把 `你不许看她！` 改成 `我们一起玩吧！`。窗口用 0.94→1.0 的
 scale/fade 落位，之后不动；整屏在 9 个音频点抖 4–7 px，4 拍 RGB split，2 拍淡粉闪；
@@ -49,7 +49,7 @@ scale/fade 落位，之后不动；整屏在 9 个音频点抖 4–7 px，4 拍 
 - unit：最后 2 s 统一 `pose-06-talk`（背景/头像/对话框图标）
 - hold / loop：最后 0.3 s hold；下一段从朋友线继续
 - 已定：54.40–56.38 / 两套 chrome / 台词顺序先保持 / 不加语音
-- 全量决策：`docs/film/shots/shot-04/DECISIONS-2026-11-20.md`
+- 全量决策：`docs/shot4/DECISIONS-2026-11-20.md`
 - hyprland：代码渲染；A 26 / B 30 / C 23 窗；背景 1920×1080 happy 脸
 - deliver：`我们做朋友吧` 落位后 hold，交给下一段
 
@@ -66,4 +66,4 @@ scale/fade 落位，之后不动；整屏在 9 个音频点抖 4–7 px，4 拍 
 
 - 2026-11-20：`raw` 建档（截图 3 张）。
 - 2026-11-20：蒸馏为最后 2 s 终端雨；状态 `distilled`；概念稿
-  `docs/film/shots/shot-04/CONCEPT-2026-11-20.md` §6.4。
+  `docs/shot4/CONCEPT-2026-11-20.md` §6.4。

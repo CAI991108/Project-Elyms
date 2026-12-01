@@ -76,7 +76,7 @@
     "mix": "amix normalize=0, alimiter 0.95, AAC 320k",
     "voice": false
   },
-  "build_doc": "docs/film/shots/shot-05/2K-BUILD-2026-11-22.md",
+  "build_doc": "docs/shot5/2K-BUILD-2026-11-22.md",
   "code": "tools/shot5/prototype_shot5.py",
   "assemble": "tools/shot5/assemble_shot5_2k.py",
   "check": "tools/shot5/check_shot5_2k.py",

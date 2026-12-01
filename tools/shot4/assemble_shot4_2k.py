@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble Shot 4 2K (v0.0.5) — 2560x1440 / 30 fps / 443 f.
 
-Follows docs/film/shots/shot-04/2K-BUILD-2026-11-21.md §7:
+Follows docs/shot4/2K-BUILD-2026-11-21.md §7:
 
     0-28    work/shot4/opening-2k/f000..f028.png     (29 f, shot3 handoff
             + cursor approach; click ripple is seg1's own)
@@ -362,7 +362,7 @@ def manifest():
             "range": "41.610-56.380",
             "file": "shot4-bgm.wav",
         },
-        "build_doc": "docs/film/shots/shot-04/2K-BUILD-2026-11-21.md",
+        "build_doc": "docs/shot4/2K-BUILD-2026-11-21.md",
         "code": "tools/shot4/assemble_shot4_2k.py",
         "docs": "docs/film/shots/shot-04.md",
         "work": "work/shot4/",

@@ -8,7 +8,7 @@
 旧的 18 格制作板版**已否**，只作对照。
 
 > 段卡：[shots/shot-01.md](shots/shot-01.md) … [shot-06.md](shots/shot-06.md)。
-> shot6 2K 施工/验收：[shot-06/2K-RENDER-2026-11-22.md](shots/shot-06/2K-RENDER-2026-11-22.md)。
+> shot6 2K 施工/验收：[shot6/2K-RENDER-2026-11-22.md](../shot6/2K-RENDER-2026-11-22.md)。
 > v0.0.1 的 1080p cut（2369 f / 78.997 s）保留在 `work/film/renders/`，作为历史与对照。
 >
 > **2026-11-30 tag 回填**：`shot4-v0.0.5` / `shot5-v0.0.2` / `shot6-v0.0.2` /

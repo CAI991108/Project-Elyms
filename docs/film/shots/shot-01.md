@@ -18,7 +18,7 @@
 ## 段轴
 
 > 2026-11-19 定稿 **v0.0.1**：seg1 仍是 Wide Prism base，seg2 提升为 Aether Voice，合成整片。
-> 事实来源 [docs/film/shots/shot-01/](shot-01/README.md)。
+> 事实来源 [docs/shot1/](../../shot1/README.md)。
 
 | 字段 | 值 |
 | --- | --- |
@@ -56,8 +56,8 @@ linescan + 块状 materialise 换成 shot0 原始浅青/薰衣草卡面；之后
 ## 执行
 
 - 票：[#38 Shot 1：场景画布与段轴](https://github.com/CAI991108/Project-Elyms/issues/38)（已交付关闭）
-- 决定：[docs/film/shots/shot-01/seg1.md](shot-01/seg1.md)（seg1 = B Wide Prism）·
-  [docs/film/shots/shot-01/seg2.md](shot-01/seg2.md)（seg2 = Aether Voice base）
+- 决定：[docs/shot1/seg1.md](../../shot1/seg1.md)（seg1 = B Wide Prism）·
+  [docs/shot1/seg2.md](../../shot1/seg2.md)（seg2 = Aether Voice base）
 - 代码：`tools/shot1/`（`seg1.py` / `seg2.py`，路径走 `paths.py`）
 - 资产：`assets/bundles/shot0-2026-11-13`（契约 v3，19 单元）→ `tools/shot0/derive_keyed_preview.py`
   → shot1 的两个束（见 `tools/shot1/README.md` §束的重建链）
