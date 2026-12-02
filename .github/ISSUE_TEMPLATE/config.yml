@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 投稿箱协议（先看这里）
+    url: https://github.com/CAI991108/Project-Elyms/blob/main/docs/inbox/README.md
+    about: 灵感、截图、零散设想先落 docs/inbox/，蒸馏分流后再进地图，不要直接开票。
+  - name: 当前工作与下一步
+    url: https://github.com/CAI991108/Project-Elyms/blob/main/docs/NEXT.md
+    about: 开票前先确认这件事是否已经在做或已经排期。
