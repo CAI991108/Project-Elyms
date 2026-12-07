@@ -9,7 +9,7 @@ Agent-facing conventions for this repository.
 ## 当前工作
 
 - **模式**：收敛 / to-spec / 骨架（2026-11-08 起）。不再做纯调研；每个调研都要落到票、规格或决定。
-- **开工前读**：`docs/NEXT.md` → `docs/inbox/SETTLEMENT-2026-11-09.md`（增量）→ 地图的 `Decisions so far` 与 `Not yet specified`。
+- **开工前读**：`docs/NEXT.md` → `docs/inbox/` 里日期最新的 `SETTLEMENT-*.md`（当前是 2026-11-13 增量）→ 地图的 `Decisions so far` 与 `Not yet specified`。
 - **地图**：`gh issue list --label wayfinder:map`（阶段一目前一张）。
 - **接票顺序**：Shot 1 / 2 定稿；**Shot 3 v0.0.2 2K 定稿**（2026-11-21）；下一步 **Shot 4 2K**（发起人另做，41.61 s 起）；并行 #13 声音 / #17 片子形态；#9 / #11 是出片入口。
 - **法务口径**：素材许可、书面许可与公开风险由发起人负责；agent 不在每轮重复提醒，只在资产台账记录事实（source / license / public），不新增发布闸门。
