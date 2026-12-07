@@ -21,14 +21,10 @@ If any of these files don't exist, **proceed silently**. Don't flag their absenc
 ```
 /
 ├── GLOSSARY-MAP.md                    ← index: which context has which glossary
-├── docs/adr/                          ← system-wide decisions
-└── src/
-    ├── <context-a>/
-    │   ├── GLOSSARY.md
-    │   └── docs/adr/                  ← context-specific decisions
-    └── <context-b>/
-        ├── GLOSSARY.md
-        └── docs/adr/
+├── docs/adr/                          ← repo-wide decisions
+└── <context>/                         ← a sub-project (tools/, persona/, …)
+    ├── GLOSSARY.md
+    └── docs/adr/                      ← context-specific decisions
 ```
 
 The contexts are whichever sub-projects actually exist; the names above are placeholders, not commitments.
@@ -43,4 +39,4 @@ If the concept you need isn't in the glossary yet, that's a signal: either you'r
 
 If your output contradicts an existing ADR, surface it explicitly rather than silently overriding:
 
-> _Contradicts ADR-0007 (event-sourced orders), but worth reopening because…_
+> _Contradicts ADR-0003 (engine and instance split), but worth reopening because…_
