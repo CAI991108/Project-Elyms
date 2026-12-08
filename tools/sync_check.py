@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""Check both repos are clean and exactly in sync with origin/main.
+"""Check this machine's repos are clean and in sync with upstream/main.
 
-Run at session start and end. Exit code 1 on any drift.
+Run at session start and end. Exit code 1 on drift.
+
+Topology:
+- `upstream` is the canonical repo; local `main` must be 0 ahead / 0 behind
+  `upstream/main`.
+- `origin` is a personal fork. Its `main` drifts behind upstream by design;
+  that drift is reported as WARN and never fails the check.
+- A repo that does not exist on this machine is SKIP, not FAIL
+  (Windows/Arch split, #34).
 
 Usage:
     python tools/sync_check.py
     python tools/sync_check.py --project /path/to/Project-Elyms --prism /path/to/ElymsPrism
     python tools/sync_check.py --no-fetch
 
-Defaults: ~/项目/Project-Elyms and ~/项目/ElymsPrism.
+Defaults: `--project` is the repo containing this script; `--prism` is
+$ELYMS_PRISM_DIR or ~/项目/ElymsPrism. `ELYMS_MACHINE` labels the machine.
 """
 
 from __future__ import annotations
@@ -28,11 +37,14 @@ class RepoState:
     path: Path
     branch: str
     head: str
-    ahead: int
-    behind: int
+    ahead: int  # ahead of the authoritative remote
+    behind: int  # behind the authoritative remote
     dirty: list[str]
-    fetch_error: str | None
+    fetch_errors: list[str]
     compare_error: str | None
+    authority: str  # "upstream/main" or "origin/main"
+    fork_ahead: int  # origin/main relative to authority; -1 = n/a
+    fork_behind: int
 
 
 def git(repo: Path, *args: str, timeout: int = 60) -> subprocess.CompletedProcess[str]:
@@ -48,10 +60,20 @@ def git(repo: Path, *args: str, timeout: int = 60) -> subprocess.CompletedProces
     )
 
 
-def check(repo: Path, name: str, fetch: bool, timeout: int) -> RepoState:
-    if not (repo / ".git").exists():
-        raise SystemExit(f"{name}: not a git repo: {repo}")
+def remotes(repo: Path) -> list[str]:
+    proc = git(repo, "remote")
+    return proc.stdout.split() if proc.returncode == 0 else []
 
+
+def rev_count(repo: Path, older: str, newer: str) -> int | None:
+    """Commits reachable from `newer` but not `older`; None when the ref is missing."""
+    proc = git(repo, "rev-list", "--count", f"{older}..{newer}")
+    if proc.returncode != 0:
+        return None
+    return int(proc.stdout.strip() or "0")
+
+
+def check(repo: Path, name: str, fetch: bool, timeout: int) -> RepoState:
     branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
     head = git(repo, "rev-parse", "--short", "HEAD").stdout.strip()
     dirty = [
@@ -60,27 +82,38 @@ def check(repo: Path, name: str, fetch: bool, timeout: int) -> RepoState:
         if line.strip()
     ]
 
-    fetch_error = None
-    if fetch:
-        try:
-            proc = git(repo, "fetch", "--quiet", "origin", timeout=timeout)
-            if proc.returncode != 0:
-                fetch_error = (proc.stderr or proc.stdout).strip() or (
-                    f"git fetch exited {proc.returncode}"
-                )
-        except subprocess.TimeoutExpired:
-            fetch_error = f"git fetch timed out after {timeout}s"
+    names = remotes(repo)
+    authority_remote = "upstream" if "upstream" in names else "origin"
+    authority = f"{authority_remote}/main"
 
+    fetch_errors: list[str] = []
+    if fetch:
+        for remote in ("upstream", "origin"):
+            if remote not in names:
+                continue
+            try:
+                proc = git(repo, "fetch", "--quiet", remote, timeout=timeout)
+                if proc.returncode != 0:
+                    detail = (proc.stderr or proc.stdout).strip()
+                    fetch_errors.append(
+                        f"{remote}: {detail or f'git fetch exited {proc.returncode}'}"
+                    )
+            except subprocess.TimeoutExpired:
+                fetch_errors.append(f"{remote}: git fetch timed out after {timeout}s")
+
+    ahead = rev_count(repo, authority, "HEAD")
+    behind = rev_count(repo, "HEAD", authority)
     compare_error = None
-    ahead = -1
-    behind = -1
-    ahead_proc = git(repo, "rev-list", "--count", "origin/main..HEAD")
-    behind_proc = git(repo, "rev-list", "--count", "HEAD..origin/main")
-    if ahead_proc.returncode == 0 and behind_proc.returncode == 0:
-        ahead = int(ahead_proc.stdout.strip() or "0")
-        behind = int(behind_proc.stdout.strip() or "0")
-    else:
-        compare_error = "cannot compare to origin/main; fetch may have failed"
+    if ahead is None or behind is None:
+        compare_error = f"cannot compare to {authority}; fetch may have failed"
+        ahead = behind = -1
+
+    fork_ahead = fork_behind = -1
+    if authority_remote == "upstream" and "origin" in names:
+        behind_proc = rev_count(repo, "origin/main", "upstream/main")
+        ahead_proc = rev_count(repo, "upstream/main", "origin/main")
+        if behind_proc is not None and ahead_proc is not None:
+            fork_behind, fork_ahead = behind_proc, ahead_proc
 
     return RepoState(
         name=name,
@@ -90,84 +123,144 @@ def check(repo: Path, name: str, fetch: bool, timeout: int) -> RepoState:
         ahead=ahead,
         behind=behind,
         dirty=dirty,
-        fetch_error=fetch_error,
+        fetch_errors=fetch_errors,
         compare_error=compare_error,
+        authority=authority,
+        fork_ahead=fork_ahead,
+        fork_behind=fork_behind,
     )
 
 
+def resolve_project(value: Path | None) -> Path:
+    if value is not None:
+        return value
+    return Path(__file__).resolve().parents[1]
+
+
+def resolve_prism(value: Path | None) -> Path:
+    if value is not None:
+        return value
+    env = os.environ.get("ELYMS_PRISM_DIR")
+    if env:
+        return Path(env)
+    return Path.home() / "项目" / "ElymsPrism"
+
+
+def report(state: RepoState) -> bool:
+    ok = True
+    print(f"== {state.name}")
+    print(f"   path:       {state.path}")
+    print(f"   branch:     {state.branch}")
+    print(f"   head:       {state.head}")
+    print(f"   authority:  {state.authority}")
+
+    if state.branch != "main":
+        print(f"   FAIL: branch is {state.branch}, expected main")
+        ok = False
+
+    if state.dirty:
+        print(f"   FAIL: working tree is dirty ({len(state.dirty)} entries)")
+        for line in state.dirty[:10]:
+            print(f"     {line}")
+        if len(state.dirty) > 10:
+            print(f"     ... {len(state.dirty) - 10} more")
+        ok = False
+    else:
+        print("   status:     clean")
+
+    for error in state.fetch_errors:
+        print(f"   FAIL: fetch: {error}")
+        ok = False
+
+    if state.compare_error:
+        print(f"   FAIL: {state.compare_error}")
+        ok = False
+    elif state.ahead != 0 or state.behind != 0:
+        print(f"   FAIL: {state.ahead} ahead / {state.behind} behind {state.authority}")
+        if state.ahead:
+            if state.authority.startswith("upstream/"):
+                print("     ahead of upstream/main: land through a PR; do not push main")
+            else:
+                print(f"     push: git -C {state.path} push origin main")
+        if state.behind:
+            print(f"     pull: git -C {state.path} pull --ff-only {state.authority} main")
+        ok = False
+    else:
+        print(f"   sync:       0 ahead / 0 behind {state.authority}")
+
+    if state.fork_behind >= 0 or state.fork_ahead >= 0:
+        if state.fork_ahead == 0 and state.fork_behind == 0:
+            print("   fork:       origin/main in sync")
+        else:
+            print(
+                f"   fork:       origin/main {state.fork_behind} behind / "
+                f"{state.fork_ahead} ahead (WARN; fork drift is expected, "
+                "sync with: git push origin upstream/main:main)"
+            )
+
+    print()
+    return ok
+
+
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        # Keep non-ASCII default paths readable on Windows consoles.
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     home = Path.home()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--project",
         type=Path,
-        default=home / "项目" / "Project-Elyms",
-        help="Project-Elyms 路径",
+        default=None,
+        help=f"Project-Elyms path (default: this repo, {resolve_project(None)})",
     )
     parser.add_argument(
         "--prism",
         type=Path,
-        default=home / "项目" / "ElymsPrism",
-        help="ElymsPrism 路径",
+        default=None,
+        help=(
+            "ElymsPrism path (default: $ELYMS_PRISM_DIR or "
+            f"{home / '项目' / 'ElymsPrism'})"
+        ),
     )
-    parser.add_argument("--no-fetch", action="store_true", help="跳过 git fetch")
-    parser.add_argument("--timeout", type=int, default=60, help="fetch 超时秒数")
+    parser.add_argument("--no-fetch", action="store_true", help="skip git fetch")
+    parser.add_argument("--timeout", type=int, default=60, help="fetch timeout seconds")
     args = parser.parse_args()
+
+    project = resolve_project(args.project).expanduser()
+    prism = resolve_prism(args.prism).expanduser()
 
     machine = os.environ.get("ELYMS_MACHINE", platform.node())
     print(f"machine: {machine} ({platform.system()})")
     print()
 
-    states = [
-        check(args.project.expanduser(), "Project-Elyms", not args.no_fetch, args.timeout),
-        check(args.prism.expanduser(), "ElymsPrism", not args.no_fetch, args.timeout),
-    ]
-
     ok = True
-    for state in states:
-        print(f"== {state.name}")
-        print(f"   path:   {state.path}")
-        print(f"   branch: {state.branch}")
-        print(f"   head:   {state.head}")
-
-        if state.branch != "main":
-            print(f"   FAIL: branch is {state.branch}, expected main")
+    checked = skipped = 0
+    for path, name in ((project, "Project-Elyms"), (prism, "ElymsPrism")):
+        if not path.exists():
+            print(f"== {name}")
+            print(f"   SKIP: not present on this machine ({path})")
+            print("   pass --prism / set ELYMS_PRISM_DIR if it lives elsewhere")
+            print()
+            skipped += 1
+            continue
+        if not (path / ".git").exists():
+            print(f"== {name}")
+            print(f"   FAIL: not a git repo: {path}")
+            print()
             ok = False
-
-        if state.dirty:
-            print(f"   FAIL: working tree is dirty ({len(state.dirty)} entries)")
-            for line in state.dirty[:10]:
-                print(f"     {line}")
-            if len(state.dirty) > 10:
-                print(f"     ... {len(state.dirty) - 10} more")
-            ok = False
-        else:
-            print("   status: clean")
-
-        if state.fetch_error:
-            print(f"   FAIL: fetch: {state.fetch_error}")
-            ok = False
-
-        if state.compare_error:
-            print(f"   FAIL: {state.compare_error}")
-            ok = False
-        elif state.ahead != 0 or state.behind != 0:
-            print(f"   FAIL: ahead {state.ahead} / behind {state.behind}")
-            if state.ahead:
-                print(f"     push: git -C {state.path} push origin main")
-            if state.behind:
-                print(f"     pull: git -C {state.path} pull --ff-only")
-            ok = False
-        else:
-            print("   sync:   0 ahead / 0 behind")
-
-        print()
+            continue
+        checked += 1
+        ok = report(check(path, name, not args.no_fetch, args.timeout)) and ok
 
     if not ok:
         print("FAIL: fix the items above before starting or leaving a session.")
         return 1
 
-    print("OK: both repos clean and in sync with origin/main.")
+    summary = f"OK: {checked} repo(s) clean and in sync"
+    if skipped:
+        summary += f"; {skipped} skipped on this machine"
+    print(summary + ".")
     return 0
 
 
