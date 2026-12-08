@@ -22,9 +22,12 @@ If any of these files don't exist, **proceed silently**. Don't flag their absenc
 /
 ├── GLOSSARY-MAP.md                    ← index: which context has which glossary
 ├── docs/adr/                          ← repo-wide decisions
-└── <context>/                         ← a sub-project (tools/, persona/, …)
+├── <context-a>/                       ← a sub-project (tools/, persona/, …)
+│   ├── GLOSSARY.md
+│   └── docs/adr/                      ← context-specific decisions
+└── <context-b>/
     ├── GLOSSARY.md
-    └── docs/adr/                      ← context-specific decisions
+    └── docs/adr/
 ```
 
 The contexts are whichever sub-projects actually exist; the names above are placeholders, not commitments.
