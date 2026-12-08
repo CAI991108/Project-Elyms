@@ -1,6 +1,6 @@
 # 投稿索引
 
-> 2026-11-08 结算：[SETTLEMENT-2026-11-08.md](SETTLEMENT-2026-11-08.md) · 2026-11-09 增量：[SETTLEMENT-2026-11-09.md](SETTLEMENT-2026-11-09.md) · 次日入口：[docs/NEXT.md](../NEXT.md)
+> 2026-11-08 结算：[SETTLEMENT-2026-11-08.md](SETTLEMENT-2026-11-08.md) · 2026-11-09 增量：[SETTLEMENT-2026-11-09.md](SETTLEMENT-2026-11-09.md) · 2026-11-13 增量：[SETTLEMENT-2026-11-13.md](SETTLEMENT-2026-11-13.md) · 次日入口：[docs/NEXT.md](../NEXT.md)
 
 | ID | 标题 | 日期 | 来源 | 阶段 | 状态 | 落点 |
 | --- | --- | --- | --- | --- | --- | --- |

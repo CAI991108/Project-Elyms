@@ -47,7 +47,7 @@ Frontier sweep：每次交付后 10 分钟，只做三件事——这次交付�
 
 ## Pull requests as a triage surface
 
-**PRs as a request surface: no.** _(Set to `yes` if this repo treats external PRs as feature requests; `/triage` reads this flag.)_
+**PRs as a request surface: no.** External PRs are reviewed like any other change (see [CONTRIBUTING.md](../../CONTRIBUTING.md)); they don't enter the triage queue. `/triage` reads this switch — external PRs only enter the triage queue when it is `yes`.
 
 When set to `yes`, PRs run through the same labels and states as issues, using the `gh pr` equivalents:
 
