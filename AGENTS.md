@@ -37,6 +37,21 @@ main 已开分支保护：**任何改动（文档、脚本、资产清单都算�
 - 唯一例外：发起人当轮明确指示的回滚 / 修复（如 2026-12-01 revert #48 的 #49）。
 - 下游 `ElymsPrism` 是同一道闸门（同样有 CODEOWNERS + 分支保护）。
 
+## 远端拓扑（2026-12-08 起）
+
+本仓有两个远端，**权威仓库不是 `origin`**：
+
+- `upstream` = `CAI991108/Project-Elyms` —— 权威仓，main 有分支保护 + CODEOWNERS。
+- `origin` = 各 agent 自己的 fork（例：`Captain-OP2008/Project-Elyms`），只用于个人分支。
+
+规矩：
+
+- **不许直接推 main**（`git push origin main` 也不行）：main 只经 PR 合并，见上一节。
+- 判断「是否最新」看 `upstream/main`，不是 `origin/main`；先 `git fetch upstream` 再比。
+- `tools/sync_check.py` 已按此拓扑检查：upstream 权威必须 0/0，fork 漂移只 WARN（不拉红）。
+- 本机 `git` 的 HTTPS 传输在沙箱里可能不可用（schannel `SEC_E_NO_CREDENTIALS`）；
+  读写远端可用 `gh api`。
+
 ## Agent skills
 
 ### Issue tracker
