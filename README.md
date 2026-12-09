@@ -1,23 +1,24 @@
 <div align="center">
 
-<h1>曳尔沐</h1>
+<h1>PROJECT 曳尔沐</h1>
 
-<p><code>PROJECT ELYMS</code> · A DESKTOP THAT NEVER WAS · 2026</p>
+<p><code>PROJECT ELYMS</code> · An Omarchy Fiction Feature · 2026</p>
 
 <p>
   <a href="docs/NEXT.md"><img src="https://img.shields.io/badge/PHASE_01-SHIPPED-2F5BFF?style=flat-square&labelColor=070B14" alt="阶段一：已交付"></a>
   <a href="https://www.bilibili.com/video/BV157yHzjE1h/"><img src="https://img.shields.io/badge/FILM-101s_%C2%B7_2K-C84B86?style=flat-square&labelColor=070B14" alt="短片：101 秒 · 2K"></a>
   <a href="docs/ENGINE.md"><img src="https://img.shields.io/badge/ENGINE-v0.1.1-5B7BFF?style=flat-square&labelColor=070B14" alt="引擎：ElymsPrism v0.1.1"></a>
   <img src="https://img.shields.io/badge/LICENSE-ALL_RIGHTS_RESERVED-5A6785?style=flat-square&labelColor=070B14" alt="许可：保留所有权利">
+  <a href="docs/inbox/README.md"><img src="https://img.shields.io/badge/OPEN_REFINE-FEEDBACK_WELCOME-0E7C66?style=flat-square&labelColor=070B14" alt="开放共创：欢迎提意见、一起 refine 方向"></a>
 </p>
 
 <p>
   <a href="docs/CHARTER.md">宪章</a> ·
-  <a href="docs/NEXT.md">现在</a> ·
+  <a href="docs/NEXT.md">现阶段灵感</a> ·
   <a href="docs/film/RELEASE-2026-11-23.md">发布记录</a> ·
   <a href="docs/INDEX.md">文档索引</a> ·
   <a href="persona/README.md">人格语料</a> ·
-  <a href="CONTRIBUTING.md">贡献</a>
+  <a href="CONTRIBUTING.md">贡献与建议</a>
 </p>
 
 </div>
@@ -123,7 +124,7 @@ python3 tools/film/assemble_shot1_6_2k.py
 
 > `assemble_shot1_6_2k.py` 没有 `--help`，直接运行会重编并覆盖 79 s 母版与 720p 预览；它只吃 `work/` 保留集，不要当只读命令。
 
-## 06 / 现在
+## 06 / 现阶段
 
 | 日期 | 发生了什么 |
 | :--- | :--- |
@@ -132,9 +133,11 @@ python3 tools/film/assemble_shot1_6_2k.py
 | 2026-12-01 | 阶段一收工：地图 [#1](https://github.com/CAI991108/Project-Elyms/issues/1) 关闭，24/24 child 票关闭 |
 | 下一步 | 阶段二 / 引擎轨道 [#47](https://github.com/CAI991108/Project-Elyms/issues/47) parking；8 条未决 |
 
-开源与公开面暂停；阶段二的入口见 [docs/NEXT.md](docs/NEXT.md)。
+现阶段的灵感与下一步见 [docs/NEXT.md](docs/NEXT.md)；开源与公开面暂停。
 
-## 贡献
+## 贡献与建议
+
+欢迎提意见、一起 refine 方向：灵感与零散设想先落 [投稿箱](docs/inbox/README.md)，蒸馏分流后再进地图；改文档 / 脚本走下面的 PR 流程。
 
 任何改动（文档、脚本、资产清单都算）都必须走 PR，并由发起人以 Code Owner 身份 review 后合并；禁止自开自合。分支命名、收工检查与 PR 清单见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
@@ -146,7 +149,7 @@ python3 tools/film/assemble_shot1_6_2k.py
 - 素材：官方 B 站账号发布的视频；官方 App「塔吉多」内「同人二创」频道公开的壁纸；音乐《Here we are again》。
 - 桌面：Omarchy / Arch Linux / Hyprland / Quickshell。
 - 联合创作：@青枫已、@暮海渔夫。
-- 本片为非官方、非商业同人创作，与《异环》官方、Hotta Studio、完美世界及 Omarchy 项目均无隶属关系。角色、音乐、壁纸与相关素材版权归原权利方；如涉侵权，请联系删除。
+- 本片为非官方、非商业同人创作，与《异环》官方、Hotta Studio、完美世界及 Omarchy 项目均无隶属关系；Omarchy 是片中的桌面环境与视觉母题，不是出品方。角色、音乐、壁纸与相关素材版权归原权利方；如涉侵权，请联系删除。
 
 **仓库**
 
@@ -158,7 +161,7 @@ python3 tools/film/assemble_shot1_6_2k.py
 
 <img src="docs/readme/mark.svg" width="16" height="16" alt="">
 
-<sub>PROJECT ELYMS · A DESKTOP THAT NEVER WAS · 2026</sub>
+<sub>PROJECT ELYMS · AN OMARCHY FICTION FEATURE · 2026</sub>
 
 <sub>让她活在终端里。</sub>
 
