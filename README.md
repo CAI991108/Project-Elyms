@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/readme/hero.webp" alt="Project Elyms 头图：深色桌面上，曳尔沐的窗以半块字符显示；左侧写着 ELYMS 与「让她活在终端里，再用手工挑选的帧，拍成一支片子」" width="100%">
-
 <h1>曳尔沐</h1>
 
 <p><code>PROJECT ELYMS</code> · A DESKTOP THAT NEVER WAS · 2026</p>
@@ -101,7 +99,7 @@ assets/  ─────────┘      contract 3.0        v0.1.1         
 | `assets/` | 段索引、接触表、参考图、bar 条 | 只进索引与小图 |
 | `work/` | 中间物、第三方二进制、最终片与定稿 base | 否（只跟踪 `README.md`） |
 | `persona/` | L0–L3 语料与蒸馏管线 | 是 |
-| `docs/readme/` | README 头图、说明图与重建源 | 是 |
+| `docs/readme/` | README 说明图与重建源 | 是 |
 | `.github/` | CODEOWNERS、Issue / PR 模板 | 是 |
 
 `work/` 与 `assets/raw/` 是**分机器**的：Windows 做内容，Arch 做引擎与渲染。描述「本机有什么」时先看 [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)。
@@ -154,7 +152,7 @@ python3 tools/film/assemble_shot1_6_2k.py
 
 - 本仓**没有 LICENSE**，默认保留所有权利（宪章 §6）。在做出正式开源决定之前，不追认任何许可。
 - 大文件外置；素材来源与「可否公开」按资产台账记录。
-- README 的头图与裁切来自已经发布的片子；来源与重建方式见 [docs/readme/README.md](docs/readme/README.md)。
+- README 的说明图与裁切来自已经发布的片子；来源与重建方式见 [docs/readme/README.md](docs/readme/README.md)。
 
 <div align="center">
 

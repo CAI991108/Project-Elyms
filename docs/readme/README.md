@@ -1,33 +1,18 @@
 # docs/readme —— README 视觉资产
 
-本目录只放根 README 的头图、说明图与重建源；正文文档在 [docs/](../)。
+本目录只放根 README 的说明图与重建源；正文文档在 [docs/](../)。
 
 | 文件 | 尺寸 / 体积 | 来源 | 说明 |
 | --- | --- | --- | --- |
-| `hero.webp` | 1600×820 / 93 KB | 《根本就没有这样的电脑！！》Shot 02，`t=30.0 s`，2560×1440 母版 | 抽帧、裁切、压暗、排字为自制 |
-| `mosaic.webp` | 1600×420 / 159 KB | 同片 Shot 04，`t=45.0 s` | 裁 `y=330..1003`，缩到 1600×420 |
-| `hero.html` | 5 KB | `hero.webp` 的排版源 | 背景 `bg.png` 不入库 |
+| `mosaic.webp` | 1600×420 / 159 KB | 《根本就没有这样的电脑！！》Shot 04，`t=45.0 s`，2560×1440 母版 | 裁 `y=330..1003`，缩到 1600×420 |
 | `mark.svg` | 40×40 | 手绘 5×5 像素花 | 粉 + 白 + 钴蓝；无外部字体 |
+
+## 头图
+
+头图暂缺。第一版（`hero.webp` / `hero.html`）已被发起人否决，移出本目录；重做见 [#55](https://github.com/CAI991108/Project-Elyms/issues/55)。在票关闭前，README 顶部不带头图。
 
 ## 重建
 
-`hero.html` 引用同目录的 `bg.png`。`bg.png` 是从母版抽的帧，不入库；重建时先抽帧，再截图，再转 WebP。
-
-```bash
-# 1. 抽背景帧（母版路径见 docs/film/README.md；换成本机实际路径）
-ffmpeg -ss 30.0 -i work/film/renders/elyms-shot1-6-1440p-voice-bgm.mp4 \
-  -frames:v 1 docs/readme/bg.png
-
-# 2. 按源文件渲染（2× 设备像素）
-chromium --headless --no-sandbox --disable-gpu --hide-scrollbars \
-  --force-device-scale-factor=2 --window-size=1600,820 \
-  --screenshot=/tmp/hero@2x.png "file://$PWD/docs/readme/hero.html"
-
-# 3. 缩到 README 用尺寸
-magick /tmp/hero@2x.png -resize 1600x820 -quality 90 docs/readme/hero.webp
-```
-
-字体：Noto Sans / Noto Sans CJK SC / Noto Serif CJK SC / JetBrainsMono NF。
 `mosaic.webp` 由 ffmpeg 或 ImageMagick 从 `t=45.0 s` 的帧裁出：
 
 ```bash
@@ -37,6 +22,8 @@ magick /tmp/shot4.png -crop 2560x673+0+330 +repage \
   -resize 1600x420^ -gravity center -extent 1600x420 \
   -quality 90 docs/readme/mosaic.webp
 ```
+
+`mark.svg` 是手绘 SVG，直接编辑即可。
 
 ## 口径
 
