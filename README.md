@@ -7,7 +7,7 @@
 <p>
   <a href="docs/NEXT.md"><img src="https://img.shields.io/badge/PHASE_01-SHIPPED-2F5BFF?style=flat-square&labelColor=070B14" alt="阶段一：已交付"></a>
   <a href="https://www.bilibili.com/video/BV157yHzjE1h/"><img src="https://img.shields.io/badge/FILM-101s_%C2%B7_2K-C84B86?style=flat-square&labelColor=070B14" alt="短片：101 秒 · 2K"></a>
-  <a href="docs/ENGINE.md"><img src="https://img.shields.io/badge/ENGINE-v0.1.1-5B7BFF?style=flat-square&labelColor=070B14" alt="引擎：ElymsPrism v0.1.1"></a>
+  <a href="https://github.com/CAI991108/ElymsPrism"><img src="https://img.shields.io/badge/ENGINE-v0.1.1-5B7BFF?style=flat-square&labelColor=070B14" alt="引擎：ElymsPrism v0.1.1（私有仓）"></a>
   <img src="https://img.shields.io/badge/LICENSE-ALL_RIGHTS_RESERVED-5A6785?style=flat-square&labelColor=070B14" alt="许可：保留所有权利">
   <a href="docs/inbox/README.md"><img src="https://img.shields.io/badge/OPEN_REFINE-WELCOME-0E7C66?style=flat-square&labelColor=070B14" alt="开放共创：欢迎提意见、一起 refine 方向"></a>
 </p>
@@ -23,16 +23,16 @@
 
 </div>
 
-> **这不是一个软件产品仓。**
+> **这是一份长期的项目企划。**
 >
-> 它是一份长期创作的工作台：她的语料、六段镜头、一支 101 秒的发布件、一套只认帧缓冲的引擎，以及所有做过的决定。
+> persona 语料与镜头、一支 101 秒的发布件、一套帧缓冲的引擎管线、窗口与桌面感知的 harness……
 >
-> 阶段一于 2026-12-01 收工。片子已经发布，引擎 `ElymsPrism` 仍留在私有仓里。
+> 阶段一于 2026-12-01 收工。片子已经发布；引擎仓 [ElymsPrism](https://github.com/CAI991108/ElymsPrism) 仍是私有，公开后即可访问。
 
 | 她 · persona | 片子 · film | 引擎 · engine |
 | :--- | :--- | :--- |
-| 人格语料分 L0–L3；动作是一串离散习惯，不绑骨、不插值。 | 101 s / 2560×1440 / 30 fps；2026-11-23 发布于 B 站。 | `ElymsPrism` v0.1.1：格 → 像素 → 表面的帧缓冲运行时。 |
-| [persona/](persona/README.md) · [L1 设定](persona/L1-character.md) | [发布记录](docs/film/RELEASE-2026-11-23.md) · [B 站](https://www.bilibili.com/video/BV157yHzjE1h/) | [docs/ENGINE.md](docs/ENGINE.md) |
+| 人格语料分 L0–L3；动作是一串离散习惯，不绑骨、不插值。 | 101 s / 2560×1440 / 30 fps；2026-11-23 发布于 B 站。 | [ElymsPrism](https://github.com/CAI991108/ElymsPrism) v0.1.1：格 → 像素 → 表面的帧缓冲运行时。 |
+| [persona/](persona/README.md) · [L1 设定](persona/L1-character.md) | [发布记录](docs/film/RELEASE-2026-11-23.md) · [B 站](https://www.bilibili.com/video/BV157yHzjE1h/) | [引擎仓](https://github.com/CAI991108/ElymsPrism)（私有） · [docs/ENGINE.md](docs/ENGINE.md) |
 
 ## 01 / 一支片子
 
@@ -85,7 +85,7 @@ assets/  ─────────┘      contract 3.0        v0.1.1         
 
 <p align="center"><sub>shot0-2026-11-13 · content contract 3.0</sub></p>
 
-引擎已经进过成片：Shot 1 的角色窗不是录屏，是 `shot_play` 逐帧吐出的 ANSI 半块。两个仓之间只有一扇门，见 [docs/ENGINE.md](docs/ENGINE.md)。
+引擎已经进过成片：Shot 1 的角色窗不是录屏，是 `shot_play` 逐帧吐出的 ANSI 半块。引擎仓 [ElymsPrism](https://github.com/CAI991108/ElymsPrism) 与本仓之间只有一扇门，见 [docs/ENGINE.md](docs/ENGINE.md)。
 
 <img src="docs/readme/mosaic.webp" alt="Shot 04 的终端马赛克：同一张脸被反复切开，带扫描线和故障条" width="100%">
 
