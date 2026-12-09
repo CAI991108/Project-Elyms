@@ -1,0 +1,108 @@
+<!--
+  Project Elyms · README hero（源文件，不直接用于渲染页面）
+
+  背景 bg.png 不入库。重建：
+    ffmpeg -ss 30.0 -i work/film/renders/elyms-shot1-6-1440p-voice-bgm.mp4 \
+      -frames:v 1 docs/readme/bg.png
+    chromium --headless --no-sandbox --disable-gpu --hide-scrollbars \
+      --force-device-scale-factor=2 --window-size=1600,820 \
+      --screenshot=/tmp/hero@2x.png file://$PWD/docs/readme/hero.html
+    magick /tmp/hero@2x.png -resize 1600x820 -quality 90 docs/readme/hero.webp
+
+  依赖字体：Noto Sans / Noto Sans CJK SC / Noto Serif CJK SC / JetBrainsMono NF。
+  画面来自已发布片子的 2K 帧；来源与许可事实见 docs/readme/README.md。
+-->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { background:#070B14; }
+  .hero {
+    position:relative; width:1600px; height:820px; overflow:hidden;
+    background:#070B14; color:#F4F7FF;
+    font-family:"Noto Sans CJK SC", sans-serif;
+  }
+  .bg {
+    position:absolute; inset:0;
+    background:url("bg.png") 48% 42% / 107% auto no-repeat;
+    filter:saturate(1.04) contrast(1.02);
+  }
+  .scrim {
+    position:absolute; inset:0;
+    background:
+      linear-gradient(90deg, rgba(4,7,15,.98) 0%, rgba(4,7,15,.96) 24%, rgba(4,7,15,.86) 38%, rgba(4,7,15,.38) 53%, rgba(4,7,15,.02) 66%),
+      linear-gradient(180deg, rgba(4,7,15,.72) 0%, rgba(4,7,15,.10) 16%, rgba(4,7,15,0) 62%, rgba(4,7,15,.82) 100%),
+      radial-gradient(85% 75% at 77% 34%, rgba(47,91,255,.12) 0%, rgba(4,7,15,.18) 70%, rgba(4,7,15,.55) 100%);
+  }
+  .corner-mask {
+    position:absolute; right:0; top:0; width:170px; height:170px;
+    background:radial-gradient(circle at 100% 0%, rgba(4,7,15,.995) 0%, rgba(4,7,15,.92) 34%, rgba(4,7,15,0) 76%);
+  }
+  .grid {
+    position:absolute; inset:0; opacity:.5;
+    background:
+      repeating-linear-gradient(90deg, rgba(126,156,255,.05) 0 1px, transparent 1px 80px),
+      repeating-linear-gradient(0deg, rgba(126,156,255,.035) 0 1px, transparent 1px 80px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 4px);
+    mix-blend-mode:screen;
+  }
+  .corner { position:absolute; width:30px; height:30px; }
+  .corner.tl { left:38px; top:38px; border-left:1px solid rgba(111,145,255,.65); border-top:1px solid rgba(111,145,255,.65); }
+  .corner.br { right:38px; bottom:38px; border-right:1px solid rgba(111,145,255,.4); border-bottom:1px solid rgba(111,145,255,.4); }
+
+  .content { position:absolute; left:96px; top:132px; width:820px; }
+  .kicker { display:flex; align-items:center; gap:14px; }
+  .marks { display:flex; gap:5px; align-items:flex-start; }
+  .marks i { width:11px; height:11px; background:#FF8DBB; display:block; }
+  .marks i:nth-child(2) { background:#3D6BFF; margin-top:8px; }
+  .marks i:nth-child(3) { background:#8FA9FF; margin-top:2px; opacity:.7; }
+  .kicker span { font-family:"JetBrainsMono NF", monospace; font-size:19px; letter-spacing:.26em; color:#8FA9FF; }
+
+  .title { position:relative; margin-top:16px; font-family:"Noto Sans", sans-serif; font-weight:900;
+           font-size:158px; line-height:.86; letter-spacing:.004em; color:#F7F9FF;
+           text-shadow:0 0 90px rgba(47,91,255,.40); }
+  .title::before, .title::after { content:"ELYMS"; position:absolute; left:0; top:0; width:100%; pointer-events:none; }
+  .title::before { color:#3D6BFF; opacity:.30; transform:translate(4px,-1px); clip-path:inset(0 0 88% 0); }
+  .title::after  { color:#FF8DBB; opacity:.22; transform:translate(-3px,1px); clip-path:inset(89% 0 0 0); }
+
+  .cn { margin-top:8px; font-family:"Noto Serif CJK SC", serif; font-weight:300;
+        font-size:50px; letter-spacing:.40em; color:#D9E4FF; }
+  .rule { margin:26px 0 24px; width:470px; height:1px;
+          background:linear-gradient(90deg, rgba(61,107,255,.9), rgba(255,141,187,.6) 62%, rgba(255,141,187,0)); }
+  .tag { font-size:31px; line-height:1.78; font-weight:400; color:#CAD5EA; letter-spacing:.01em; }
+  .meta { margin-top:28px; font-family:"JetBrainsMono NF", monospace; font-size:19px;
+          letter-spacing:.13em; color:#7F8FB3; }
+  .meta em { font-style:normal; color:#FF8DBB; }
+
+  .foot { position:absolute; left:96px; right:76px; bottom:48px; display:flex; justify-content:space-between;
+          font-family:"JetBrainsMono NF", monospace; font-size:17px; letter-spacing:.20em; color:#63739A; }
+  .foot .r { color:#7F8FB3; }
+  .foot .r b { color:#FF6E93; font-weight:400; }
+</style></head>
+<body>
+  <div class="hero">
+    <div class="bg"></div>
+    <div class="scrim"></div>
+    <div class="corner-mask"></div>
+    <div class="grid"></div>
+    <div class="corner tl"></div>
+    <div class="corner br"></div>
+
+    <div class="content">
+      <div class="kicker">
+        <div class="marks"><i></i><i></i><i></i></div>
+        <span>PROJECT ELYMS&nbsp;&nbsp;/&nbsp;&nbsp;PHASE 01</span>
+      </div>
+      <div class="title">ELYMS</div>
+      <div class="cn">曳尔沐</div>
+      <div class="rule"></div>
+      <div class="tag">让她活在终端里，<br>再用手工挑选的帧，拍成一支片子。</div>
+      <div class="meta">24-BIT TRUE COLOR &nbsp;·&nbsp; HALF-BLOCK &nbsp;·&nbsp; 2K</div>
+    </div>
+
+    <div class="foot">
+      <span>A DESKTOP THAT NEVER WAS</span>
+      <span class="r"><b>●</b>&nbsp; SHOT 02 &nbsp;/&nbsp; 00:30 &nbsp;/&nbsp; 30 FPS</span>
+    </div>
+  </div>
+</body></html>

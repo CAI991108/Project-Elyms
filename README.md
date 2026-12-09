@@ -1,70 +1,167 @@
-# Project Elyms
+<div align="center">
 
-曳尔沐（Project Elyms）是一个长期项目：让她活在终端里，并用手工挑选的帧产出一支能传播的片子。
+<img src="docs/readme/hero.webp" alt="Project Elyms 头图：深色桌面上，曳尔沐的窗以半块字符显示；左侧写着 ELYMS 与「让她活在终端里，再用手工挑选的帧，拍成一支片子」" width="100%">
 
-- **当前阶段**：阶段一已收工（2026-12-01）；阶段二 / 引擎轨道 parking 中，见 [docs/NEXT.md](docs/NEXT.md)。
-- **片子**：2026-11-23 发布 `BV157yHzjE1h`，101 s / 2560×1440；发布件是 A1 3:44 母版的前 101 s。
-  记录见 [docs/film/RELEASE-2026-11-23.md](docs/film/RELEASE-2026-11-23.md)。
-- **下游引擎**：`ElymsPrism`（私有 / MIT，2026-11-30 起公开流程暂停）；边界见 [docs/ENGINE.md](docs/ENGINE.md)。
+<h1>曳尔沐</h1>
 
-> 本仓是**内容与制作**仓，不是软件产品仓。大文件（母版视频、bundles、BGM）外置或不进 git，
-> 见 [docs/ASSETS-EXTERNAL.md](docs/ASSETS-EXTERNAL.md)。
+<p><code>PROJECT ELYMS</code> · A DESKTOP THAT NEVER WAS · 2026</p>
 
-## 先读什么
+<p>
+  <a href="docs/NEXT.md"><img src="https://img.shields.io/badge/PHASE_01-SHIPPED-2F5BFF?style=flat-square&labelColor=070B14" alt="阶段一：已交付"></a>
+  <a href="https://www.bilibili.com/video/BV157yHzjE1h/"><img src="https://img.shields.io/badge/FILM-101s_%C2%B7_2K-C84B86?style=flat-square&labelColor=070B14" alt="短片：101 秒 · 2K"></a>
+  <a href="docs/ENGINE.md"><img src="https://img.shields.io/badge/ENGINE-v0.1.1-5B7BFF?style=flat-square&labelColor=070B14" alt="引擎：ElymsPrism v0.1.1"></a>
+  <img src="https://img.shields.io/badge/LICENSE-ALL_RIGHTS_RESERVED-5A6785?style=flat-square&labelColor=070B14" alt="许可：保留所有权利">
+</p>
 
-| 顺序 | 文档 | 作用 |
-| --- | --- | --- |
-| 1 | [docs/CHARTER.md](docs/CHARTER.md) | 六条不变式 + 附则；任何方案与它冲突以它为准 |
-| 2 | [docs/NEXT.md](docs/NEXT.md) | 现在 / 下一步 |
-| 3 | [docs/INDEX.md](docs/INDEX.md) | docs 全量索引（当前有效 → 历史记录） |
-| 4 | [AGENTS.md](AGENTS.md) | 给 agent 的开工约定、合并流程、落盘纪律 |
-| 5 | [tools/README.md](tools/README.md) | 脚本地图：现在能跑什么、什么需要重建输入 |
+<p>
+  <a href="docs/CHARTER.md">宪章</a> ·
+  <a href="docs/NEXT.md">现在</a> ·
+  <a href="docs/film/RELEASE-2026-11-23.md">发布记录</a> ·
+  <a href="docs/INDEX.md">文档索引</a> ·
+  <a href="persona/README.md">人格语料</a> ·
+  <a href="CONTRIBUTING.md">贡献</a>
+</p>
 
-## 仓库地图
+</div>
 
-| 目录 / 文件 | 放什么 | 是否进 git |
-| --- | --- | --- |
-| `docs/` | 宪章、规格、ADR、各段过程文档、投稿箱、journal | 是 |
-| `tools/` | 我们自己写的脚本（渲染、拼接、混音、检查、预览） | 是 |
-| `assets/` | 各段索引（MANIFEST / 接触表）、参考图、bar 条 | 只进索引与小图 |
-| `work/` | 中间物、第三方二进制、最终片与定稿 base | 否（只跟踪 `work/README.md`） |
-| `persona/` | L0–L3 语料分层与蒸馏管线 | 是 |
+> **这不是一个软件产品仓。**
+>
+> 它是一份长期创作的工作台：她的语料、六段镜头、一支 101 秒的发布件、一套只认帧缓冲的引擎，以及所有做过的决定。
+>
+> 阶段一于 2026-12-01 收工。片子已经发布，引擎 `ElymsPrism` 仍留在私有仓里。
+
+| 她 · persona | 片子 · film | 引擎 · engine |
+| :--- | :--- | :--- |
+| 人格语料分 L0–L3；动作是一串离散习惯，不绑骨、不插值。 | 101 s / 2560×1440 / 30 fps；2026-11-23 发布于 B 站。 | `ElymsPrism` v0.1.1：格 → 像素 → 表面的帧缓冲运行时。 |
+| [persona/](persona/README.md) · [L1 设定](persona/L1-character.md) | [发布记录](docs/film/RELEASE-2026-11-23.md) · [B 站](https://www.bilibili.com/video/BV157yHzjE1h/) | [docs/ENGINE.md](docs/ENGINE.md) |
+
+## 01 / 一支片子
+
+<a href="https://www.bilibili.com/video/BV157yHzjE1h/"><img src="docs/film/cover/cover-C-16x9-safe-2026-11-22.jpg" alt="《根本就没有这样的电脑！！》短片封面：曳尔沐站在蓝色终端桌面前，下方是标题与「HERE WE ARE AGAIN」" width="100%"></a>
+
+<p align="center"><sub>《根本就没有这样的电脑！！》 · 2026-11-23 · <a href="https://www.bilibili.com/video/BV157yHzjE1h/">B 站 · BV157yHzjE1h</a></sub></p>
+
+发布件是 **A1 3:44 母版的前 101 秒**，手动裁剪。母版长 224 秒：前 79 秒是 6 个镜头，后面是 21 张壁纸轮播的尾段；3:44 母版不再单独发布。没有 AI 生成视频，也没有 3D；画面来自逐帧渲染的 TUI 与实机录屏。
+
+| 发布件 | 画面 | 节奏 | 响度 |
+| :---: | :---: | :---: | :---: |
+| **101 s** | **2560 × 1440** | **130 BPM** | **−14.5 LUFS** |
+| 单 P · 30 fps | H.264 · 2K | 17 刀 / 18 段 | TP −1.79 dBTP |
+
+> 「镜头对面的人，你好呀。」
+>
+> <sub>—— Elyms，first contact</sub>
+
+## 02 / 六条不变式
+
+这不是愿景，是约束。每一条都可以被引用、被检查、被推翻。全文见 [docs/CHARTER.md](docs/CHARTER.md)。
+
+| # | 不变式 | 一句话 |
+| :---: | :--- | :--- |
+| §1 | 不为她定义唯一正典 | L0 / L1 / L2 / L3 分层；改 L0 要一次正式决定。 |
+| §2 | 不做绑骨 | 动作 = 离散习惯；运行时只采样与播放，割裂与 glitch 是特性。 |
+| §3 | 帧缓冲是唯一中间表示 | TUI、视频导出、未来的桌面壳，都只是适配器。 |
+| §4 | 真彩 + 半块字符 | 14 个终端的唯一交集；图像协议只加清晰度，不加能力。 |
+| §5 | 片子可以先于「像活的」 | 影片是手工挑选的一串习惯，不必等采样器跑起来。 |
+| §6 | 素材、声纹与授权 | 官方素材只作 L3；本仓没有 LICENSE，默认保留所有权利。 |
+
+> 割裂与 glitch 是特性，不是缺陷。
+
+## 03 / 从语料到帧
+
+不绑骨，不做逐帧动画求解。她的动作是一串**离散习惯**：眨眼、侧头、抬手、故障条。运行时只做采样与播放。
+
+所有表面——TUI、视频导出、未来的桌面壳——都只是同一个帧缓冲的适配器。可移植底线是 **24-bit 真彩 + 半块字符 + 传统键鼠**；这是 14 个终端的唯一交集。
+
+```text
+persona/  L0–L3 ──┐
+                  ├──→  内容束  ──→  ElymsPrism  ──→  帧缓冲  ──→  TUI / 影片
+assets/  ─────────┘      contract 3.0        v0.1.1          24-bit + 半块
+                         19 units / 1,783 帧
+```
+
+| units | frames | cell width | skeletons |
+| :---: | :---: | :---: | :---: |
+| **19** | **1,783** | **160** | **0** |
+
+<p align="center"><sub>shot0-2026-11-13 · content contract 3.0</sub></p>
+
+引擎已经进过成片：Shot 1 的角色窗不是录屏，是 `shot_play` 逐帧吐出的 ANSI 半块。两个仓之间只有一扇门，见 [docs/ENGINE.md](docs/ENGINE.md)。
+
+<img src="docs/readme/mosaic.webp" alt="Shot 04 的终端马赛克：同一张脸被反复切开，带扫描线和故障条" width="100%">
+
+<p align="center"><sub>Shot 04 · 同一张脸被反复切开；每一格都是独立的帧缓冲，接缝不修。</sub></p>
+
+## 04 / 仓库里有什么
+
+| 目录 / 文件 | 放什么 | 进 git |
+| :--- | :--- | :--- |
+| `docs/` | 宪章、规格、ADR、各段过程、投稿箱、journal | 是 |
+| `tools/` | 渲染、拼接、混音、检查、预览 | 是 |
+| `assets/` | 段索引、接触表、参考图、bar 条 | 只进索引与小图 |
+| `work/` | 中间物、第三方二进制、最终片与定稿 base | 否（只跟踪 `README.md`） |
+| `persona/` | L0–L3 语料与蒸馏管线 | 是 |
+| `docs/readme/` | README 头图、说明图与重建源 | 是 |
 | `.github/` | CODEOWNERS、Issue / PR 模板 | 是 |
 
-`work/` 与 `assets/raw/` 是**分机器**的：Windows 做内容，Arch 做引擎与渲染。
-描述“本机有什么”时先看 [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)。
+`work/` 与 `assets/raw/` 是**分机器**的：Windows 做内容，Arch 做引擎与渲染。描述「本机有什么」时先看 [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)。
 
-## 快速开始
+大文件（母版、bundles、BGM、previews）不进 git，取回方式见 [docs/ASSETS-EXTERNAL.md](docs/ASSETS-EXTERNAL.md)。
 
-环境：Python 3.10+、`ffmpeg` / `ffprobe`；渲染与检查另需 `numpy`、`Pillow`。
-仓内没有 `requirements.txt`，按 [tools/README.md](tools/README.md) 的“前置”一列逐项安装。
+## 05 / 跑起来
+
+环境：Python 3.10+、`ffmpeg` / `ffprobe`；渲染与检查另需 `numpy`、`Pillow`。仓内没有 `requirements.txt`，按 [tools/README.md](tools/README.md) 的「前置」一列逐项安装。
 
 ```bash
-# 1. 两仓同步检查（收工必跑；两仓都干净且与 origin/main 一致才算通过）
+# 1. 两仓同步检查（收工必跑）
 python3 tools/sync_check.py
 
 # 2. 终端预览一个契约束（bundle 需先从外置包取回）
 python3 tools/preview/play_bundle.py assets/bundles/<bundle>
 
-# 3. 重拼 79 s 成片（会覆盖 work/film/ 下的母版，先看 tools/README.md 的警告）
+# 3. 重拼 79 s 成片（会覆盖 work/film/ 下的母版）
 python3 tools/film/assemble_shot1_6_2k.py
 ```
 
-> `assemble_shot1_6_2k.py` 没有 `--help`，直接运行会重编并覆盖 79 s 母版与 720p 预览；
-> 它只吃 `work/` 保留集，不要当只读命令。
+> `assemble_shot1_6_2k.py` 没有 `--help`，直接运行会重编并覆盖 79 s 母版与 720p 预览；它只吃 `work/` 保留集，不要当只读命令。
 
-## 约定（摘要）
+## 06 / 现在
 
-- **不改宪章**：`docs/CHARTER.md` 的修改是一次 L0 级决定，先开票再改。
-- **大文件不进 git**：单文件 > 2 MB 先压缩；压不下来就外链并在正文引用 URL。
-- **灵感先落投稿箱**：先写 `docs/inbox/`，蒸馏分流后再进地图，不要直接开票。
-- **产物写 `work/` 或 `assets/`**：不写进 `tools/`；不提交 `__pycache__`。
+| 日期 | 发生了什么 |
+| :--- | :--- |
+| 2026-11-23 | 发布 101 s / 2560×1440；B 站 `BV157yHzjE1h` |
+| 2026-11-30 | clean start（orphan 重写）：tracked 17.1 MB / `.git` 约 14 MB；母版与 bundles 外置 |
+| 2026-12-01 | 阶段一收工：地图 [#1](https://github.com/CAI991108/Project-Elyms/issues/1) 关闭，24/24 child 票关闭 |
+| 下一步 | 阶段二 / 引擎轨道 [#47](https://github.com/CAI991108/Project-Elyms/issues/47) parking；8 条未决 |
+
+开源与公开面暂停；阶段二的入口见 [docs/NEXT.md](docs/NEXT.md)。
 
 ## 贡献
 
-流程、分支命名、PR 评审与收工检查见 [CONTRIBUTING.md](CONTRIBUTING.md)；
-agent 的完整开工约定见 [AGENTS.md](AGENTS.md)。
+任何改动（文档、脚本、资产清单都算）都必须走 PR，并由发起人以 Code Owner 身份 review 后合并；禁止自开自合。分支命名、收工检查与 PR 清单见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 许可
+## Credits & License
 
-本仓**没有 LICENSE，默认保留所有权利**（宪章 §6）。在做出正式开源决定之前，不追认任何许可。
+**片子**
+
+- 原作：《异环》 / Hotta Studio / 完美世界；角色：曳尔沐（Elyms）。
+- 素材：官方 B 站账号发布的视频；官方 App「塔吉多」内「同人二创」频道公开的壁纸；音乐《Here we are again》。
+- 桌面：Omarchy / Arch Linux / Hyprland / Quickshell。
+- 联合创作：@青枫已、@暮海渔夫。
+- 本片为非官方、非商业同人创作，与《异环》官方、Hotta Studio、完美世界及 Omarchy 项目均无隶属关系。角色、音乐、壁纸与相关素材版权归原权利方；如涉侵权，请联系删除。
+
+**仓库**
+
+- 本仓**没有 LICENSE**，默认保留所有权利（宪章 §6）。在做出正式开源决定之前，不追认任何许可。
+- 大文件外置；素材来源与「可否公开」按资产台账记录。
+- README 的头图与裁切来自已经发布的片子；来源与重建方式见 [docs/readme/README.md](docs/readme/README.md)。
+
+<div align="center">
+
+<img src="docs/readme/mark.svg" width="16" height="16" alt="">
+
+<sub>PROJECT ELYMS · A DESKTOP THAT NEVER WAS · 2026</sub>
+
+<sub>让她活在终端里。</sub>
+
+</div>
