@@ -52,7 +52,6 @@
 | `persona/` | L0–L3 人格语料 |
 | `work/` | 本地中间物与母版（不进 git） |
 
-- `work/` 与 `assets/raw/` 分机器：Windows 内容 / Arch 引擎（[docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)）。
 - 母版、bundles、BGM 外置（[docs/ASSETS-EXTERNAL.md](docs/ASSETS-EXTERNAL.md)）。
 
 ## 快速开始
@@ -69,32 +68,25 @@ python3 tools/film/assemble_shot1_6_2k.py                     # 覆盖 work/ 母
 
 ## 贡献与建议
 
-欢迎提意见、一起 refine 方向：灵感与零散设想先落 [投稿箱](docs/inbox/README.md)，蒸馏分流后再进地图；改文档 / 脚本走下面的 PR 流程。
+欢迎提意见、一起 refine 方向：灵感与零散设想先落 [投稿箱](docs/inbox/README.md)，蒸馏分流后再进地图。
 
-任何改动（文档、脚本、资产清单都算）都必须走 PR，并由发起人以 Code Owner 身份 review 后合并；禁止自开自合。分支命名、收工检查与 PR 清单见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+任何改动（文档、脚本、资产清单）都必须走 PR；分支命名、收工检查与 PR 清单见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## Credits & License
 
-**片子**
-
 - 原作：《异环》 / Hotta Studio / 完美世界；角色：曳尔沐（Elyms）。
-- 素材：官方 B 站账号发布的视频；官方 App「塔吉多」内「同人二创」频道公开的壁纸；音乐《Here we are again》。
+- 素材：官方 B站视频；官方 App「塔吉多」内「同人二创」壁纸；音乐《Here we are again》。
 - 桌面：Omarchy / Arch Linux / Hyprland / Quickshell。
-- 联合创作：@青枫已、@暮海渔夫。
-- 本片为非官方、非商业同人创作，与《异环》官方、Hotta Studio、完美世界及 Omarchy 项目均无隶属关系；Omarchy 是片中的桌面环境与视觉母题，不是出品方。角色、音乐、壁纸与相关素材版权归原权利方；如涉侵权，请联系删除。
+> 本片为非官方、非商业同人创作，与《异环》官方、Hotta Studio、完美世界及 Omarchy 项目均无隶属关系；Omarchy 是片中的桌面环境与视觉母题，不是出品方。角色、音乐、壁纸与相关素材版权归原权利方；如涉侵权，请联系删除。
 
 **仓库**
 
-- 本仓**没有 LICENSE**，默认保留所有权利（宪章 §6）。在做出正式开源决定之前，不追认任何许可。
+- 本仓**没有 LICENSE**，默认保留所有权利；不追认任何许可。
 - 大文件外置；素材来源与「可否公开」按资产台账记录。
-- README 的说明图与裁切来自已经发布的片子；来源与重建方式见 [docs/readme/README.md](docs/readme/README.md)。
+- README 的说明图来源与重建方式见 [docs/readme/README.md](docs/readme/README.md)。
 
 <div align="center">
 
-<img src="docs/readme/mark.svg" width="16" height="16" alt="">
-
 <sub>PROJECT ELYMS · AN OMARCHY FICTION FEATURE · 2026</sub>
-
-<sub>让她活在终端里。</sub>
 
 </div>
