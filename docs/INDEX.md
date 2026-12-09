@@ -59,6 +59,7 @@
 - [TRACKED-CONTENT-2026-11-30.md](TRACKED-CONTENT-2026-11-30.md)：clean start 后的 tracked 清单（17.1 MB / 499 文件）。
 - [ASSETS-EXTERNAL.md](ASSETS-EXTERNAL.md)：**外置资产取回说明**（bundles / BGM / previews / stills / 备份）。
 - [../assets/README.md](../assets/README.md)：资产根目录分工。
+- [readme/README.md](readme/README.md)：根 README 的说明图与重建源；头图重做见 #55。
 - `assets/shot0–6/README.md`：各段索引；bundle 已外置。
 - `assets/audio/README.md`：BGM 来源与转码；`assets/bar/README.md`：顶栏条。
 - [ASSETS-INVENTORY-2026-11-13.md](archive/ASSETS-INVENTORY-2026-11-13.md)：Windows 机 2026-11-13 清点，**已过期**。

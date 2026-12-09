@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 5 5" shape-rendering="crispEdges" role="img" aria-label="pixel flower">
+  <rect x="2" y="0" width="1" height="1" fill="#FF8DBB"/>
+  <rect x="1" y="1" width="1" height="1" fill="#FF8DBB" opacity=".72"/>
+  <rect x="2" y="1" width="1" height="1" fill="#FFD3E5"/>
+  <rect x="3" y="1" width="1" height="1" fill="#FF8DBB" opacity=".72"/>
+  <rect x="0" y="2" width="1" height="1" fill="#FF8DBB"/>
+  <rect x="1" y="2" width="1" height="1" fill="#FFD3E5"/>
+  <rect x="2" y="2" width="1" height="1" fill="#3D6BFF"/>
+  <rect x="3" y="2" width="1" height="1" fill="#FFD3E5"/>
+  <rect x="4" y="2" width="1" height="1" fill="#FF8DBB"/>
+  <rect x="1" y="3" width="1" height="1" fill="#FF8DBB" opacity=".72"/>
+  <rect x="2" y="3" width="1" height="1" fill="#FFD3E5"/>
+  <rect x="3" y="3" width="1" height="1" fill="#FF8DBB" opacity=".72"/>
+  <rect x="2" y="4" width="1" height="1" fill="#FF8DBB"/>
+</svg>

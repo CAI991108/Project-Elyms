@@ -85,6 +85,7 @@
 | S-022 | 图/视频（手机拨号候选 3 版 + 看板 + 65% 预览） | 本仓 `tools/shot1/seg1-phone-dial.py` + `phone_common.py`，从 S-021 派生重绘 | 自有（派生；参考图本身未授权） | false | null（未判定） | 2026-11-21 / 3 版 640×1080 mp4 + 1974×~1450 看板 + 1960×1150 预览 | **候选，不是 v0.0.1 成片**；mp4 在 `work/shot1/archive/2026-11-21-phone-dial/a-b-c/renders/`（本地，不进 git）；看板/预览/timing/manifest 在 `assets/shot1/phone-dial/archive/2026-11-21/a-b-c/`；2026-11-21 被 A 正面化取代，**归档** |
 | S-023 | 视频/图（A / U3 完整手机拨号 render） | 本仓 `tools/shot1/seg1-phone-u3.py`，从 S-021 参考图 + `shot1-char-v2` pose-04 派生；音频包络取 S-020 BGM | 自有（派生；参考图本身未授权） | false | null（未判定） | 2026-11-21 / 640×1080 / 30 fps / 148 f / 4.933 s / 2.5 MB | **2026-11-21 定稿**（窗口内容，不是 v0.0.1 成片）；主片/silent 在 `work/shot1/phone-dial/u3/renders/`（本地）；进 git 的是 360p 预览 + 接触表 + hero + manifest（`assets/shot1/phone-dial/u3/`）；叙事见 [PHONE-DIAL](../shot1/PHONE-DIAL-2026-11-21.md) |
 | S-024 | 视频/图（A / U3 的 P1/P2/P3 后处理版） | 本仓 `tools/shot1/seg1-phone-u3-bolder.py`，在 S-023 基础上做后处理 | 自有（派生；参考图本身未授权） | false | null（未判定） | 2026-11-21 / 3× 640×1080 / 30 fps / 148 f / 8–12 MB | **发起人判定用力过猛，不采用；归档**。全片/静音在 `work/shot1/archive/2026-11-21-phone-dial/bolder/`；git 资产在 `assets/shot1/phone-dial/archive/2026-11-21/bolder/` |
+| S-025 | 图（README 说明图 / 标记） | 本仓 `docs/readme/`：从已发布片子的 2K 帧抽帧、裁切；`mark.svg` 为手绘 | 画面版权同成片（官方素材派生）；排版与标记自有 | false | null（私有仓内使用；公开面另议） | 2026-12-09 / mosaic 1600×420 159 KB；mark 40×40 | README 说明图；头图重做见 #55；来源与重建见 [docs/readme/README.md](../readme/README.md) |
 
 
 
