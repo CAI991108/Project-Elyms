@@ -49,6 +49,26 @@ tar -xzf work-final-2026-11-30.tar.gz -C .
 
 本地备份仍是主副本；Release 是分发副本。若以后重建仓，重新上传同一对文件。
 
+## 视觉素材 raw1（2026-12-19）
+
+Release：<https://github.com/CAI991108/Project-Elyms/releases/tag/visual-assets-2026-12-19>
+
+发起人 2026-12-19 提供的本地 `raw1` 5 张。原文件 `raw1 (1).jpg`–`raw1 (5).jpg`
+实际都是带透明通道的 PNG，扩展名误标；上传时只改扩展名并按内容命名，字节与
+sha256 未变，**5 张都不进 git**。来源 / 许可 / public 见
+[050-assets S-026](spec/050-assets.md)。Windows 本机的原图仍在 `Downloads/raw1/`，
+按内容命名的暂存副本在 `work/release-visual-raw1-2026-12-19/`（均不进 git）。
+
+| Release 资产 | 原文件 | 内容 | 尺寸 | 字节 | sha256（前 16 位） |
+| --- | --- | --- | --- | --- | --- |
+| `elyms-chibi-sticker-sheet-12-expressions.png` | `raw1 (1).jpg` | 曳尔沐 Q 版表情贴纸 12 联（3×4） | 1448×1086 | 2.38 MB | `e8d9795f326d9493` |
+| `elyms-winged-phone-device.png` | `raw1 (2).jpg` | 带双翼的 Elyms 手机 / 终端插画（屏幕内是像素空间与图标） | 1122×1402 | 1.55 MB | `2c44d14c6f7b7167` |
+| `elyms-pixel-window-icons-7.png` | `raw1 (3).jpg` | 7 个复古窗口 + 像素图标（爱心 / 外星人 / 问号 / 土星 / 光标 / 棋盘格 / 轨道） | 1448×1086 | 1.39 MB | `fd28b778e2a444fe` |
+| `elyms-chibi-pixel-icon-sheet.png` | `raw1 (4).jpg` | Q 版 Elyms + 像素图标混合表（外星人 / 土星 / 月牙 / 爱心 / 问号 / 光标 / 棋盘格 / 星芒 / 立方体 / 宝石等） | 1448×1086 | 1.73 MB | `6b9c10ca3e07146b` |
+| `elyms-chibi-fullbody.png` | `raw1 (5).jpg` | Q 版 Elyms 全身立绘 | 1254×1254 | 1.29 MB | `e4118322557f83a2` |
+
+取回：`gh release download visual-assets-2026-12-19 -R CAI991108/Project-Elyms -D <目录>`。
+
 ## 旧历史
 
 2026-11-30 的 orphan 重写删除了旧 commit / 19 个 tag；旧版只在
